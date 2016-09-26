@@ -11,7 +11,14 @@ Etienne: serveur:
 - refonte propre
 
 Mike: interface
-- touver la bonne bibliothèque de plomberie (jsplumb ou ...)
+- trouver la bonne bibliothèque de plomberie (jsplumb ou ...)
 - explorer la bib
 - implémenter l'interface
+- trouver une librairie pour décrire une interface web facilement (xml, python ?)
+
+**Infos:**
+- La description des données et le chargement des données se fera dans un opérateur Panteda.
+- Comment gérer les visu "feuille" (après un calcul).
+- Comment gérer la réinjection d'un résultat de visu interactive.
+
 
