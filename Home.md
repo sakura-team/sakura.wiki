@@ -6,6 +6,7 @@ Développer et déployer Panteda (interface et serveur) sur une machine virtuell
 Fin février 2017
 
 **Répartition des tâches:**
+
 Etienne: serveur: 
 - refonte propre
 
