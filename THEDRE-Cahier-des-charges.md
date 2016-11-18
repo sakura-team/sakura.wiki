@@ -2,4 +2,14 @@
 
 Objectifs
 
+techniques 
+
 Fonctionnalités 
+
+Modèle conceptuel 
+
+IHM - Maquettes
+
+Planning 
+
+Questions
