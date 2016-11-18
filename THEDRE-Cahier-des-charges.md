@@ -2,7 +2,7 @@
 
 Objectifs
 
-techniques 
+Techniques : cf Etienne
 
 Fonctionnalités 
 
