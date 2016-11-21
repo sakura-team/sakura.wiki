@@ -31,7 +31,7 @@
 
 
 ### Fonctionnalités pour capitaliser les opérateurs du laboratoire 
-
+<p>**Déposer les opérateurs de SAKURA**
 <p> 1)Documenter et déposer des opérateurs sur la base SAKURA	
 <p> 2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
 <p> 3)Gérer des opérateurs déposées sur la base SAKURA 
