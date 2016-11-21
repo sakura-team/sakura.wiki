@@ -32,11 +32,10 @@
 
 ### Fonctionnalités pour capitaliser les opérateurs du laboratoire 
 
-<p>1)Documenter et déposer des opérateurs sur la base SAKURA	
-<p>2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
-<p>3)Gérer des données déposées sur la base SAKURA 
-<p>4)Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. 
-<p>5)Gérer le ‘versionning’ des données,
+<p> 1)Documenter et déposer des opérateurs sur la base SAKURA	
+<p> 2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
+<p> 3)Gérer des opérateurs déposées sur la base SAKURA 
+<p> 4)Gérer le ‘versionning’ des opérateurs 
 
 <p>**Accéder aux opérateurs de SAKURA**
 <p>1) Visualiser l’ensemble des opérateurs 
