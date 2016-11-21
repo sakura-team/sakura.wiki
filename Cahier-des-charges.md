@@ -10,7 +10,7 @@
 
 
 
-
+![](https://github.com/eduble/sakura/blob/wiki-files/castor.png)
 ### Fonctionnalités liées à la capitalisation  des données 
 
 <p>**Intégrer des BD existantes**
