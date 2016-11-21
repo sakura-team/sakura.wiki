@@ -9,17 +9,17 @@
 
 ### Fonctionnalités liées à la capitalisation  des données 
 
-**<p>Intégrer des BD existantes **
+<p>**Intégrer des BD existantes**
 <p>1) Accéder à des BD existantes :  geotweets, UT, OSM, …. 
 <p>
-**<p>Intégrer des nouvelles données **
+<p>**Intégrer des nouvelles données** 
 <p>1)Documenter et déposer des nouvelles données sur la base SAKURA	
 <p>2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
 <p>3)Gérer des données déposées sur la base SAKURA 
 <p>4)Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. 
 <p>5)Gérer le ‘versionning’ des données,
 
-**<p>Accéder aux données de SAKURA **
+<p>**Accéder aux données de SAKURA **
 <p>1) Visualiser l’ensemble des jeux de données
 <p>2) Rechercher des jeux de données  
 <p>3) Avoir un tableau de bord des données ( nombre, stat descriptive) 
@@ -38,11 +38,10 @@
 <p>4)Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. 
 <p>5)Gérer le ‘versionning’ des données,
 
-**<p>Accéder aux données de SAKURA **
-<p>1) Visualiser l’ensemble des jeux de données
-<p>2) Rechercher des jeux de données  
-<p>3) Avoir un tableau de bord des données ( nombre, stat descriptive) 
-<p>4) Gérer les accès aux données  (public/privé) 
+<p>**Accéder aux opérateurs de SAKURA **
+<p>1) Visualiser l’ensemble des opérateurs 
+<p>2) Rechercher des opérateurs 
+<p>3) Gérer les accès aux opérateurs  (public/privé) 
 
 ### Fonctionnalités pour analyser les données sur SAKURA 
 <p> 1)disposer d'un outil pour faire des workflow d'analyse des données
