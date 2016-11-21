@@ -1,13 +1,13 @@
 
 
-## # Cahier des charges
+## Cahier des charges
 
-### ## Fonctionnalités génériques
+### Fonctionnalités génériques
 <p>1-	Gérer les utilisateurs (créer, modifier, supprimer)
 <p>2-	Définir des droits d’accès aux autres utilisateurs 
 <p>3-	Gérer la persistance de la plateforme 
 
-### ## Fonctionnalités liées à la capitalisation  des données 
+### Fonctionnalités liées à la capitalisation  des données 
 
 **<p>Intégrer des BD existantes **
 <p>1) Accéder à des BD existantes :  geotweets, UT, OSM, …. 
@@ -25,12 +25,12 @@
 <p>3) Avoir un tableau de bord des données ( nombre, stat descriptive) 
 <p>4) Gérer les accès aux données  (public/privé) 
 
-### ## Fonctionnalités pour accompagner l'utilisateur de Sakura 
+### Fonctionnalités pour accompagner l'utilisateur de Sakura 
 
 <p> 1) aider à la construction de protocoles expérimentaux (groupe d'étudiants W3C) 
 
 
-### ## Fonctionnalités pour capitaliser les opérateurs du laboratoire 
+### Fonctionnalités pour capitaliser les opérateurs du laboratoire 
 
 <p>1)Documenter et déposer des opérateurs sur la base SAKURA	
 <p>2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
@@ -44,16 +44,15 @@
 <p>3) Avoir un tableau de bord des données ( nombre, stat descriptive) 
 <p>4) Gérer les accès aux données  (public/privé) 
 
+### Fonctionnalités pour analyser les données sur SAKURA 
+<p> 1)disposer d'un outil pour faire des workflow d'analyse des données
+<p> 2) Accompagner la validation et l’enrichissement des données => Créer des indicateurs de qualité des données  
 
 
-
-### ## Fonctionnalités pour analyser les données sur SAKURA 
-<p> 1)disposer d'uun outil pour faire des workflow d'analyse des données
-10-	Accompagner la validation et l’enrichissement des données => Créer des indicateurs de qualité des données  
-11-	Importer en temps réel les données (labbook, copex, .A4H, …) 
-12-	Exporter des données vers perscido => triplet RDF 
-13-	Importer/exporter  des données 
-14-	
+### Fonctionnalités pour capitaliser les scénarios d'analyse  (lien avec Hubble recrutement en janvier) 
+<p> 1)raconter une analyse de données et l'annoter pour créer une base de données de description des scénarios 
+<p> 2)apprendre à partir des annotations 
+	
 
 
 
