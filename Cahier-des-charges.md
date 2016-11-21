@@ -8,12 +8,6 @@
 <p>3-	Gérer la persistance de la plateforme 
 
 
-### Entrée par tag pour les opérateirs
-y compris l'accès aux données est vu comme un opérateur
-
-- 
-créer un jeu de données
-
 
 
 
@@ -47,6 +41,7 @@ créer un jeu de données
 <p> 3)Gérer le ‘versionning’ des opérateurs 
 
 <p>**Accéder aux opérateurs de SAKURA**
+les opérateurs de sakura concernet l'accès aux données et l'analyse des données
 <p>1) Visualiser l’ensemble des opérateurs 
 <p>2) Rechercher des opérateurs 
 <p>3) Gérer les accès aux opérateurs  (public/privé) 
