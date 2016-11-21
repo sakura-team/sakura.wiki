@@ -9,19 +9,24 @@
 
 
 ### Entrée par tag pour les opérateirs
+y compris l'accès aux données est vu comme un opérateur
+
+- 
+créer un jeu de données
+
 
 
 
 ### Fonctionnalités liées à la capitalisation  des données 
 
 <p>**Intégrer des BD existantes**
-<p>1) Accéder à des BD existantes :  geotweets, UT, OSM, …. 
+
+<p>1) Accéder à des BD existantes :  geotweets, UT, OSM, …. => opéraeturs 
 <p>
-<p>**Intégrer des nouvelles données** 
-<p>1)Documenter et déposer des nouvelles données sur la base SAKURA	
-<p>2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
-<p>3)Gérer des données déposées sur la base SAKURA 
-<p>4)Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. 
+<p>**Intégrer des nouvelles données et accèder aux jeux de données ** 
+<p>1)Documenter et déposer des nouvelles données sur la base SAKURA	, Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. => web 
+<p>2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)=> web 
+<p>3)Gérer des données déposées sur la base SAKURA => web 
 <p>5)Gérer le ‘versionning’ des données,
 
 <p>**Accéder aux données de SAKURA**
