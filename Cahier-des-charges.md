@@ -7,10 +7,6 @@
 <p>2-	Définir des droits d’accès aux autres utilisateurs 
 <p>3-	Gérer la persistance de la plateforme 
 
-
-
-
-![](https://github.com/eduble/sakura/blob/wiki-files/castor.png)
 ### Fonctionnalités liées à la capitalisation  des données 
 
 <p>**Intégrer des BD existantes**
