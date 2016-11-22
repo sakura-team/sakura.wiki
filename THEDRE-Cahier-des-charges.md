@@ -13,8 +13,8 @@ Techniques : cf Etienne
 
 Fonctionnalités 
 
-Back-office
-Front-office
+Back-office -
+Front-office -
 Gestion de méta-data
 
 Modèle conceptuel 
