@@ -22,7 +22,6 @@ Fonctionnalités
 - Création, ajout, modification de données 
 - Versionning (projet, log?)
 - Sauvgarde automatique (Back-up)
-- 
 
 Modèle conceptuel 
 
