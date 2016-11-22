@@ -17,16 +17,16 @@ Fonctionnalités
 - Front-office
 - Gestion de méta-data
 - Exportation des données (RTF ?)
-- Stockage des différents format de données (audio, video, texte,...)
+- Stockage des différents format de données (audio, vidéo, texte,...)
 - Cumuler des statuts
 - Gestion de droits (chercheur, méthodologue, administrateur)
    Chercheur : Créer des données, modifier des données, lire et/ou modifier les données accessibles, accéder à des guides
    Méthodologue : Créer des guides, modifier des guides, lire les données accessibles
    Administrateur : Accès à tout.
    Superviseur de thèse : Accès aux données, option de commentaire
-- Aplication de la méthode THEDRE via un ou plusieurs guides par étape
-- Versionning (projet, log?)
-- Sauvgarde automatique (Back-up)
+- Application de la méthode THEDRE via un ou plusieurs guides par étape
+- Versionning (guides, données, log?)
+- Sauvegarde automatique (Back-up)
 
 Modèle conceptuel 
 
