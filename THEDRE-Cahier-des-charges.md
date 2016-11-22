@@ -8,7 +8,6 @@ Ainsi, les chercheurs, actuels et futurs, pourront utiliser cette application po
 
 ---Fonctionnalité ?---
 L'application devra, aussi, disposer d'un back-office servant à la modification de la méthodologie, d'une étude ou d'un projet, par le méthodologiste en lien avec ladite étude ou ledit projet, ainsi que d'un front-office qui sera, quant à lui, pour le chercheur.
-----------------------
 
 Techniques : cf Etienne
 
