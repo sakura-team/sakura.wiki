@@ -16,7 +16,7 @@ Fonctionnalités
 - Back-office
 - Front-office
 - Gestion de méta-data
-- Exportation au format RTF
+- Exportation des données (RTF ?)
 - Stockage des différents format de données (audio, video, texte,...)
 - Cumuler des statuts
 - Gestion de droits (chercheur, méthodologue, administrateur)
