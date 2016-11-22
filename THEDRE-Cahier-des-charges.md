@@ -18,7 +18,12 @@ Fonctionnalités
 - Gestion de méta-data
 - Exportation au format RTF
 - Stockage des différents format de données (audio, video, texte,...)
+- Cumuler des statuts
 - Gestion de droits (chercheur, méthodologue, administrateur)
+   Chercheur : Créer des données, modifier des données, lire et/ou modifier les données accessibles, accéder à des guides
+   Méthodologue : Créer des guides, modifier des guides, lire les données accessibles
+   Administrateur : Accès à tout.
+   Superviseur de thèse : Accès aux données, option de commentaire
 - Création, ajout, modification de données 
 - Versionning (projet, log?)
 - Sauvgarde automatique (Back-up)
@@ -30,3 +35,4 @@ IHM - Maquettes
 Planning 
 
 Questions
+- Gestion de l'accessibilité des données ?
