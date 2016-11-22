@@ -2,7 +2,7 @@
 
 Objectifs
 
-La finalité de cette partie du projet sera la réalisation d'une application web, intégré au projet SAKURA, servant à la création et au suivi de projet, ou d'étude, initié par un chercheur. L'application sera dans le même esprit que le site Undertrack, qui n'a plus de maintenance, mais elle devra permettre l'application d'une nouvelle méthodologie : la méthode THEDRE.
+La finalité de cette partie du projet sera la réalisation d'une application web, intégré au projet SAKURA, servant à la création et au suivi de projet, ou d'étude, initié par un chercheur. L'application sera dans le même esprit que le site UnderTracks, qui n'a plus de maintenance, mais elle devra permettre l'application d'une nouvelle méthodologie : la méthode THEDRE.
 
 Ainsi, les chercheurs, actuels et futurs, pourront utiliser cette application pour la création de projet, ou d'étude, dans le cadre de leur recherche en employant la méthode THEDRE. Cette méthode suit le cheminement du chercheur, de la formulation de l'objectif de la recherche au choix de publication ou d'approfondissement de la recherche si les résultats obtenus ne sont pas suffisants ou incohérents.
 
