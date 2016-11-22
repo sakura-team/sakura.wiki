@@ -13,14 +13,14 @@ Techniques : cf Etienne
 
 Fonctionnalités 
 
--Back-office
--Front-office
--Gestion de méta-data
--Exportation au format RTF
--Stockage des différents format de données (audio, video, texte,...)
--Gestion de droits (chercheur, méthodologue, administrateur)
--Création, ajout, modification de données - Versionning (projet, log?)
--Sauvgarde automatique (Back-up)
+- Back-office
+- Front-office
+- Gestion de méta-data
+- Exportation au format RTF
+- Stockage des différents format de données (audio, video, texte,...)
+- Gestion de droits (chercheur, méthodologue, administrateur)
+- Création, ajout, modification de données - Versionning (projet, log?)
+- Sauvgarde automatique (Back-up)
 
 Modèle conceptuel 
 
