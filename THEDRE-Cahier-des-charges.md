@@ -24,7 +24,6 @@ Fonctionnalités
    Méthodologue : Créer des guides, modifier des guides, lire les données accessibles
    Administrateur : Accès à tout.
    Superviseur de thèse : Accès aux données, option de commentaire
-- Création, ajout, modification de données 
 - Versionning (projet, log?)
 - Sauvgarde automatique (Back-up)
 
