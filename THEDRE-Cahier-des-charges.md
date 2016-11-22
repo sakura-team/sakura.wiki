@@ -24,6 +24,7 @@ Fonctionnalités
    Méthodologue : Créer des guides, modifier des guides, lire les données accessibles
    Administrateur : Accès à tout.
    Superviseur de thèse : Accès aux données, option de commentaire
+- Aplication de la méthode THEDRE via un ou plusieurs guides par étape
 - Versionning (projet, log?)
 - Sauvgarde automatique (Back-up)
 
