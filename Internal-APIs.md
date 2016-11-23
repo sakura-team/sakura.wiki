@@ -7,7 +7,7 @@ This page describes the internal APIs we will implement between Sakura component
 ```
 POST /sessions
 user: <username>
-password: <password>
+auth-data: <auth-data>
 ```
 returns:
 ```
