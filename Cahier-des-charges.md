@@ -23,7 +23,7 @@ Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière i
 
 **La direction du laboratoire** - avoir un outil de communication des données et des opérateurs créés au laboratoire 
 
-**Le labex persyval ** - avoir la description des données disponibles au LIG sous la forme de triplet rdf => persydo
+**Le labex Persyval** - avoir la description des données disponibles au LIG sous la forme de triplet rdf => persydo
 
 
 ### Fonctionnalités génériques
