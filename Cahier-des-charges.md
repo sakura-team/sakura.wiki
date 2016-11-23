@@ -75,7 +75,8 @@ les opérateurs de sakura concernet l'accès aux données et l'analyse des donn�
 <p> 2)apprendre à partir des annotations 
 	
 
-
+### Internal APIs
+See [**this page**](Internal-APIs).
 
 
 
