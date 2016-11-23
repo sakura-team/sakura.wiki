@@ -12,24 +12,25 @@ returns:
 auth-data: <server-auth-data>
 ```
 
-* Login to the system
-```
-POST /sessions
-user: <username>
-auth-data: <client-auth-data>
-```
-returns:
-```
-session: <session_id>
-```
-
 ### Admin actions (the user must be admin)
 * Register a Sakura daemon running on a given host.
 ```
 POST /daemons
-session: <session_id>
+auth-data: <client_auth_data>
 host: <hostname>
 port: <tcp_port>
+```
+
+### Workflow requests
+* Instanciate an operator.
+```
+POST /operators
+auth-data: <client_auth_data>
+op-class: <operator-class>
+```
+returns:
+```
+op-id: <operator-id>
 ```
 
 
