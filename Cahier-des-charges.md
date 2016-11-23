@@ -1,6 +1,4 @@
 
-
-## Cahier des charges
 Ce document contient les fonctionnalités globales du projet SAKURA.
 
 ### Organisation du projet 
