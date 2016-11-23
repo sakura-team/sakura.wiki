@@ -3,11 +3,20 @@ This page describes the internal APIs we will implement between Sakura component
 ## GUI -> WebServer
 
 ### Session management
+* Get server authentication data
+```
+GET /auth-data
+```
+returns:
+```
+auth-data: <server-auth-data>
+```
+
 * Login to the system
 ```
 POST /sessions
 user: <username>
-auth-data: <auth-data>
+auth-data: <client-auth-data>
 ```
 returns:
 ```
