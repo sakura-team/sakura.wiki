@@ -13,7 +13,7 @@ auth-data: <server-auth-data>
 ```
 
 ### Admin actions (the user must be admin)
-* Register a Sakura daemon running on a given host.
+* ** Register a Sakura daemon running on a given host.**
 ```
 POST /daemons
 auth-data: <client_auth_data>
@@ -22,7 +22,7 @@ port: <tcp_port>
 ```
 
 ### Workflow requests
-* Instanciate an operator.
+* **Instanciate an operator.**
 ```
 POST /operators
 auth-data: <client_auth_data>
