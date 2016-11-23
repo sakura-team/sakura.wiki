@@ -33,4 +33,39 @@ returns:
 op-id: <operator-id>
 ```
 
+* Link 2 operators.
+```
+POST /links
+auth-data: <client_auth_data>
+source-op-id: <source-operator-id>
+source-out-id: <source-operator-output-id>
+```
+returns:
+```
+link-id: <link-id>
+```
 
+* Link 2 operators.
+```
+POST /links
+auth-data: <client_auth_data>
+source-op-id: <source-operator-id>
+source-out-id: <source-operator-output-id>
+```
+returns:
+```
+link-id: <link-id>
+```
+
+* Create an iterator over the results of an operator.
+```
+POST /iterators
+auth-data: <client_auth_data>
+op-id: <operator-id>
+out-id: <operator-output-id>
+chunk-size: <max-num-rows-at-each-step>
+```
+returns:
+```
+iter-id: <iterator-id>
+```
