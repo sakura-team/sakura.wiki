@@ -3,7 +3,7 @@ This page describes the internal APIs we will implement between Sakura component
 ## GUI -> WebServer
 
 ### Session management
-* Get server authentication data
+* **Get server authentication data**
 ```
 GET /auth-data
 ```
@@ -13,7 +13,7 @@ auth-data: <server-auth-data>
 ```
 
 ### Admin actions (the user must be admin)
-* ** Register a Sakura daemon running on a given host.**
+* **Register a Sakura daemon running on a given host.**
 ```
 POST /daemons
 auth-data: <client_auth_data>
@@ -33,7 +33,7 @@ returns:
 op-id: <operator-id>
 ```
 
-* Link 2 operators.
+* **Link 2 operators.**
 ```
 POST /links
 auth-data: <client_auth_data>
@@ -45,19 +45,7 @@ returns:
 link-id: <link-id>
 ```
 
-* Link 2 operators.
-```
-POST /links
-auth-data: <client_auth_data>
-source-op-id: <source-operator-id>
-source-out-id: <source-operator-output-id>
-```
-returns:
-```
-link-id: <link-id>
-```
-
-* Create an iterator over the results of an operator.
+* **Create an iterator over the results of an operator.**
 ```
 POST /iterators
 auth-data: <client_auth_data>
