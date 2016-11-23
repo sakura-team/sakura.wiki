@@ -29,7 +29,7 @@ Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière i
 <p>2-	Définir des droits d’accès aux autres utilisateurs 
 <p>3-	Gérer la persistance de la plateforme 
 
-### Fonctionnalités liées à la capitalisation  des données 
+### Fonctionnalités liées à la **capitalisation**  des données => **INTERFACE WEB CAPITALISATION DATA** 
 
 <p>**Intégrer des BD existantes**
 
