@@ -37,8 +37,10 @@ op-id: <operator-id>
 ```
 POST /links
 auth-data: <client_auth_data>
-source-op-id: <source-operator-id>
-source-out-id: <source-operator-output-id>
+src-op-id: <source-operator-id>
+src-out-id: <source-operator-output-id>
+dst-op-id: <destination-operator-id>
+dst-in-id: <destination-operator-input-id>
 ```
 returns:
 ```
