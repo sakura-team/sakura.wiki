@@ -27,7 +27,7 @@ Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière i
 ### Fonctionnalités génériques
 <p>1-	Gérer les utilisateurs (créer, modifier, supprimer)
 <p>2-	Définir des droits d’accès aux autres utilisateurs 
-<p>3-	Gérer la persistance de la **plateforme** 
+<p>3-	Gérer la persistance de la plateforme
 
 ### Fonctionnalités liées à la capitalisation des données => 
 **INTERFACE WEB CAPITALISATION DATA** 
