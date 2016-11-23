@@ -12,10 +12,14 @@ Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière i
 - l'analyse des données se fait par un workflow d'analyse de données 
 
 ### Utilisateurs de SAKURA 
+
 **Des chercheurs qui ont besoin de données pour tester des opérateurs** : - trouver des données qui correspondent à des 'critères'   - exporter des données pour pouvoir tester des opérateurs  chez lui - déposer des opérateurs pour pouvoir les diffuser - faire de 'analyse des données sur le workflow - décrire ces analyses - avoir accès à des bases connues (geotweets, osm, UT ... ) 
-**- des chercheurs qui ont besoin d'analyser  des données  **: - trouver des opérateurs  qui correspondent à des 'critères'  pour analyser leurs données - déposer des données  pour pouvoir utiliser le workflow  et diffuser des données - faire de l'analyse des données sur le workflow - décrire ces analyses - obtenir des résultats d'analyses 
-**- des chercheurs qui ont besoin de produire des données  **: - avoir des aides à construction de protocoles expérimentaux - avoir les moyens de décrire les données  déposées - trouver des données qui correspondent à des 'critères' - importer les données sur la plateforme Sakura  - avoir des tableaux de bord de description des données déposées 
-**- des chercheurs qui ont besoin d'avoir une plateforme de stockage des données temps réel  (A4H)  ** :- avoir les moyens de décrire les données  déposées - avoir un outil de 'capture des données' - garantir la sauvegarde des données - avoir des tableaux de bord de description des données déposées 
+
+**des chercheurs qui ont besoin d'analyser  des données  **: - trouver des opérateurs  qui correspondent à des 'critères'  pour analyser leurs données - déposer des données  pour pouvoir utiliser le workflow  et diffuser des données - faire de l'analyse des données sur le workflow - décrire ces analyses - obtenir des résultats d'analyses 
+
+**des chercheurs qui ont besoin de produire des données  **: - avoir des aides à construction de protocoles expérimentaux - avoir les moyens de décrire les données  déposées - trouver des données qui correspondent à des 'critères' - importer les données sur la plateforme Sakura  - avoir des tableaux de bord de description des données déposées 
+
+**des chercheurs qui ont besoin d'avoir une plateforme de stockage des données temps réel  (A4H)  ** :- avoir les moyens de décrire les données  déposées - avoir un outil de 'capture des données' - garantir la sauvegarde des données - avoir des tableaux de bord de description des données déposées 
 
 **la direction du laboratoire** - avoir un outil de communication des données et des opérateurs créés au laboratoire 
 
