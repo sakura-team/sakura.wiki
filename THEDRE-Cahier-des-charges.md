@@ -22,7 +22,6 @@ les utilisateurs peuvent cumuler les trois rôles.
 - demander l'accès aux protocoles => envoi d'un mail au propriétaire
 - demander l'accès aux données => envoi d'un mail au propriétaire
 
-
 => chercheur => front end
 
 - créer le protocole expérimental (propriétaire) 
@@ -40,16 +39,20 @@ les utilisateurs peuvent cumuler les trois rôles.
 - avoir accès aux protocoles existants / les siens => liste 
 - Avoir accès aux données génériques du protocole 
 
-=< directeur de thèse => front end 
+=> directeur de thèse => front end 
+- accéder aux informations rentrées par le chercheur
+- annoter les informations rentrées par le chercheur
+- demander l'accès aux protocoles => envoi d'un mail au propriétaire
+- demander l'accès aux données => envoi d'un mail au propriétaire
 
-
+=>   Administrateur : Accès à tout.
 
 ---Fonctionnalité ?---
 L'application devra, aussi, disposer d'un back-end servant à la modification de la méthodologie, d'une étude ou d'un projet, par le méthodologue en lien avec ladite étude ou ledit projet, ainsi que d'un front-end qui sera, quant à lui, pour le chercheur.
 
 Techniques : cf Etienne
 
-Fonctionnalités 
+Fonctionnalités  génériques 
 - gérer le Versionning guides, 
 - gérer le versionning des données d'un formulaire
 - gérer le versionning des données expérimentales
@@ -57,22 +60,19 @@ Fonctionnalités
 Tâches 
 - créer la bd à partir des guides 
 - créer la bd pour gérer le versionning
-- organiser les droits d'accès => selon les utilisateurs 
+- organiser les droits d'accès => selon les utilisateurs méthodologue/chercheur/directeur de thèse 
 - organiser la gestion des collaborateurs 
 
-- gérerv le
+TO do list 
+=> contacter Etienne
+=> organiser la gestion des utilisateurs 
+=> compléter le cahier des charges 
+=> analyse pour la BD ? 
 
 
-- Stockage de différents format de données (audio, vidéo, texte,...)
 
-- Gestion de droits (chercheur, méthodologue, administrateur)
-   Chercheur : Créer des données, modifier des données, lire et/ou modifier les données accessibles, accéder à des guides
-   Méthodologue : Créer des guides, modifier des guides, lire les données accessibles
-   Administrateur : Accès à tout.
-   Superviseur de thèse : Accès aux données, possibilité de commenter
-- Application de la méthode THEDRE via un ou plusieurs guides par étape
 
-- Sauvegarde automatique (Back-up)
+
 
 Modèle conceptuel 
 
