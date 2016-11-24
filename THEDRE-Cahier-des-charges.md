@@ -6,15 +6,36 @@ La finalité de cette partie du projet sera la réalisation d'une application we
 
 Ainsi, les chercheurs, actuels et futurs, pourront utiliser cette application pour la création de projet, ou d'étude, dans le cadre de leur recherche en employant la méthode THEDRE. Cette méthode suit le cheminement du chercheur, de la formulation de l'objectif de la recherche au choix de publication ou d'approfondissement de la recherche si les résultats obtenus ne sont pas suffisants ou incohérents.
 
+Utilisateurs
+=> méthodologue=> gérer en back end
+- créer les guides 
+- modifier les guides
+- créer les règles décisions
+- modifier les règles de décisions
+- documenter les préconisations liées aux méthodes
+- pouvoir modifier les préconisations
+- accéder aux informations rentrées par le chercheur
+- annoter les informations rentrées par le chercheur
+
+
+
+=> chercheur => front end
+
+
+=< directeur de thèse => front end 
+
+
 ---Fonctionnalité ?---
 L'application devra, aussi, disposer d'un back-end servant à la modification de la méthodologie, d'une étude ou d'un projet, par le méthodologue en lien avec ladite étude ou ledit projet, ainsi que d'un front-end qui sera, quant à lui, pour le chercheur.
 
 Techniques : cf Etienne
 
 Fonctionnalités 
+- gérer le Versionning guides, 
+- gérer le versionning des données d'un formulaire
+- gérer le versionning des données expérimentales
 
-- Back-end
-- Front-end
+- gérerv le
 - Gestion de méta-datas
 - Exportation des données (RTF ?)
 - Stockage de différents format de données (audio, vidéo, texte,...)
@@ -25,7 +46,7 @@ Fonctionnalités
    Administrateur : Accès à tout.
    Superviseur de thèse : Accès aux données, possibilité de commenter
 - Application de la méthode THEDRE via un ou plusieurs guides par étape
-- Versionning (guides, données, log?)
+
 - Sauvegarde automatique (Back-up)
 
 Modèle conceptuel 
