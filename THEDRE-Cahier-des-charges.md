@@ -67,7 +67,7 @@ TO do list
 => contacter Etienne
 => organiser la gestion des utilisateurs 
 => compléter le cahier des charges 
-=> analyse pour la BD ? 
+=> aller voir les applications pour suivi de processus guider par des outils => ex du BPMN pour cosntruire de manière semi-automatique des applications 
 
 
 
