@@ -35,7 +35,7 @@ returns:
 ```
 daemon-id: <daemon-id>
 ```
-Note: this request will be denied to not-admin users.
+Note: this request will be denied to users who are not admin.
 
 ### Operator classes management
 * **List operator classes.**
@@ -51,8 +51,8 @@ with `<opclass>` as follows:
 ```
 {
     op-cls-id: <operator-class-id>,
-    op-name: <operator-name>,
-    daemon-id: <daemon-id>,
+    op-cls-name: <operator-class-name>,
+    daemon-id: <daemon-id>
 }
 ```
 
@@ -67,6 +67,38 @@ returns:
 ```
 op-id: <operator-id>
 ```
+
+* **Delete an operator.**
+```
+DELETE /operators/<op-id>
+auth-data: <client_auth_data>
+```
+Deletes the operator or fails if there are still some links involving this operator.
+
+* **Get operator input info.**
+```
+GET /operators/<op-id>/inputs
+auth-data: <client_auth_data>
+```
+returns:
+```
+inputs: [ <input>, ... ]
+```
+with `<input>` as follows:
+```
+{
+    columns: [ <col-desc>, ... ]
+}
+```
+with `<col-desc>` as follows:
+```
+{
+    label: <col-label> or null,
+    type: <col-type> or null
+}
+```
+Note: a null value means that information cannot be determined yet.
+This may be the case for example if the inputs of the operator are not connected yet.
 
 * **Get operator output info.**
 ```
@@ -84,7 +116,7 @@ with `<output>` as follows:
     num-rows: <num-rows> or null
 }
 ```
-with `<col-desc>` as follows:
+with `<col-desc>` null or as follows:
 ```
 {
     label: <col-label> or null,
@@ -108,15 +140,48 @@ returns:
 link-id: <link-id>
 ```
 
+* **Delete a link between 2 operators.**
+```
+DELETE /links/<link-id>
+auth-data: <client_auth_data>
+```
+Deletes the link.
+
 * **Create an iterator over the results of an operator.**
 ```
 POST /iterators
 auth-data: <client_auth_data>
 op-id: <operator-id>
 out-id: <operator-output-id>
-chunk-size: <max-num-rows-at-each-step>
+step: <how-much-rows-to-advance-at-each-step>
 ```
 returns:
 ```
 iter-id: <iterator-id>
 ```
+
+* **Delete an iterator.**
+```
+DELETE /iterators/<iterator-id>
+auth-data: <client_auth_data>
+```
+Deletes the iterator.
+
+* **Iterate over values.**
+```
+GET /iterators/<iterator-id>/<row-index>
+auth-data: <client_auth_data>
+```
+returns:
+```
+data: [ <record>, ... ]
+next-row-index: <row-index-plus-step> or null if at the end
+```
+with `<record>` as follows:
+```
+[ <value>, ... ]
+```
+Notes:
+* the number of `<record>`s should match the `<step>` specified when the iterator was created
+(unless we are at the end of the results).
+* the number of `<value>`s should match the number of columns the operator output has.
