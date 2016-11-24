@@ -76,7 +76,7 @@ les opérateurs de sakura concernet l'accès aux données et l'analyse des donn�
 	
 
 ### Internal APIs
-See [**this page**](Internal-APIs).
+See [**this page**](APIs).
 
 
 
