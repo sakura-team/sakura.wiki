@@ -21,6 +21,8 @@ daemons: [ { daemon-id: <daemon-id>, daemon-desc: <daemon-desc> }, ... ]
 ```
 
 * **Register a Sakura daemon running on a given host.**
+MOVE TO RELEVANT API
+
 ```
 POST /daemons
 auth-data: <client_auth_data>
