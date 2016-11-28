@@ -68,12 +68,12 @@ returns:
 op-id: <operator-id>
 ```
 
-* **Delete an operator.**
+* **Delete an operator (and links involving it).**
 ```
 DELETE /operators/<op-id>
 auth-data: <client_auth_data>
 ```
-Deletes the operator or fails if there are still some links involving this operator.
+Deletes the operator and its related links.
 
 * **Get operator input info.**
 ```
