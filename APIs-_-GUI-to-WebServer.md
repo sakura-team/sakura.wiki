@@ -93,12 +93,13 @@ with `<input>` as follows:
 with `<col-desc>` as follows:
 ```
 {
-    label: <col-label> or null,
+    label: <col-label>,
     type: <col-type> or null
 }
 ```
 Note: a null value means that information cannot be determined yet.
 This may be the case for example if the inputs of the operator are not connected yet.
+In any case, a label must be provided to help the user understand which connection is expected.
 
 * **Get operator output info.**
 ```
@@ -112,19 +113,20 @@ outputs: [ <output>, ... ]
 with `<output>` as follows:
 ```
 {
-    columns: [ <col-desc>, ... ] or null,
+    columns: [ <col-desc>, ... ],
     num-rows: <num-rows> or null
 }
 ```
-with `<col-desc>` null or as follows:
+with `<col-desc>` as follows:
 ```
 {
-    label: <col-label> or null,
-    type: <col-type> or null
+    label: <col-label>,
+    type: <col-type>
 }
 ```
-Note: a null value means that information cannot be determined yet.
-This may be the case for example if the inputs of the operator are not connected yet.
+Note: 
+* 0 outputs means that the operator definitely has no output (e.g. visualization) 
+* 0 columns in a given output means that output description cannot be known yet. This may be the case for example if the inputs of the operator are not connected yet.
 
 * **Link 2 operators.**
 ```
