@@ -184,6 +184,7 @@ with `<record>` as follows:
 [ <value>, ... ]
 ```
 Notes:
-* the number of `<record>`s should match the `<step>` specified when the iterator was created
+* if data is invalidated (input chain was altered), automatically recreate an iterator with the same id.
+* the number of `<record>`s should match the `<step>` specified when the iterator was created.
 (unless we are at the end of the results).
 * the number of `<value>`s should match the number of columns the operator output has.
