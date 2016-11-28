@@ -21,6 +21,7 @@ daemons: [ { daemon-id: <daemon-id>, daemon-desc: <daemon-desc> }, ... ]
 ```
 
 * **Register a Sakura daemon running on a given host.**
+
 MOVE TO RELEVANT API
 
 ```
@@ -50,7 +51,8 @@ with `<opclass>` as follows:
 {
     op-cls-id: <operator-class-id>,
     op-cls-name: <operator-class-name>,
-    daemon-id: <daemon-id>
+    daemon-id: <daemon-id>,
+    tags: [ <tag>, ... ]
 }
 ```
 
