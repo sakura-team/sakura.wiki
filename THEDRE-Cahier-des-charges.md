@@ -64,10 +64,10 @@ Tâches
 - organiser la gestion des collaborateurs 
 
 TO do list 
-=> contacter Etienne
-=> organiser la gestion des utilisateurs 
-=> compléter le cahier des charges 
-=> aller voir les applications pour suivi de processus guider par des outils => ex du BPMN pour cosntruire de manière semi-automatique des applications 
+- contacter Etienne : OK
+- organiser la gestion des utilisateurs 
+- compléter le cahier des charges 
+- aller voir les applications pour suivi de processus guider par des outils => ex du BPMN pour cosntruire de manière semi-automatique des applications 
 
 
 
