@@ -4,7 +4,10 @@ Objectifs
 
 La finalité de cette partie du projet sera la réalisation d'une application web, intégrée au projet SAKURA, servant à la création et au suivi de projet, ou d'étude, initié par un chercheur. L'application sera dans le même esprit que le site UnderTracks, qui n'a plus de maintenance, mais elle devra permettre l'application d'une nouvelle méthodologie : la méthode THEDRE.
 
-Ainsi, les chercheurs, actuels et futurs, pourront utiliser cette application pour la création de projet, ou d'étude, dans le cadre de leur recherche en employant la méthode THEDRE. Cette méthode suit les pratiques du chercheur, de la formulation de l'objectif de la recherche au choix de publication ou d'approfondissement de la recherche si les résultats obtenus ne sont pas suffisants ou incohérents. 
+Ainsi, les chercheurs, actuels et futurs, pourront utiliser cette application pour la création de projet, ou d'étude, dans le cadre de leur recherche en employant la méthode THEDRE, accompagné de méthodologue et encadré, pour les doctorant, par un directeur de thèse. Cette méthode suit les pratiques du chercheur, de la formulation de l'objectif de la recherche au choix de publication ou d'approfondissement de la recherche si les résultats obtenus ne sont pas suffisants ou incohérents. 
+
+L'application sera donc prévu pour différents utilisateurs, à savoir, les chercheurs, les méthodologues, les directeurs de thèses et les administrateurs. Chaque utilisateur pourra faire différentes actions en fonction de son ou ses rôles. Les chercheurs devront pouvoir créer, modifier, supprimer des protocoles expérimentaux, exporter le protocole en format RTF ou l'imprimer au format PDF. Gérer mes collaborateurs participant à l'étude, ajouter des collaborateur, retirer 
+les utilisateurs peuvent cumuler les trois rôles.  
 
 
 Utilisateurs
