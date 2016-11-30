@@ -14,7 +14,9 @@ Les méthodologues, eux, seront ceux qui utilise le back-end de l'application. I
 
 Les directeurs de thèse, quant à lui, ne pourra qu'accéder et annoter les informations renseignées par le chercheur et pourra demander l'accès aux protocoles et aux données, comme pour le méthodologue. Enfin l'administrateur, lui pourra accéder à tout car il sera surtout présent pour empêcher les problèmes d'accès ou de droit des autres utilisateurs.
 
-Techniques : cf Etienne
+Techniques
+
+Application web en Python
 
 Fonctionnalités  génériques 
 - gérer le Versionning guides, 
