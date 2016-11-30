@@ -12,7 +12,7 @@ Les chercheurs n'utiliseront que le front-end et devront pouvoir créer, modifie
 
 Les méthodologues, eux, seront ceux qui utilise le back-end de l'application. Ils devront avoir la possibilité de créer et modifier les guides et les règles de décisions, documenter et modifier les préconisations liées aux méthodes, accéder et annoter les informations rentrées par le chercheur et enfin pourvoir demander l'accès aux protocoles et aux données au chercheur qui est à l'origine du projet ou de l'étude. 
 
-Les directeurs de thèse, quant à lui, ne pourra qu'accéder et annoter les informations renseignées par le chercheur. Il pourra aussi demander l'accès aux protocoles et aux données, comme pour le méthodologue. Enfin l'administrateur, lui pourra accéder à tout car il sera surtout présent pour empêcher les problèmes d'accès ou de droit des autres utilisateurs.
+Les directeurs de thèse, quant à lui, ne pourra qu'accéder et annoter les informations renseignées par le chercheur et pourra demander l'accès aux protocoles et aux données, comme pour le méthodologue. Enfin l'administrateur, lui pourra accéder à tout car il sera surtout présent pour empêcher les problèmes d'accès ou de droit des autres utilisateurs.
 
 Techniques : cf Etienne
 
