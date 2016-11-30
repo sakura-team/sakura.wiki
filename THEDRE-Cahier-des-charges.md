@@ -6,9 +6,9 @@ La finalité de cette partie du projet sera la réalisation d'une application we
 
 Ainsi, les chercheurs, actuels et futurs, pourront utiliser cette application pour la création de projet, ou d'étude, dans le cadre de leur recherche en employant la méthode THEDRE, accompagné de méthodologue et encadré, pour les doctorant, par un directeur de thèse. Cette méthode suit les pratiques du chercheur, de la formulation de l'objectif de la recherche au choix de publication ou d'approfondissement de la recherche si les résultats obtenus ne sont pas suffisants ou incohérents. 
 
-L'application sera donc prévu pour différents utilisateurs, à savoir, les chercheurs, les méthodologues, les directeurs de thèses et les administrateurs. Chaque utilisateur pourra faire différentes actions en fonction de son ou ses rôles. Les chercheurs devront pouvoir créer, modifier, supprimer des protocoles expérimentaux, exporter le protocole en format RTF ou l'imprimer au format PDF. Gérer mes collaborateurs participant à l'étude, ajouter des collaborateur, retirer 
-les utilisateurs peuvent cumuler les trois rôles.  
+L'application sera donc prévu pour différents utilisateurs, à savoir, les chercheurs, les méthodologues, les directeurs de thèses et les administrateurs. Chaque utilisateur pourra faire différentes actions en fonction de son ou ses rôles, car faut savoir que un utilisateur peut cumuler différents rôles. Un chercheur pourrait être méthodologue sur un autre projet ou un méthodologue pourrait avoir le rôle de directeur de thèse pour un doctorant. 
 
+Les chercheurs passeront toujours par le front-end et devront pouvoir créer, modifier, supprimer des protocoles expérimentaux, exporter le protocole en format RTF ou l'imprimer au format PDF, accéder au données générique du protocole ainsi qu'à ses autres protocoles existant. Gérer les collaborateurs participant à l'étude, ajouter ou retirer des collaborateurs, si le chercheur est doctorant, il doit obligatoirement ajouter un directeur de thèse, et leurs donner des accès en fonction des besoins. Le chercheur pourra décrire les données expérimentales, télécharger les données quelque soit leurs formats (audio, video, texte,...).
 
 Utilisateurs
 les utilisateurs peuvent cumuler les trois rôles. 
