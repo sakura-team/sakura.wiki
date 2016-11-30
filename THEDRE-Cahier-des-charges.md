@@ -64,7 +64,7 @@ Tâches
 - créer la bd à partir des guides 
 - créer la bd pour gérer le versionning
     * Création de 2 bases de données par étape : une pour stocker les guides et leurs versions, et une autre pour stocker les données. La base des données évoluera au fur et à mesure des nouvelles questions des guides. Si des questions sont supprimées, les requêtes changeront, mais il n'y aura pas de données supprimées.
-     OU
+    * OU
     * Création d' une base de donnée par étape et par version de guide. ce modèle serait probablement plus compliqué à gérer mais a l'avantage de ne pas pouvoir avoir de champ nul. Aucune base de donnée ne serait supprimée pour garder un archivage.
 
 - organiser les droits d'accès => selon les utilisateurs méthodologue/chercheur/directeur de thèse 
