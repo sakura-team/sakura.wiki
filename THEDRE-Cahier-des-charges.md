@@ -14,6 +14,43 @@ Les méthodologues, eux, seront ceux qui utilise le back-end de l'application. I
 
 Les directeurs de thèse, quant à lui, ne pourra qu'accéder et annoter les informations renseignées par le chercheur et pourra demander l'accès aux protocoles et aux données, comme pour le méthodologue. Enfin l'administrateur, lui pourra accéder à tout car il sera surtout présent pour empêcher les problèmes d'accès ou de droit des autres utilisateurs.
 
+=> méthodologue=> gérer en back end
+- créer les guides 
+- modifier les guides
+- créer les règles décisions
+- modifier les règles de décisions
+- documenter les préconisations liées aux méthodes
+- pouvoir modifier les préconisations
+- accéder aux informations rentrées par le chercheur
+- annoter les informations rentrées par le chercheur
+- demander l'accès aux protocoles => envoi d'un mail au propriétaire
+- demander l'accès aux données => envoi d'un mail au propriétaire
+
+=> chercheur => front end
+
+- créer le protocole expérimental (propriétaire) 
+- dans le cas des doctorants => envoi d'un mail au directeur de thèse 
+- modifier le protocole expérimental
+- supprimer  le protocole expérimental
+- exporter le protocole expérimental => RTF
+- imprimer le protocole expérimental => pdf 
+- partager le protocole =:> entrer une adresse mail 
+- partager les données 
+- gérer les collaborateurs (ajouter, enlever, ... ) 
+- décrire les données
+- télécharger les données expérimentales
+- télécharger des audio et des vidéos
+- avoir accès aux protocoles existants / les siens => liste 
+- Avoir accès aux données génériques du protocole 
+
+=> directeur de thèse => front end 
+- accéder aux informations rentrées par le chercheur
+- annoter les informations rentrées par le chercheur
+- demander l'accès aux protocoles => envoi d'un mail au propriétaire
+- demander l'accès aux données => envoi d'un mail au propriétaire
+
+=>   Administrateur : Accès à tout.
+
 Techniques
 
 Application web en Python
