@@ -6,52 +6,13 @@ La finalité de cette partie du projet sera la réalisation d'une application we
 
 Ainsi, les chercheurs, actuels et futurs, pourront utiliser cette application pour la création de projet, ou d'étude, dans le cadre de leur recherche en employant la méthode THEDRE, accompagné de méthodologue et encadré, pour les doctorant, par un directeur de thèse. Cette méthode suit les pratiques du chercheur, de la formulation de l'objectif de la recherche au choix de publication ou d'approfondissement de la recherche si les résultats obtenus ne sont pas suffisants ou incohérents. 
 
-L'application sera donc prévu pour différents utilisateurs, à savoir, les chercheurs, les méthodologues, les directeurs de thèses et les administrateurs. Chaque utilisateur pourra faire différentes actions en fonction de son ou ses rôles, car faut savoir que un utilisateur peut cumuler différents rôles. Un chercheur pourrait être méthodologue sur un autre projet ou un méthodologue pourrait avoir le rôle de directeur de thèse pour un doctorant. 
+L'application sera donc prévue pour différents utilisateurs, à savoir, les chercheurs, les méthodologues, les directeurs de thèse et les administrateurs. Chaque utilisateur pourra faire différentes actions en fonction de son ou ses rôles, car il faut savoir qu'un utilisateur peut cumuler différents rôles. Un chercheur pourrait être méthodologue sur un autre projet ou un méthodologue pourrait avoir le rôle de directeur de thèse pour un doctorant. 
 
-Les chercheurs passeront toujours par le front-end et devront pouvoir créer, modifier, supprimer des protocoles expérimentaux, exporter le protocole en format RTF ou l'imprimer au format PDF, accéder au données générique du protocole ainsi qu'à ses autres protocoles existant. Gérer les collaborateurs participant à l'étude, ajouter ou retirer des collaborateurs, si le chercheur est doctorant, il doit obligatoirement ajouter un directeur de thèse, et leurs donner des accès en fonction des besoins. Le chercheur pourra décrire les données expérimentales, télécharger les données quelque soit leurs formats (audio, video, texte,...).
+Les chercheurs n'utiliseront que le front-end et devront pouvoir créer, modifier, supprimer des protocoles expérimentaux, exporter le protocole en format RTF ou l'imprimer au format PDF, accéder au données générique du protocole ainsi qu'à ses autres protocoles existant. Gérer les collaborateurs participant à l'étude, ajouter ou retirer des collaborateurs, si le chercheur est doctorant, il doit obligatoirement ajouter un directeur de thèse, et leur donner des accès en fonction des besoins. Le chercheur pourra décrire les données expérimentales, télécharger les données quels que soient leurs formats (audio, vidéo, texte, ...).
 
-Utilisateurs
-les utilisateurs peuvent cumuler les trois rôles. 
+Les méthodologues, eux, seront ceux qui utilise le back-end de l'application. Ils devront avoir la possibilité de créer et modifier les guides et les règles de décisions, documenter et modifier les préconisations liées aux méthodes, accéder et annoter les informations rentrées par le chercheur et enfin pourvoir demander l'accès aux protocoles et aux données au chercheur qui est à l'origine du projet ou de l'étude. 
 
-=> méthodologue=> gérer en back end
-- créer les guides 
-- modifier les guides
-- créer les règles décisions
-- modifier les règles de décisions
-- documenter les préconisations liées aux méthodes
-- pouvoir modifier les préconisations
-- accéder aux informations rentrées par le chercheur
-- annoter les informations rentrées par le chercheur
-- demander l'accès aux protocoles => envoi d'un mail au propriétaire
-- demander l'accès aux données => envoi d'un mail au propriétaire
-
-=> chercheur => front end
-
-- créer le protocole expérimental (propriétaire) 
-- dans le cas des doctorants => envoi d'un mail au directeur de thèse 
-- modifier le protocole expérimental
-- supprimer  le protocole expérimental
-- exporter le protocole expérimental => RTF
-- imprimer le protocole expérimental => pdf 
-- partager le protocole =:> entrer une adresse mail 
-- partager les données 
-- gérer les collaborateurs (ajouter, enlever, ... ) 
-- décrire les données
-- télécharger les données expérimentales
-- télécharger des audio et des vidéos
-- avoir accès aux protocoles existants / les siens => liste 
-- Avoir accès aux données génériques du protocole 
-
-=> directeur de thèse => front end 
-- accéder aux informations rentrées par le chercheur
-- annoter les informations rentrées par le chercheur
-- demander l'accès aux protocoles => envoi d'un mail au propriétaire
-- demander l'accès aux données => envoi d'un mail au propriétaire
-
-=>   Administrateur : Accès à tout.
-
----Fonctionnalité ?---
-L'application devra, aussi, disposer d'un back-end servant à la modification de la méthodologie, d'une étude ou d'un projet, par le méthodologue en lien avec ladite étude ou ledit projet, ainsi que d'un front-end qui sera, quant à lui, pour le chercheur.
+Les directeurs de thèse, quant à lui, ne pourra qu'accéder et annoter les informations renseignées par le chercheur. Il pourra aussi demander l'accès aux protocoles et aux données, comme pour le méthodologue. Enfin l'administrateur, lui pourra accéder à tout car il sera surtout présent pour empêcher les problèmes d'accès ou de droit des autres utilisateurs.
 
 Techniques : cf Etienne
 
