@@ -7,8 +7,11 @@ Voir [**cette page**](Intro).
 # Fonctionnalités
 Voir [**cette page**](Fonctionnalités).
 
-### Internal APIs
-See [**this page**](APIs).
+# Documentation technique
+## Architecture
+Voir [**cette page**](Archi).
+## APIs
+Voir [**cette page**](APIs).
 
 
 
