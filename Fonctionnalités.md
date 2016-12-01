@@ -5,7 +5,7 @@
 
 
 ### Maquettes 
-V1 : 
+V1 : https://mycore.core-cloud.net/public.php?service=files&t=36f16d68196f88b95da364f2994c62fc
 
 ### Fonctionnalités liées à la capitalisation des données => 
 **INTERFACE WEB CAPITALISATION DATA** 
