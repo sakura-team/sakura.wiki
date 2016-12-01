@@ -3,6 +3,10 @@
 <p>2-	Définir des droits d’accès aux autres utilisateurs 
 <p>3-	Gérer la persistance de la plateforme
 
+
+### Maquettes 
+V1 : 
+
 ### Fonctionnalités liées à la capitalisation des données => 
 **INTERFACE WEB CAPITALISATION DATA** 
 
