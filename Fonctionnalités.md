@@ -12,26 +12,29 @@ LIST
 <p> 1-Visualiser l’ensemble des jeux de données  
 <p> 2-Rechercher des jeux de données  
 <p> 3-Avoir un tableau de bord des données ( nombre, stat descriptive) 
+<p> 4-Accéder à un jeu de données particulier pour voir les métadata et les données associées
 
 <p>CREATE
 <p> 1-Documenter par des métadata les données
 <p> 2-Déposer des nouvelles données sur la base SAKURA, => Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. 
 <p> 3-Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
 <p> 4-Gérer les accès aux données  (public/privé et par noms d'utilisateurs) 
-<p> 5- Gérer des données déposées sur la base SAKURA (modifier les metadata, en supprimer; ajouter des données, en supprimer)
+<p> 5- Gérer des données déposées sur la base SAKURA (modifier les métadata, en supprimer; ajouter des données, en supprimer)
 <p> 6- Gérer le ‘versionning’ des données,
 
 
-
-<p>**Intégrer des BD existantes**
-
-<p>1) Accéder à des BD existantes :  geotweets, UT, OSM, ….
-<p>
-
-<p>**Accéder aux données de SAKURA**
+### Fonctionnalités liées à la construction des worflow de traitement des  données 
+<p> 1-Accéder à des BD existantes :  geotweets, UT, OSM, ….
+<p> 2-Accéder à des opérateurs existants
+<p> 3-Accéder à des opéretauers externes (exemple R ?, ou voir si on reprndre l'idée de UT)
 
 
-### Fonctionnalités pour accompagner l'utilisateur de Sakura 
+### Fonctionnalités pour capitaliser les protocoles expérimentaux (Etudiants W1C)
+
+LIST 
+<p> 1-Visualiser l’ensemble des protocoles  
+<p> 2-Rechercher des protocoles
+<p> 3-Accéder à un protocole en particulier
 
 <p> 1) aider à la construction de protocoles expérimentaux (groupe d'étudiants W3C) 
 
