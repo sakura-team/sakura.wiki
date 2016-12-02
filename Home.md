@@ -1,24 +1,22 @@
 
-**Objectif:**
-Développer et déployer Panteda (interface et serveur) sur une machine virtuelle, et les démons sur UnderTracks et GeoTweet. Réflechir et éventuellement intégrer opérateur de visu de Renaud Blanch.
 
-**Deadline:** 
-Fin février 2017
+Ce document décrit le travail à faire pour mener à bien le projet SAKURA.
 
-**Répartition des tâches:**
+# Introduction
+Voir [**cette page**](Intro).
 
-Etienne: serveur: 
-- refonte propre
+# Fonctionnalités
+Voir [**cette page**](Fonctionnalités).
 
-Mike: interface
-- trouver la bonne bibliothèque de plomberie (jsplumb ou ...)
-- explorer la bib
-- implémenter l'interface
-- trouver une librairie pour décrire une interface web facilement (xml, python ?)
+# Documentation technique
+## Architecture
+Voir [**cette page**](Archi).
+## APIs
+Voir [**cette page**](APIs).
 
-**Infos:**
-- La description des données et le chargement des données se fera dans un opérateur Panteda.
-- Comment gérer les visu "feuille" (après un calcul).
-- Comment gérer la réinjection d'un résultat de visu interactive.
+
+
+
+
 
 
