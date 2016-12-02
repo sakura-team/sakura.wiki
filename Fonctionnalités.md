@@ -12,13 +12,14 @@ LIST
 <p> 1-Visualiser l’ensemble des jeux de données  
 <p> 2-Rechercher des jeux de données  
 <p> 3-Avoir un tableau de bord des données ( nombre, stat descriptive) 
-CREATE
-<p> 1-Documenter et déposer des nouvelles données sur la base SAKURA	, Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. => web Intégrer des nouvelles données 
-<p> 2-Accompagner la structuration des données (quali/quanti/ explicatif expliqué)=> web 
-<p> 3-Gérer les accès aux données  (public/privé et par noms d'utilisateurs) 
-<p>2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)=> web 
-<p>3)Gérer des données déposées sur la base SAKURA => web 
-<p>5)Gérer le ‘versionning’ des données,
+
+<p>CREATE
+<p> 1-Documenter par des métadata les données
+<p> 2-Déposer des nouvelles données sur la base SAKURA, => Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. 
+<p> 3-Accompagner la structuration des données (quali/quanti/ explicatif expliqué)
+<p> 4-Gérer les accès aux données  (public/privé et par noms d'utilisateurs) 
+<p> 5- Gérer des données déposées sur la base SAKURA (modifier les metadata, en supprimer; ajouter des données, en supprimer)
+<p> 6- Gérer le ‘versionning’ des données,
 
 
 
