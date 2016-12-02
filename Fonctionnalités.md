@@ -9,14 +9,13 @@ V1 : https://mycore.core-cloud.net/public.php?service=files&t=36f16d68196f88b95d
 
 ### Fonctionnalités liées à la capitalisation (LIST & CREATE) des données 
 LIST 
-<p> Visualiser l’ensemble des jeux de données  
-<p> Rechercher des jeux de données  
-<p> Avoir un tableau de bord des données ( nombre, stat descriptive) 
+<p> 1-Visualiser l’ensemble des jeux de données  
+<p> 2-Rechercher des jeux de données  
+<p> 3-Avoir un tableau de bord des données ( nombre, stat descriptive) 
 CREATE
-<p> Documenter et déposer des nouvelles données sur la base SAKURA	, Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. => web Intégrer des nouvelles données 
-<p>4) Gérer les accès aux données  (public/privé) 
-<p>**Intégrer des nouvelles données  ** 
-<p>1)
+<p> 1-Documenter et déposer des nouvelles données sur la base SAKURA	, Pouvoir créer sa propre base de données en prenant appui sur ce qui a été fait sur Undertracks. => web Intégrer des nouvelles données 
+<p> 2-Accompagner la structuration des données (quali/quanti/ explicatif expliqué)=> web 
+<p> 3-Gérer les accès aux données  (public/privé et par noms d'utilisateurs) 
 <p>2)Accompagner la structuration des données (quali/quanti/ explicatif expliqué)=> web 
 <p>3)Gérer des données déposées sur la base SAKURA => web 
 <p>5)Gérer le ‘versionning’ des données,
