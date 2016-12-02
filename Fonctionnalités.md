@@ -31,12 +31,14 @@ LIST
 
 ### Fonctionnalités pour capitaliser les protocoles expérimentaux (Etudiants W1C)
 
-LIST 
+<p>LIST 
 <p> 1-Visualiser l’ensemble des protocoles  
 <p> 2-Rechercher des protocoles
-<p> 3-Accéder à un protocole en particulier
-
-<p> 1) aider à la construction de protocoles expérimentaux (groupe d'étudiants W3C) 
+<p> 3-Accéder à un protocole en  particulier pour voir les informations associées au protocole
+<p>CREATE
+<p> 1-Construire des protocoles expérimentaux (groupe d'étudiants W3C) 
+<p> 2- pour le méthodologue, pouvoir modifier les questions pour construire les protocoles expérimentaux
+<p> 4- pour le méthodologue, rentrer les règles de choix d'une méthode de production des données et les préconisations pour la  méthode choisie
 
 
 ### Fonctionnalités pour capitaliser les opérateurs du laboratoire 
