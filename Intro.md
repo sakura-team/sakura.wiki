@@ -1,5 +1,5 @@
 ### Organisation du projet 
-Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière indépendantes sur certaines fonctionnalités pour obtenir un tout cohérent. Les fonctionnalités seront développées par les ingénieurs associés au projet, des ingénieurs contractuels ou des stagiaires. 
+Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière indépendante sur certaines fonctionnalités pour obtenir un tout cohérent. Les fonctionnalités seront développées par les ingénieurs associés au projet, des ingénieurs contractuels ou des stagiaires. 
 
 ### Interface Homme machine de Sakura
 - L'utilisation de  Sakura se fait par un browser
