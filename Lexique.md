@@ -1,17 +1,3 @@
-### TACHES
-<p> **list** => lister le contenu s'applique aux protocol, datasets, operators, analyses, results
-<p> **create** => permet de créer un objet 
-<p> pour les protocols, datasets, results => via l'application web
-<p> pour les operators et les analyses => via l'application de workflow
-<p> **modifier** => permet de modifier  un objet 
-<p> pour les protocoles, datasets, results => via l'application web
-<p> pour les operators, les analyses => via l'application de workflow
-<p> **supprimer** => permet de supprimer un objet 
-<p> pour les protocoles, les datasets, les results => via l'application web
-<p> pour les operators et les analyses => via l'application de workflow
-
-
-
 ### OBJETS
 <p> **Protocol** : Suite d'instructions précises et détaillées mentionnant toutes les opérations à effectuer. Sur Sakura, les protocoles concernent les opérations à effectuer pour réaliser des expérimentations afin de construire et d'évaluer les outils produits par la recherche en informatique.  
 <P>
@@ -31,5 +17,8 @@
 <P>
 <p>**daemon_data**: Daemon qui permet d'accéder à des jeux de données externes 
 <p>**daemon_operator** : Daemon qui permet d'accéder à des opérateurs externes
+
+### LIENS OBJETS et TACHES selon les APPLICATIONS
+
 
 
