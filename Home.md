@@ -5,6 +5,8 @@ Ce document décrit le travail à faire pour mener à bien le projet SAKURA.
 # Introduction
 Voir [**cette page**](Intro).
 
+# Lexique
+Voir [**cette page**](Lexique).
 # Fonctionnalités
 Voir [**cette page**](Fonctionnalités).
 
