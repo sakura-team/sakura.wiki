@@ -19,7 +19,7 @@
 <p>**daemon_operator** : Daemon qui permet d'accéder à des opérateurs externes
 
 ### LIENS OBJETS et TACHES selon les APPLICATIONS
-![liens](https://github.com/eduble/sakura/blob/master/objet_taches_appli_V20161205.png)
+![liens](https://github.com/eduble/sakura/blob/wiki-files/objet_taches_appli_V20161205.png)
 
 
 
