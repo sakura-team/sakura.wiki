@@ -35,7 +35,8 @@ with `<opclass>` as follows:
     op-cls-id: <operator-class-id>,
     op-cls-name: <operator-class-name>,
     daemon-id: <daemon-id>,
-    tags: [ <tag>, ... ]
+    tags: [ <tag>, ... ],
+    icon: <svg>
 }
 ```
 
