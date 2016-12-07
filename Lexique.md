@@ -20,10 +20,10 @@ Un operateur dit "blank operator" permet de développer un operateur en python l
 
 ### LIENS OBJETS et TACHES selon les APPLICATIONS
 
-|        |Protocol    |Data Sakura|Data externe(geotweets, OSM)|Operator     |Analyses     |Results     |
-|--------|------------|-----------|----------------------------|-------------|-------------|------------|
-|List    |web         |web ou API |web                         |web          |web          |web         |
-|Create  |web (thedre)|web ou API |                            |web (worflow)|web (worflow)|web (hubble)|
-|Modify  |web (thedre)|web ou API |                            |web (worflow)|web (worflow)|web (hubble)|
-|Delete  |web (thedre)|web ou API |                            |web (worflow)|web (worflow)|web (hubble)|
-|Register|            |           |Config. *Daemon*            |             |             |            |
+|        |Protocol    |Data Sakura|Data externe (geotweets, OSM)|Operator     |Analyses     |Results     |
+|--------|------------|-----------|-----------------------------|-------------|-------------|------------|
+|List    |web         |web ou API |web                          |web          |web          |web         |
+|Create  |web (thedre)|web ou API |                             |web (worflow)|web (worflow)|web (hubble)|
+|Modify  |web (thedre)|web ou API |                             |web (worflow)|web (worflow)|web (hubble)|
+|Delete  |web (thedre)|web ou API |                             |web (worflow)|web (worflow)|web (hubble)|
+|Register|            |           |Config. *Daemon*             |             |             |            |
