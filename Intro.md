@@ -1,6 +1,19 @@
 ### Organisation du projet 
 Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière indépendante sur certaines fonctionnalités pour obtenir un tout cohérent. Les fonctionnalités seront développées par les ingénieurs associés au projet, des ingénieurs contractuels ou des stagiaires. 
 
+### Spécifications
+SAKURA doit permettre de
+- Capitaliser des données expérimentales (expés du laboratoire, plateforme A4H)
+- Intégrer des bases existantes au laboratoire (Geotweets, OSM) 
+- Capitaliser des opérateurs de traitements de données produits par les équipes pour les diffuser
+- Disposer d'une plateforme de construction de scénarios d'analyse
+- Capitaliser les scénarios d'analyse
+- D'assister les doctorants dans la création des protocoles expérimentaux dans la recherche en informatique centrée humain
+- D'exporter les données en format RDF (perscydo)
+- D'être une vitrine de démonstration pour le laboratoire sur les travaux autour des données 
+
+
+
 ### Interface Homme machine de Sakura
 - L'utilisation de  Sakura se fait par un browser
 - La capitalisation des données, des opérateurs et des scénarios d'analyse se fait par une interface web classique
