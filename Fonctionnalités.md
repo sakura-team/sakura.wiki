@@ -3,6 +3,12 @@
 <p>2-	Définir des droits d’accès aux autres utilisateurs 
 <p>3-	Gérer la persistance de la plateforme
 
+### Rôles au moment dela créationdes utilsiateurs sakura : 
+=>indiquer si la personne a un rôle de méthpogologue 
+=> méthodologue
+=> chercheur
+=> utilisateurs 
+
 
 ### Maquettes 
 V1 : https://mycore.core-cloud.net/public.php?service=files&t=36f16d68196f88b95da364f2994c62fc
