@@ -3,17 +3,16 @@
 <p>2-	Définir des droits d’accès aux autres utilisateurs 
 <p>3-	Gérer la persistance de la plateforme
 
-### Rôles au moment dela créationdes utilsiateurs sakura : 
-=>indiquer si la personne a un rôle de méthpogologue 
-=> méthodologue
-=> chercheur
-=> utilisateurs 
-
+### Rôles au moment de la création des utilaateurs de Sakura : 
+=>indiquer si la personne a un rôle 
+* => méthodologue
+* => chercheur
+* => utilisateurs 
 
 ### Maquettes 
 **maquette globale**
 V1 : https://mycore.core-cloud.net/public.php?service=files&t=ffd92454814848f48bd86d813fc36867
-<p>**maquette onglet "results"**
+<p>**maquette onglet "results"** <=> Hubble 
 V1results => https://github.com/eduble/sakura/files/693176/maquette_bhubble_V1.pdf
 
 
