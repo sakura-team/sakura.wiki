@@ -3,7 +3,7 @@
 * Définir des droits d’accès aux autres utilisateurs 
 * Gérer la persistance de la plateforme
 
-### Rôles au moment de la création des utilaateurs de Sakura : 
+### Rôles au moment de la création des utilisateurs de Sakura : 
 =>indiquer si la personne a un rôle 
 * => méthodologue
 * => chercheur
