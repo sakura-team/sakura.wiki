@@ -11,7 +11,11 @@
 
 
 ### Maquettes 
+**maquette globale**
 V1 : https://mycore.core-cloud.net/public.php?service=files&t=ffd92454814848f48bd86d813fc36867
+**maquette onglet "results"**
+V1results => https://github.com/eduble/sakura/files/693176/maquette_bhubble_V1.pdf
+
 
 ### Fonctionnalités liées à la capitalisation (LIST & CREATE) des données 
 LIST 
