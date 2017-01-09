@@ -14,7 +14,8 @@ Voir [**cette page**](Archi).
 ## APIs
 Voir [**cette page**](APIs).
 
-
+## CR
+Voir [**cette page**](CR).
 
 
 
