@@ -3,7 +3,7 @@
 
 **Datasets** : Jeux de données décrits avec des métadonnées. Ces jeux de données sont de deux types :
 
-1. les jeux de données créés via le système Sakura. Deux moyens sont fournis pour spécifier les métadonnées et importer les données de ces datasets :
+1. les jeux de données  via le système Sakura. Deux moyens sont fournis pour spécifier les métadonnées et importer les données de ces datasets :
    * En utilisant l'interface web (métadonnées + import de fichier CSV)
    * En utilisant l'API (métadonnées + envoi de données en temps réel ou non)
 
