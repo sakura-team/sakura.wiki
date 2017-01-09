@@ -11,7 +11,7 @@
 
 
 ### Maquettes 
-V1 : https://mycore.core-cloud.net/public.php?service=files&t=36f16d68196f88b95da364f2994c62fc
+V1 : https://mycore.core-cloud.net/public.php?service=files&t=ffd92454814848f48bd86d813fc36867
 
 ### Fonctionnalités liées à la capitalisation (LIST & CREATE) des données 
 LIST 
