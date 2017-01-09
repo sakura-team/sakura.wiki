@@ -1,7 +1,7 @@
 ### Fonctionnalités génériques
-<p>1-	Gérer les utilisateurs (créer, modifier, supprimer)
-<p>2-	Définir des droits d’accès aux autres utilisateurs 
-<p>3-	Gérer la persistance de la plateforme
+* Gérer les utilisateurs (créer, modifier, supprimer)
+* Définir des droits d’accès aux autres utilisateurs 
+* Gérer la persistance de la plateforme
 
 ### Rôles au moment de la création des utilaateurs de Sakura : 
 =>indiquer si la personne a un rôle 
