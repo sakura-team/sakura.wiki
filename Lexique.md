@@ -1,5 +1,5 @@
 ### OBJETS
-**Experimental procedure** : Suite d'instructions précises et détaillées mentionnant toutes les opérations à effectuer lors d'une expérimentation. Sur Sakura, les protocoles concernent les opérations à effectuer pour réaliser des expérimentations afin de construire et d'évaluer les outils produits par la recherche en informatique.
+**Protocol** : Suite d'instructions précises et détaillées mentionnant toutes les opérations à effectuer lors d'une expérimentation. Sur Sakura, les protocoles concernent les opérations à effectuer pour réaliser des expérimentations afin de construire et d'évaluer les outils produits par la recherche en informatique.
 
 **Datasets** : Jeux de données décrits avec des métadonnées. Ces jeux de données sont de deux types :
 
