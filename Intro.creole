@@ -16,11 +16,13 @@
 
 **Interface homme machine de Sakura**
 <p>
+
 - L'utilisation de Sakura se fait par un browser
 - La capitalisation des données, des opérateurs et des scénarios d'analyse se fait par une interface web classique
 - l'analyse des données se fait par un workflow d'analyse de données 
 
 **Utilisateurs de SAKURA **
+<p>
 <p>
 - Des chercheurs qui ont besoin de données pour tester des opérateurs : - trouver des données qui correspondent à des 'critères'   - exporter des données pour pouvoir tester des opérateurs  chez lui - déposer des opérateurs pour pouvoir les diffuser - faire de l'analyse des données sur le workflow - décrire ces analyses - avoir accès à des bases connues (geotweets, osm, UT ... ) 
 <p>
