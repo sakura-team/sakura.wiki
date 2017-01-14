@@ -53,10 +53,13 @@ Les directeurs de thèse, quant à lui, ne pourra qu'accéder et annoter les inf
 
 Techniques
 
-Application web en Python
+Le projet étant l'application web, nous pouvons distinguer trois parties distinctes, l'application du côté serveur, l'application du côté client et enfin la base de données. C'est trois partie utiliseront une technologie différentes : 
+- L'application du côté serveur est réaliser en Python. Cette partie de l'application ne sera de notre ressors.
+- La base de données est réaliser avec PostgreSQL.
+- L'application du côté client est réaliser en JavaScript. C'est de cette partie dont nous allons nous occuper.
 
 Fonctionnalités  génériques 
-- gérer le Versionning guides, 
+- gérer le Versionning guides 
 - gérer le versionning des données d'un formulaire
 - gérer le versionning des données expérimentales
 
