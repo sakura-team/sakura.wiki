@@ -31,6 +31,16 @@ In order to display markers on the map, a data flow is setup:
 
 `OpSrc --A--> Map --B1--> User`
 
-This allows to minimize the data that is sent up to the user.
+The Map operator discards any unrelevant data (markers outside the map region currently displayed, or any additional data column from input), which allows to minimize data transfers up to the User (and to discharge the client-side software from having to perform this filtering).
 
-This operator also allows the user to select a ROI by drawing a polygon. 
+When the User interacts with the map (move, zoom in and out), some events are sent to the Map operator and caught on daemon's side, allowing to alter its behaviour (e.g. the set of markers visible on the map has to be recomputed). 
+
+Note that UI events are not considered a part of the data flow.
+* That would mean that the Map operator would have to "pull" events from the UI. Thus we would have to handle, on the UI side, asynchronous requests from the hub, which would add much complexity. 
+* Sakura's design is oriented towards server-side computing, for performance reasons. Allowing the data flow to run through the GUI could lead operator developers to implement high processing complexity on the client side.
+
+UI events are just a way to alter the operator's behaviour.
+
+This operator also allows the user to select a ROI by drawing a polygon.
+
+![map-operator-workflow.png](https://github.com/eduble/sakura/wiki/images/map-operator-workflow-2.png)
