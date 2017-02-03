@@ -10,6 +10,10 @@ For example, if the user displays an operator's output page 1, we compute and tr
 This implies that we have a **pull-based model**:
 - The GUI pulls data from an operator.
 - An operator pulls data from its source operators.
+
+By linking elements this way, we build a **data flow**.
+**The last element of the data flow is always the GUI.**
+
 This is easily and efficiently implemented by using python generators (cf. the _yield_ keyword).
 
 Some operators may provide advanced interactive visualization.
