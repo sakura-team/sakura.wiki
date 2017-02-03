@@ -39,12 +39,15 @@ The Map operator discards any unrelevant data (markers outside the map region cu
 
 When the User interacts with the map (move, zoom in and out), some events are sent to the Map operator and caught on daemon's side, allowing to alter its behaviour (e.g. the set of markers visible on the map has to be recomputed). 
 
-Note that UI events are not considered a part of the data flow.
-* That would mean that the Map operator would have to "pull" events from the UI. Thus we would have to handle, on the UI side, asynchronous requests from the hub, which would add much complexity. 
+Note that UI events are not considered a part of the data flow. Some notes about this design choice:
+* If UI events where part of the data flow, that would mean that the Map operator would have to "pull" events from the UI. Thus we would have to handle, on the UI side, asynchronous requests from the hub, which would add much complexity. 
 * Sakura's design is oriented towards server-side computing, for performance reasons. Allowing the data flow to run through the GUI could lead operator developers to implement high processing complexity on the client side.
+* The data flow does not match well some of the UI events. For example, the user may want to redraw a polygon for better precision. This implies registering a polygon, deleting it, registering another one. But the deletion cannot be handled in a flow.
 
-UI events are just a way to alter the operator's behaviour.
+As a result: UI events are just a way to alter the operator's behaviour.
 
-This operator also allows the user to select a ROI by drawing a polygon.
+When the user selects a ROI (by drawing a polygon), this action is notified to the Map operator instance on daemon's side (as a UI event).
+
+After this, the operator is able to output only the markers contained in this ROI. The user might want to check the effect of this on the rest of the workflow, as illustrated below: 
 
 ![map-operator-workflow.png](https://github.com/eduble/sakura/wiki/images/map-operator-workflow-2.png)
