@@ -33,7 +33,7 @@ Here is a sample workflow using this operator:
 On this drawing, the user clicked on the "Map" tab of the operator.
 In order to display markers on the map, a data flow is setup:
 
-`OpSrc --A--> Map --B1--> User`
+`OpSrc --A--> Map --B1--> GUI (Map operator)`
 
 The Map operator discards any unrelevant data (markers outside the map region currently displayed, or any additional data column from input), which allows to minimize data transfers up to the User (and to discharge the client-side software from having to perform this filtering).
 
@@ -51,3 +51,7 @@ When the user selects a ROI (by drawing a polygon), this action is notified to t
 After this, the operator is able to output only the markers contained in this ROI. The user might want to check the effect of this on the rest of the workflow, as illustrated below: 
 
 ![map-operator-workflow.png](https://github.com/eduble/sakura/wiki/images/map-operator-workflow-2.png)
+
+In this case, the following data flow is setup:
+
+`OpSrc --A--> Map --B2--> OpDst --C--> GUI (OpDst output view)`
