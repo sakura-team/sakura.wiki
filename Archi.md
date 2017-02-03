@@ -48,7 +48,7 @@ As a result: **UI events are just a way to alter the operator's behaviour**.
 
 When the user selects a ROI (by drawing a polygon), this action is notified to the Map operator instance on daemon's side (as a UI event).
 
-After this, the operator is able to output only the markers contained in this ROI. The user might want to check the effect of this on the rest of the workflow, as illustrated below: 
+After this, the Map operator is able to output only the markers contained in this ROI. The user might want to check the effect of this on the rest of the workflow, as illustrated below: 
 
 ![map-operator-workflow.png](https://github.com/eduble/sakura/wiki/images/map-operator-workflow-2.png)
 
