@@ -1,5 +1,5 @@
 ### Fonctionnalités globales 
-* les actions rélisées sur l'interface sakura doivent être tracées dans un fichier de log, avce pour infromation, time stamp (aaaa/mm/dd hh:mm:ss.ms), le code utilisateur, la page sur laquelle il se situe et le fonctionnalités utilisées. Un seul fichier est constitué. 
+* les actions rélisées sur l'interface sakura doivent être tracées dans un fichier de log, avec les variables suivantes :  time stamp (aaaa/mm/dd hh:mm:ss.ms), le code utilisateur, la page sur laquelle il se situe et les fonctionnalités utilisées. Un seul fichier est constitué. (Nous pourrons nous servir de ces données pour améliorer l'interface et aussi tester des algos du labo et diffuser ces données).  
 
 ### Fonctionnalités génériques
 * Gérer les utilisateurs (créer, modifier, supprimer)
