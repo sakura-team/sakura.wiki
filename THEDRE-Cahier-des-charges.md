@@ -73,13 +73,7 @@ Tâches
 - organiser les droits d'accès => selon les utilisateurs méthodologue/chercheur/directeur de thèse 
 - organiser la gestion des collaborateurs 
 
-TO do list 
-- contacter Etienne : OK
-- organiser la gestion des utilisateurs =>OK use cases 
-- compléter le cahier des charges  => ok 
-- aller voir les applications pour suivi de processus guider par des outils => ex du BPMN pour cosntruire de manière semi-automatique des applications 
-- créer le modèle conceptuel
-- faire les swimming lane 
+
 
 
 
