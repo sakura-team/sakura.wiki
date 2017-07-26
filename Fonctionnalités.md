@@ -1,7 +1,9 @@
 ### Fonctionnalités globales 
 * les actions rélisées sur l'interface sakura doivent être tracées dans un fichier de log, avec les variables suivantes :  time stamp (aaaa/mm/dd hh:mm:ss.ms), le code utilisateur, la page sur laquelle il se situe et les fonctionnalités utilisées. Un seul fichier est constitué. (Nous pourrons nous servir de ces données pour améliorer l'interface et aussi tester des algos du labo et diffuser ces données).  
 
-### Fonctionnalités génériques
+### Fonctionnalités liées à la gestion des utilisateurs 
+Role : 
+- administrateur : tous les droits sur la plateforme : 
 * Gérer les utilisateurs (créer, modifier, supprimer)
 * Définir des droits d’accès aux autres utilisateurs 
 * Gérer la persistance de la plateforme
