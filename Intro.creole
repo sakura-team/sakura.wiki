@@ -1,7 +1,7 @@
 **Spécifications**
 
 SAKURA doit permettre de
-* Capitaliser des données expérimentales (expés du laboratoire, plateforme A4H,etc.)
+* Accompagner le chercheur dans la production des données expérimentales et capitaliser des données expérimentales (expés du laboratoire, plateforme A4H,etc.)
 * Intégrer des bases existantes au laboratoire (Geotweets, OSM) 
 * Capitaliser des opérateurs de traitements de données produits par les équipes pour les diffuser (IIHM, AMA, CONVECS,etc.)
 * Disposer d'une plateforme de construction de scénarios d'analyse
@@ -21,7 +21,7 @@ Le découpage du projet en fonctionnalités permet ainsi d'avancer de manière i
 * L'analyse des données se fait par un workflow d'analyse de données 
 
 **Utilisateurs de SAKURA **
-* Des chercheurs/doctorants  qui ont besoin d'être accompagnés pour suivre et tracer un processus de conduite de la recherche ([[https://github.com/sakura-team/sakura/wiki/THEDRE-Cahier-des-charges|modèle THEDRE]]). 
+* Des chercheurs/doctorants  qui ont besoin d'être accompagnés pour suivre et tracer un processus de conduite de la recherche ([[https://github.com/sakura-team/sakura/wiki/THEDRE-Cahier-des-charges|]]). 
 * Des chercheurs qui ont besoin de données pour tester des opérateurs : - trouver des données qui correspondent à des 'critères'   - exporter des données pour pouvoir tester des opérateurs  chez lui - déposer des opérateurs pour pouvoir les diffuser - faire de l'analyse des données sur le workflow - décrire ces analyses - avoir accès à des bases connues (geotweets, osm, UT ... ) 
 * Des chercheurs qui ont besoin d'analyser  des données: - trouver des opérateurs  qui correspondent à des 'critères'  pour analyser leurs données - déposer des données  pour pouvoir utiliser le workflow  et diffuser des données - faire de l'analyse des données sur le workflow - décrire ces analyses - obtenir des résultats d'analyses 
 * Des chercheurs qui ont besoin de produire des données : - avoir des aides à construction de protocoles expérimentaux - avoir les moyens de décrire les données  déposées - trouver des données qui correspondent à des 'critères' - importer les données sur la plateforme Sakura  - avoir des tableaux de bord de description des données déposées 
