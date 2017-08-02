@@ -1,13 +1,12 @@
 Description des scénarios d'usages pour le développement de l'interface
 
 ### Dépot de données 
-<font size="-10">
+<font size="7">
 <b>1. Nom - saisir les metadata sur les données déposées<br></b>
-* Description : l'utilisateur va saisir les informations générales sur les données qu'il va déposer <br>
-
+* Description : l'utilisateur va créer sa structure pour déposer les metadata sur les données qu'il va déposer et les saisir  <br>
 * Acteurs : tout utilisateur ayant le droit de créer un fichier de données<br>
-* Préalables : l'utilisateur s'est identiifé sur la plateforme, il a les droits de création<br>
-* Conséquence  : une structure est créée pour stocker les données et les metadonnées <br>
+* Préalables : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
+* Conséquence  : une structure est créée pour stocker les metadonnées. les metadonnées sont renseignées  <br>
 * Séquence d'évènements : <br>
 1- l'utilisateur remplit les champs obligatoires : nom du projet ; description du projet; date de production des données; contact(s) pour avoir des informations sur les données : nom et mail; <br>
 2- des champs sont renseignés de manière automatique : nom de l'utilisateur, date de création du projet sur Sakura. <br>
@@ -18,12 +17,9 @@ Description des scénarios d'usages pour le développement de l'interface
 7- l'utilisateur peut ajouter des images pour illustrer son projet <br>
 8- Si des images sont téléchargées l'une d’entre elle est choisie ou non  par l'utilisateur pour être affichée sur la liste des projets <br>
 
-
-
-
-
 * Exceptions : <br>
 
+<b>1. Nom - saisir les metadata sur les données déposées<br></b>
 
  
-
+<b>1. Nom - Calculer les indicateurs de qualité du dépot  données <br></b>
