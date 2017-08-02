@@ -13,7 +13,7 @@ Description des scénarios d'usages pour le développement de l'interface
 3- l'utilisateur peut ajouter des champs pour compléter la description des metada<br>
 4- l'utilisateur renseigne ces nouveaux champs <br>
 5- l'utilisateur peut ajouter des fichiers pour décrire la production des données ( P.ex. protocole expérimental, )<br>
-6- l'utilisateur peut ajouter des fichiers pour présenter les résultats produits avec ces données (p.ex. rapport d'analyse, publications, ... ) <br>
+6- l'utilisateur peut ajouter des fichiers pour présenter les résultats produits avec ses données (p.ex. rapport d'analyse, publications, ... ) <br>
 7- l'utilisateur peut ajouter des images pour illustrer son projet <br>
 8- Si des images sont téléchargées l'une d’entre elle est choisie ou non  par l'utilisateur pour être affichée sur la liste des projets <br>
 
