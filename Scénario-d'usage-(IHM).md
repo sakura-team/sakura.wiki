@@ -31,26 +31,28 @@ Description des scénarios d'usages pour le développement de l'interface
 **Séquence d'évènements** : <br>
 1- l'utilisateur crée une instance pour déposer un fichier. il renseigne les champs nom du fichier (celui qu'il aura sur sakura), description du contenu du fichier, date de création du fichier, contact(s) pour avoir des informations sur les données : nom, institution et mail (si différent de ceux du scénario 1, si non différent prendre le contact du scénario 1) <br>
 2- l'utilisateur clique sur un bouton de téléchargement, il va rechercher le fichier sur son ordinateur <br>
-3- le nom des champs (variables) du fichier délimité est affiché à l'utilisateur. Celui ci indique le type informatique des champs (numériques, textuelles, date).  <FONT color="red"> - ce typage est obligatoire - </FONT>.
-4- au niveau de la sémantique des champs, l’utilisateur  identifie les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
-5- l'utilisateur valide ces choix<br>
-6- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
-7- l'utilisateur valide l'image qui lui est présentée<br>
-8- le fichier est téléchargé dans sakura<br>
-9- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
+3- le nom des champs (variables) du fichier délimité est affiché à l'utilisateur. Celui ci indique le type informatique des champs (numériques, textuelles, date).  <b><i>ce typage est obligatoire</i></b>. <br>
+4- l'utilisateur indique la nature des  champs pour l'analyse statistique : qualitatif, quantitatif, textuelle  
+5- au niveau de la sémantique des champs, l’utilisateur choisit les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
+6- l'utilisateur valide ces choix<br>
+7- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
+8- l'utilisateur valide l'image qui lui est présentée<br>
+9- le fichier est téléchargé dans sakura<br>
+10- l'utilisateur peut ajouter des fichiers pour décrire le fichier de données  <br>
 **Exceptions** : <br>
 <u>Si le fichier ne contient pas le noms des champs sur la première ligne (variables)</u>
 1- l'utilisateur crée une instance pour déposer un fichier. il renseigne les champs nom du fichier (celui qu'il aura sur sakura), description du contenu du fichier, date de création du fichier, contact(s) pour avoir des informations sur les données : nom, institution et mail (si différent de ceux du scénario 1, si non différent prendre le contact du scénario 1) <br>
 2- l'utilisateur clique sur un bouton de téléchargement, il va rechercher le fichier sur son ordinateur <br>
 3- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
 <u>4- l'utilisateur saisit le nom des champs pour les colonnes qu'il souhaite importer </u><br> 
-
-4- au niveau de la sémantique des champs, l’utilisateur  identifie les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
-5- l'utilisateur valide ces choix<br>
-6- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
-7- l'utilisateur valide l'image qui lui est présentée<br>
-8- le fichier est téléchargé dans sakura<br>
-9- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
+5- l'utilisateur  indique le type informatique des champs (numériques, textuelles, date).  <b><i>ce typage est obligatoire</i></b>. <br>
+6- l'utilisateur indique la nature des  champs pour l'analyse statistique : qualitatif, quantitatif, textuelle  
+7- au niveau de la sémantique des champs, l’utilisateur choisit les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
+8- l'utilisateur valide ces choix<br>
+9- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
+10- l'utilisateur valide l'image qui lui est présentée<br>
+11- le fichier est téléchargé dans sakura<br>
+12- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
 
 ### Scenario 2 : Ajouter un autre fichier de données 
 ### Scenario 1 : Saisir la description des fichiers de données les fichiers de données <br>
