@@ -4,16 +4,16 @@
 Voir [**cette page**](Intro).
 
 # Cahier des charges
-### Lexique
+* ### Lexique
 Voir [**cette page**](Lexique).
-### Fonctionnalités
+* ### Fonctionnalités
 Voir [**cette page**](Fonctionnalités).
-### Scenario d'Usage 
+* ### Scénario d'usage 
 Voir [**cette page**](https://github.com/sakura-team/sakura/wiki/Sc%C3%A9nario-d'usage-(IHM))
 # Documentation technique
-### Architecture
+* ### Architecture
 Voir [**cette page**](Archi).
-### APIs
+* ### APIs
 Voir [**cette page**](APIs).
 
 # CR
