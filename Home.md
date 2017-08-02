@@ -3,13 +3,13 @@
 # Introduction
 Voir [**cette page**](Intro).
 
-# Lexique
+# Cahier des charges
+## Lexique
 Voir [**cette page**](Lexique).
-# Fonctionnalités
+## Fonctionnalités
 Voir [**cette page**](Fonctionnalités).
-
-# Scenario d'Usage 
-Voir [**cette page**](Scénario d'Usage)
+## Scenario d'Usage 
+Voir [**cette page**](Scénario d'usage(IHM))
 # Documentation technique
 ## Architecture
 Voir [**cette page**](Archi).
