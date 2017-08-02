@@ -1,5 +1,5 @@
 Description des scénarios d'usages pour le développement de l'interface
-<font size="-2">
+<font size="-4">
 ### Dépot de données 
 1. Nom - saisir les metadata<br>
 * Description : l'utilisateur va saisir les informations générales sur les données qu'il va déposer <br>
