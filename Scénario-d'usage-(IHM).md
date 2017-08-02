@@ -2,7 +2,7 @@ Description des scénarios d'usages pour le développement de l'interface
 
 ## Dépot de données 
 
-### Nom - saisir les metadata sur les données déposées<br>
+### Scenario 1: saisir les metadata sur les données déposées<br>
 **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur les données qu'il va déposer et les saisir  <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
