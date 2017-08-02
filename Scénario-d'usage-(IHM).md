@@ -1,7 +1,7 @@
 Description des scénarios d'usages pour le développement de l'interface
 
 ### Dépot de données 
-<font size="7">
+<font face="Times"> <font size="7">
 <b>1. Nom - saisir les metadata sur les données déposées<br></b>
 * Description : l'utilisateur va créer sa structure pour déposer les metadata sur les données qu'il va déposer et les saisir  <br>
 * Acteurs : tout utilisateur ayant le droit de créer un fichier de données<br>
