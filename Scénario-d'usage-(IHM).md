@@ -2,12 +2,15 @@ Description des scénarios d'usages pour le développement de l'interface
 
 ## Dépot de données 
 
-### Scenario 1 : Saisir les metadata sur les données déposées<br>
+### Scenario 1 : Créer et Saisir les metadata sur les données déposées<br>
 
 **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur les données qu'il va déposer et les saisir  <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
-**Conséquence**  : une structure est créée pour stocker les metadonnées. les metadonnées sont renseignées  <br>
+**Conséquence**  :<br> 
+1- Une structure est créée pour stocker les metadonnées<br>
+2- Les metadonnées sont renseignées  <br>
+3- La structure pour accueillir au moins un fichier de données est créée 
 **Séquence d'évènements** : <br>
 1- l'utilisateur remplit les champs obligatoires : nom du projet ; description du projet; date de production des données; contact(s) pour avoir des informations sur les données : nom, institution et mail. <br>
 2- des champs sont renseignés de manière automatique : nom de l'utilisateur, date de création du projet sur Sakura. <br>
@@ -17,20 +20,19 @@ Description des scénarios d'usages pour le développement de l'interface
 6- l'utilisateur peut ajouter des fichiers pour présenter les résultats produits avec ses données (p.ex. rapport d'analyse, publications, ... ) <br>
 7- l'utilisateur peut ajouter des images pour illustrer son projet <br>
 8- Si des images sont téléchargées l'une d’entre elle est choisie ou non  par l'utilisateur pour être affichée sur la liste des projets <br>
-**Exceptions** : <br>
+**Exceptions** :
 
 ***
-
-### Scenario 1 : Saisir les metadata sur les données déposées<br>
-
- **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur les données qu'il va déposer et les saisir  <br>
+### Scenario 2 : Importer un fichier de données 
+**Description** : l'utilisateur va importer un fichier de données en format de type csv (variables délimitées par un séparateur)   <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
-**Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
-**Conséquence**  : une structure est créée pour stocker les metadonnées. les metadonnées sont renseignées  <br>
+**Préalables** : l'utilisateur a créé et saisi des metadata sur les données à déposer - l'utilisateur dispose d'un ou de plusieurs fichiers de données en format délimité (type csv), la première ligne du fichier contient le nom des champs (variables) <br>
+**Conséquence**  : une structure est créée pour stocker les données. Les fichiers de données sont téléchargés<br>
 **Séquence d'évènements** : <br>
-1- l'utilisateur remplit les champs obligatoires : nom du projet ; description du projet; date de production des données; contact(s) pour avoir des informations sur les données : nom, institution et mail. <br>
-2- des champs sont renseignés de manière automatique : nom de l'utilisateur, date de création du projet sur Sakura. <br>
-3- l'utilisateur peut ajouter des champs pour compléter la description des metada<br>
+1- l'utilisateur crée une instance pour déposer un fichier. il renseigne les champs nom du fichier (celui qu'il aura sur sakura), description du contenu du fichier, date de création du fichier, contact(s) pour avoir des informations sur les données : nom, institution et mail (si différent de ceux du scénario 1, si non différent prendre le contact du scénario 1) <br>
+2- l'utilisateur clique sur un bouton de téléchargement, il va rechercher le fichier sur son ordinateur <br>
+3- le nom des champs (variables) du fichier délimité est affiché à l'utilisateur. Celui ci indique le type des champs (numériques, textuelles, date). 
+4- au niveau de la sémantique des champs, l’utilisateur  identifie les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistqiue : élément unitaire dans le fichier) <br>
 4- l'utilisateur renseigne ces nouveaux champs <br>
 5- l'utilisateur peut ajouter des fichiers pour décrire la production des données ( P.ex. protocole expérimental, )<br>
 6- l'utilisateur peut ajouter des fichiers pour présenter les résultats produits avec ses données (p.ex. rapport d'analyse, publications, ... ) <br>
@@ -38,4 +40,8 @@ Description des scénarios d'usages pour le développement de l'interface
 8- Si des images sont téléchargées l'une d’entre elle est choisie ou non  par l'utilisateur pour être affichée sur la liste des projets <br>
 
 **Exceptions** : <br>
+
+### Scenario 1 : Saisir la description des fichiers de données les fichiers de données <br>
+
+ 
 <b>1. Nom - Calculer les indicateurs de qualité du dépôt  données <br></b>
