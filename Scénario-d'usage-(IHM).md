@@ -31,7 +31,7 @@ Description des scénarios d'usages pour le développement de l'interface
 **Séquence d'évènements** : <br>
 1- l'utilisateur crée une instance pour déposer un fichier. il renseigne les champs nom du fichier (celui qu'il aura sur sakura), description du contenu du fichier, date de création du fichier, contact(s) pour avoir des informations sur les données : nom, institution et mail (si différent de ceux du scénario 1, si non différent prendre le contact du scénario 1) <br>
 2- l'utilisateur clique sur un bouton de téléchargement, il va rechercher le fichier sur son ordinateur <br>
-3- le nom des champs (variables) du fichier délimité est affiché à l'utilisateur. Celui ci indique le type informatique des champs (numériques, textuelles, date). - ce typage est obligatoire - 
+3- le nom des champs (variables) du fichier délimité est affiché à l'utilisateur. Celui ci indique le type informatique des champs (numériques, textuelles, date).  <FONT color="red"> - ce typage est obligatoire - </FONT>.
 4- au niveau de la sémantique des champs, l’utilisateur  identifie les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
 5- l'utilisateur valide ces choix<br>
 6- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
