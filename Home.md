@@ -9,7 +9,7 @@ Voir [**cette page**](Lexique).
 ## Fonctionnalités
 Voir [**cette page**](Fonctionnalités).
 ## Scenario d'Usage 
-Voir [**cette page**](Scénario d'usage(IHM))
+Voir [**cette page**](https://github.com/sakura-team/sakura/wiki/Sc%C3%A9nario-d'usage-(IHM))
 # Documentation technique
 ## Architecture
 Voir [**cette page**](Archi).
