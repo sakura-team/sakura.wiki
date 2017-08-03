@@ -8,8 +8,7 @@ Voir [**cette page**](Lexique).
 ## Fonctionnalités globales 
 Voir [**cette page**](Fonctionnalités).
 
-## Interfaces utilisateurs Sakura 
-### Datasets de Sakura 
+## Interfaces utilisateurs : Datasets 
 * ### A lire, avant de commencer 
 Voir [**cette page**](prealable_depot)
 * ### Scénarios d'usage 
