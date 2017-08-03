@@ -10,6 +10,8 @@ Voir [**cette page**](Lexique).
 Voir [**cette page**](Fonctionnalités).
 * ### Scénario d'usage 
 Voir [**cette page**](Sc%C3%A9nario-d'usage-(IHM))
+* ### Diagramme de séquences
+
 # Documentation technique
 * ### Architecture
 Voir [**cette page**](Archi).
