@@ -1,6 +1,18 @@
-Description des scénarios d'usages pour le développement de l'interface
+Description des scénarios d'usages pour le développement de l'interface de gestion des données 
 
 ## Dépot de données 
+**organisation en  projet et datasets associés** 
+1) Ces scénarios sont sous l'onglet datasets de Sakura 
+2) un projet datasets : contient des metadata qui décrivent le projet et un ou plusieurs jeux de données associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves) 
+**droits d'accès aux projet et datasets** 
+1) les projets sont publics ou privés
+2) l'accès public donne accès en lecture à l’ensemble des datasets associés. 
+3) les projet de datasets en accès privé sont accessibles par le propriétaire des données en lecture et modification et suppression (droit par défaut à la création du projet) 
+4) le propriétaire des projets de dataset en accès privés, donne accès à d'autres utilisateurs sur le projet et l'ensemble des jeux de données associés aux projets
+5) les droits possibles sont en 1)lecture ou 2) lecture et modification ou 3) lecture, modification et suppression 
+6) l'affichage de l'ensemble des datasets public est affiché dès l'accès à sakura
+7) les projets prives sont affichés uniquement pour le propriétaire et les autres utilisateurs ayant obtenul'accès 
+
 
 ### Scenario 1 : Créer et Saisir les metadata sur les données déposées<br>
 
