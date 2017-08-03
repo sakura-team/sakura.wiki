@@ -9,7 +9,7 @@ Voir [**cette page**](Lexique).
 Voir [**cette page**](Fonctionnalités).
 
 ## Interfaces utilisateurs Sakura 
-### Datasets" de Sakura 
+### Datasets de Sakura 
 * ### A lire, avant de commencer 
 Voir [**cette page**](prealable_depot)
 * ### Scénarios d'usage 
