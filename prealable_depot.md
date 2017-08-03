@@ -18,3 +18,5 @@
 3) l'onglet 'work' contient les api pour downloader des datasets, les modifier, les supprimer , => le modifier avec une icone +
 4) Quand un dataset  est créé, un nouvel onglet est apparait de main, il porte le nom du dataset
 5) l'onglet 'work+' est décalé vers la droite 
+
+Vers les scénarios (Sc%C3%A9nario-d'usage-(IHM))
