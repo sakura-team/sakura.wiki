@@ -3,12 +3,14 @@
 # Introduction
 Voir [**cette page**](Intro).
 
-# Cahier des charges
-* ### Lexique
+# Lexique
 Voir [**cette page**](Lexique).
-* ### Fonctionnalités
+## Fonctionnalités globales 
 Voir [**cette page**](Fonctionnalités).
-* ### Scénario d'usage 
+
+# Interfaces utilisateurs 
+## Cahier des charges dépôt de données => onglet "Datasets" de Sakura 
+* ### Scénarios d'usage 
 Voir [**cette page**](Sc%C3%A9nario-d'usage-(IHM))
 * ### Diagramme de séquences
 https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf
