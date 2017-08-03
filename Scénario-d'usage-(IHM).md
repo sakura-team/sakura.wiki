@@ -2,8 +2,7 @@ Description des scénarios d'usages pour le développement de l'interface de ges
 
 ## Dépot de données 
 **Organisation en projet et datasets associés**
-1) Ces scénarios sont sous l'onglet datasets de Sakura 
-2) un projet datasets : contient des metadata qui décrivent le projet et un ou plusieurs jeux de données associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves) <br>
+1) un projet datasets : contient des metadata qui décrivent le projet et un ou plusieurs jeux de données associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves) <br>
 
 **Droits d'accès aux projets et datasets**
 1) les projets sont publics ou privés
@@ -22,7 +21,8 @@ Description des scénarios d'usages pour le développement de l'interface de ges
 4) Quand un dataset  est créé, un nouvel onglet est apparait de main, il porte le nom du dataset
 5) l'onglet 'work+' est décalé vers la droite 
 
-
+## Scénario d'usage
+Ces scénarios sont sous l'onglet datasets de Sakura. Ils partent du principe que les utilisateurs ont un compte sur sakura et qu'ils peuvent créer des données et consulter les data sets publics. 
 
 ### Scenario 1 : Créer et Saisir les metadata sur les données déposées<br>
 
@@ -67,7 +67,7 @@ Description des scénarios d'usages pour le développement de l'interface de ges
 2- l'utilisateur clique sur un bouton de téléchargement, il va rechercher le fichier sur son ordinateur <br>
 3- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
 <u>4- l'utilisateur saisit le nom des champs pour les colonnes qu'il souhaite importer </u><br> 
-5- l'utilisateur  indique le type informatique des champs (numériques, textuelles, date).  <b><i>ce typage est obligatoire</i></b>. <br>
+5- l'utilisateur  indique le type informatique des champs (numériques, textuelles, date).<b><i>ce typage est obligatoire</i></b>. <br>
 6- l'utilisateur indique la nature des  champs pour l'analyse statistique : qualitatif, quantitatif, textuelle  
 7- au niveau de la sémantique des champs, l’utilisateur choisit les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
 8- l'utilisateur valide ces choix<br>
