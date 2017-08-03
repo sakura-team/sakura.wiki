@@ -9,9 +9,9 @@ Voir [**cette page**](Lexique).
 Voir [**cette page**](Fonctionnalités).
 
 ## Interfaces utilisateurs Sakura 
-### Dêpot des données => onglet "Datasets" de Sakura 
+### Datasets" de Sakura 
 * ### A lire, avant de commencer 
-Voir [**cette page**](Sc%C3%A9nario-d'usage-(IHM))
+Voir [**cette page**](prealable_depot)
 * ### Scénarios d'usage 
 Voir [**cette page**](Sc%C3%A9nario-d'usage-(IHM))
 * ### Diagramme de séquences
