@@ -1,11 +1,12 @@
 ### OBJETS
 **Protocol** : Suite d'instructions précises et détaillées mentionnant toutes les opérations à effectuer lors d'une expérimentation. Sur Sakura, les protocoles concernent les opérations à effectuer pour réaliser des expérimentations afin de construire et d'évaluer les outils produits par la recherche en informatique. (définition du TLF : "Instruction précise et détaillée mentionnant toutes les opérations à effectuer dans un certain ordre ainsi que les principes fondamentaux à respecter pour exécuter une opération, réaliser une expérience.")
 
-**Datasets** : Jeux de données décrits avec des métadonnées. Ces jeux de données sont de deux types :
+**Datasets** :  Ces jeux de données sont de deux types :
 
-1. les jeux de données  via le système Sakura. Deux moyens sont fournis pour spécifier les métadonnées et importer les données de ces datasets :
+1. les projets  **projet/project** décrits avec des métadonnées. Il contient un ou plusieurs **jeux de données/dataset** présentés sous différents onglets sur l’interface sakura (un onglet pour un jeu de données) stockés sur la database sakura. Deux moyens sont fournis pour spécifier les métadonnées et importer les données de ces datasets :
    * En utilisant l'interface web (métadonnées + import de fichier CSV)
    * En utilisant l'API (métadonnées + envoi de données en temps réel ou non)
+
 
 2. les jeux de données existants, qui ont été créés indépendamment du système Sakura (p.ex. geotweets, OSM). Le système Sakura permet d'accéder à ces jeux de données, sans en connaître finement la structure. Les metadata associées à ces jeux de données sont indiqués dans la config du *daemon*.
 
