@@ -1,26 +1,26 @@
 
 
-# Introduction
+## Introduction
 Voir [**cette page**](Intro).
 
-# Lexique
+## Lexique
 Voir [**cette page**](Lexique).
 ## Fonctionnalités globales 
 Voir [**cette page**](Fonctionnalités).
 
-# Interfaces utilisateurs 
-## Cahier des charges dépôt de données => onglet "Datasets" de Sakura 
+## Interfaces utilisateurs 
+### Cahier des charges dépôt de données => onglet "Datasets" de Sakura 
 * ### Scénarios d'usage 
 Voir [**cette page**](Sc%C3%A9nario-d'usage-(IHM))
 * ### Diagramme de séquences
 https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf
-# Documentation technique
+## Documentation technique
 * ### Architecture
 Voir [**cette page**](Archi).
 * ### APIs
 Voir [**cette page**](APIs).
 
-# CR
+## Compte rendu 
 Voir [**cette page**](CR).
 
 
