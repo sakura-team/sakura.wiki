@@ -19,6 +19,8 @@ Un operateur dit "blank operator" permet de développer un operateur en python l
 
 **daemon**: Processus s'exécutant sur le serveur sakura ou sur un serveur externe afin d'accéder ou analyser les données localisées à cet endroit, par le biais d'opérateurs.
 
+_**A SUPPRIMER ?? **_
+
 ### LIENS OBJETS et TACHES selon les APPLICATIONS
 
 |        |Protocol    |Data Sakura|Data externe (geotweets, OSM)|Operator     |Analyses     |Results     |
