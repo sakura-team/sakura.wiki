@@ -8,8 +8,10 @@ Voir [**cette page**](Lexique).
 ## Fonctionnalités globales 
 Voir [**cette page**](Fonctionnalités).
 
-## Interfaces utilisateurs 
-### Cahier des charges dépôt de données => onglet "Datasets" de Sakura 
+## Interfaces utilisateurs Sakura 
+### Dêpot des données => onglet "Datasets" de Sakura 
+* ### A lire, avant de commencer 
+Voir [**cette page**](Sc%C3%A9nario-d'usage-(IHM))
 * ### Scénarios d'usage 
 Voir [**cette page**](Sc%C3%A9nario-d'usage-(IHM))
 * ### Diagramme de séquences
