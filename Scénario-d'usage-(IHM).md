@@ -54,8 +54,11 @@ Description des scénarios d'usages pour le développement de l'interface
 11- le fichier est téléchargé dans sakura<br>
 12- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
 
-### Scenario 2 : Ajouter un autre fichier de données 
-### Scenario 1 : Saisir la description des fichiers de données les fichiers de données <br>
+### Scenario 3 : Accéder à un jeu de données 
 
- 
-<b>1. Nom - Calculer les indicateurs de qualité du dépôt  données <br></b>
+### Scenario 4,1 : Demande d'accès à un projet 
+### Scenario 4,2 : Donner accès à un projet 
+### Scenario 5 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data). 
+### Scenario 6 :  Ajouter des données à un jeu de données existants 
+### Scenario 7 :  Supprimer des  données d’un jeu de données existants (suppression de tout le fichier) 
+### Scenario 8 : Calculer les indicateurs de qualité du dépôt de données 
