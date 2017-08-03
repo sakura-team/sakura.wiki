@@ -19,4 +19,4 @@
 4) Quand un dataset  est créé, un nouvel onglet est apparait de main, il porte le nom du dataset
 5) l'onglet 'work+' est décalé vers la droite 
 
-Vers [**les scénarios d'usage**](Intro).
+Vers [**les scénarios d'usage**](Sc%C3%A9nario-d'usage-(IHM)).
