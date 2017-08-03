@@ -1,5 +1,5 @@
 
-Ces scénarios sont sous l'onglet datasets de Sakura. Ils partent du principe que les utilisateurs ont un compte sur sakura et qu'ils peuvent créer des données et consulter les data sets publics. _Ils ont été rédigé selon la description textuelle d'Alistair Cockburn. _
+Ces scénarios sont sous l'onglet datasets de Sakura. Ils partent du principe que les utilisateurs ont un compte sur sakura et qu'ils peuvent créer des données et consulter les data sets publics. _Ils ont été rédigé selon la description textuelle d'Alistair Cockburn._
 
 ### Scenario 1 : Créer et Saisir les metadata sur les données déposées<br>
 
