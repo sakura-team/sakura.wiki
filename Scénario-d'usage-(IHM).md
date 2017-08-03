@@ -3,20 +3,21 @@ Ces scénarios sont sous l'onglet datasets de Sakura. Ils partent du principe qu
 Il sont représentés de manière globale avec un [diagramme de séquence](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf). Le détail des scénarios est présenté ci-dessous. 
 
 
-### Scenario 1 : Créer et Saisir les metadata sur les données déposées<br>
+### Scenario 1 : Créer les metadata sur les données à déposées et renseigner ces metadata<br>
 
-**Description** : l'utilisateur va créer sa structure pour déposer les metadata sur les données qu'il va déposer et les saisir  <br>
+**Description** : l'utilisateur va créer sa structure pour déposer les metadata sur son projet qu'il va déposer. il va ensuite renseigner ces metadata.  <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
-**Conséquence**  :<br> 
+**Résultats attendus**  :<br> 
 1- Une structure est créée pour stocker les metadonnées<br>
 2- Les metadonnées sont renseignées  <br>
 3- La structure pour accueillir au moins un fichier de données est créée <br>
 **Séquence d'évènements** : <br>
 1- l'utilisateur remplit les champs obligatoires : nom du projet ; description du projet; date de production des données; contact(s) pour avoir des informations sur les données : nom, institution et mail. <br>
 2- des champs sont renseignés de manière automatique : nom de l'utilisateur, date de création du projet sur Sakura. <br>
-3- l'utilisateur peut ajouter des champs pour compléter la description des metada<br>
-4- l'utilisateur renseigne ces nouveaux champs <br>
+3- l'utilisateur peut ajouter des champs optionnels pour compléter la description des metadata<br>
+4- la structure pour déposer les metadata est crée avec les champs obligatoires, automatiques et optionnels 
+4- l'utilisateur renseigne le contenu des champs optionnels  <br>
 5- l'utilisateur peut ajouter des fichiers pour décrire la production des données ( P.ex. protocole expérimental, )<br>
 6- l'utilisateur peut ajouter des fichiers pour présenter les résultats produits avec ses données (p.ex. rapport d'analyse, publications, ... ) <br>
 7- l'utilisateur peut ajouter des images pour illustrer son projet <br>
@@ -27,14 +28,14 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 ### Scenario 2 : Importer un fichier de données 
 **Description** : l'utilisateur va importer un fichier de données en format de type csv (variables délimitées par un séparateur)   <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
-**Préalables** : l'utilisateur a créé et saisi des metadata sur les données à déposer - l'utilisateur dispose d'un ou de plusieurs fichiers de données en format délimité (type csv), la première ligne du fichier contient le nom des champs (variables) <br>
-**Conséquence**  : une structure est créée pour stocker les données. Les fichiers de données sont téléchargés<br>
+**Préalables** : l'utilisateur a créé et saisi des metadata sur le projet dans lequel ces données seront déposées - l'utilisateur dispose d'un ou de plusieurs fichiers de données en format délimité (type csv), la première ligne du fichier contient le nom des champs (variables) <br>
+**Résultats attendus**  : une structure est créée pour stocker les données. Les fichiers de données sont téléchargés<br>
 **Séquence d'évènements** : <br>
-1- l'utilisateur crée une instance pour déposer un fichier. il renseigne les champs nom du fichier (celui qu'il aura sur sakura), description du contenu du fichier, date de création du fichier, contact(s) pour avoir des informations sur les données : nom, institution et mail (si différent de ceux du scénario 1, si non différent prendre le contact du scénario 1) <br>
+1- l'utilisateur crée une instance pour déposer un fichier. il renseigne les champs "nom du fichier" (celui qu'il aura sur sakura => ongalit à coté de 'main'), description du contenu du fichier, date de création du fichier, contact(s) pour avoir des informations sur les données : nom, institution et mail (si différent de ceux du scénario 1, si non différent prendre le contact du scénario 1) <br>
 2- l'utilisateur clique sur un bouton de téléchargement, il va rechercher le fichier sur son ordinateur <br>
 3- le nom des champs (variables) du fichier délimité est affiché à l'utilisateur. Celui ci indique le type informatique des champs (numériques, textuelles, date).  <b><i>ce typage est obligatoire</i></b>. <br>
 4- l'utilisateur indique la nature des  champs pour l'analyse statistique : qualitatif, quantitatif, textuelle  
-5- au niveau de la sémantique des champs, l’utilisateur choisit les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
+5- au niveau de la sémantique des champs, l’utilisateur choisit les champs qui vont jouer le rôle de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible ; il peut être un animal, un végétal, un humain ou un objet.) <br>
 6- l'utilisateur valide ces choix<br>
 7- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
 8- l'utilisateur valide l'image qui lui est présentée<br>
@@ -51,7 +52,7 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 7- au niveau de la sémantique des champs, l’utilisateur choisit les champs qui vont jouer le role de 1) séquence dans le temps,  2) spatialisation, 3) identifie l'individu statistique (user, robot, capteurs, ... )  (individu statistique : Élément de base constitutif de la population à laquelle il appartient. Il est indivisible et peut être un animal, un végétal, un humain ou un objet.) <br>
 8- l'utilisateur valide ces choix<br>
 9- le fichier est parsé, une image du fichier est présenté à l'utilisateur <br>
-10- l'utilisateur valide l'image qui lui est présentée<br>
+10- l'utilisateur valide l'image du fichier qui lui est présentée<br>
 11- le fichier est téléchargé dans sakura<br>
 12- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
 
