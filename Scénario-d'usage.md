@@ -137,7 +137,7 @@ Description** : le propriétaire d'un projet gère les droits d'accès   <br>
 **Préalables** : un projet a été déposé sur Sakura, le projet a été utilisé, téléchargé en partie ou globalement.  <br>
 **Résultats attendus**  :<br> 
 1- avoir des indicateurs sur la réutilisation  <br>
-2- afficher ces indicateurs sur la page du projet
+2- afficher ces indicateurs sur la page du projet<br>
 
 **Séquence d'évènements** : <br>
 1- Lors de la réutilisation ou du téléchargement on demande à utilisateur de noter le projet - échelle de 5 étoiles - <br>
@@ -150,3 +150,17 @@ Description** : le propriétaire d'un projet gère les droits d'accès   <br>
 8- afficher les commentaires éventuels sur le projet <br>
 9- afficher l'indicateur 'qualité des données'  sur la page du jeu de données <br>
 10- afficher les commentaires éventuels sur le jeu de données<br>
+
+### Scenario 3.3  : Calculer les indicateurs de qualité norme DOI
+*Description** : avoir un indicateur de dépot DOI   <br>
+**Acteurs** : tout utilisateur ayant un compte sur sakura<br>
+**Préalables** : un projet a été déposé sur Sakura, le projet a été déposé sur la plateforme Perscido et a obtenu un DOI <br>
+**Résultats attendus**  :<br> 
+1- avoir un indicateur DOI  <br>
+2- afficher ces indicateurs sur la page du projet<br>
+
+**Séquence d'évènements** : <br>
+1- le propriétaire des données se connecte sur son projet <br>
+2_ il sélectionne et ouvre  le jeu de données déposé sur perscido 
+3- il saisit dans le jeu de données le 'le numéro perscido" et le lien perscido 
+4- le lien perscido est affiché sur la page du projet et du jeu de données 
