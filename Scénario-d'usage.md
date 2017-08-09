@@ -1,9 +1,10 @@
 
-Ces scénarios sont sous l'onglet datasets de Sakura. Ils partent du principe que les utilisateurs ont un compte sur sakura et qu'ils peuvent créer des données et consulter les data sets publics. _Ils ont été rédigé selon la description textuelle d'Alistair Cockburn._
+Ces scénarios se réalisent sous l'onglet datasets de Sakura. Ils partent du principe que les utilisateurs ont un compte sur sakura, qu'ils peuvent créer des données, consulter les datsets auxquels ils ont accès et consulter les datasets publics.Ces scénarios ont été rédigé selon la description textuelle d'Alistair Cockburn.
+
 Il sont représentés de manière globale avec un [diagramme de séquence](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf). Le détail des scénarios est présenté ci-dessous. 
 
 
-### Scenario 1 : Créer les metadata sur les données à déposées et renseigner ces metadata<br>
+### Scenario 1 : Créer les metadata sur les données à déposer et renseigner ces metadata<br>
 
 **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur son projet qu'il va déposer. il va ensuite renseigner ces metadata.  <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
@@ -56,11 +57,31 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 11- le fichier est téléchargé dans sakura<br>
 12- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
 ***
-### Scenario 3 : Accéder à un jeu de données 
-***
-### Scenario 4,1 : Demande d'accès à un projet
-*** 
-### Scenario 4,2 : Donner accès à un projet 
+### Scenario 3 : demander l'accès à un projet  et donner l'accès à un projet 
+Description** : l'utilisateur demande l'accès à un projet  existant  <br>
+**Acteurs** : tout utilisateur ayant un compte sur sakura<br>
+**Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
+**Résultats attendus**  :<br> 
+1- demander l'accès au propriétaire du projet  <br>
+2- donner l'accès à un projet
+3- obtenir l'accès  <br>
+
+**Séquence d'évènements** : <br>
+1- l'utilisateur sélectionne un projet  auquel il n'a pas accès ou pour lequel il veut demander d'autres droits<br>
+2- il recoit un message sur le site web qui l'informe qu'il n'a pas accès mais il peut le demander<br>
+3- il sélectionne aussi les droits auquel il souhaite accéder lecture/modification/ajout de données/téléchargement 
+4- un mail est envoyé au propriétaire données "un droit d'accès en xxxx a été demandé sur le projet yyyy par zzzzz" <br>
+4- le mail contient un lien pour permettre au propriétaire de données d'attribuer un accès en lecture ou ajout ou modification ou téléchargement 
+5- les droits d'accès sont modifiés pour l'utilisateur-demandeur selon le choix du propriétaire
+6- l'utilisateur-demandeur recoit un mail pour le notifier de ces nouveaux droits d'accès 
+7- le propriétaire recoit un mail pour le notifier des modifications sur les accès à ces données 
+
+**Exceptions** :
+1_ si le propriétaire refuse les droits d'accès, l'utilisateur-demandeur reçoit un mail pour le notifier du refus du propriétaire ou de l'acceptation partielle (par exemple lecture mais pas modification)
+
+### Scenario 4 : gérer accès à un projet 
+
+
 ***
 ### Scenario 5 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
 *** 
