@@ -3,8 +3,9 @@ Ces scénarios se réalisent sous l'onglet datasets de Sakura. Ils partent du pr
 
 Il sont représentés de manière globale avec un [diagramme de séquence](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf). Le détail des scénarios est présenté ci-dessous. 
 
+## GESTION DES DONNEES
 
-### Scenario 1 : Créer les metadata sur les données à déposer et renseigner ces metadata<br>
+### Scenario 1.1 : Créer les metadata sur les données à déposer et renseigner ces metadata<br>
 
 **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur son projet qu'il va déposer. il va ensuite renseigner ces metadata.  <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
@@ -26,7 +27,7 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 **Exceptions** :
 
 ***
-### Scenario 2 : Importer un fichier de données 
+### Scenario 1.2 : Importer un fichier de données 
 **Description** : l'utilisateur va importer un fichier de données en format de type csv (variables délimitées par un séparateur)   <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
 **Préalables** : l'utilisateur a créé et saisi des metadata sur le projet dans lequel ces données seront déposées - l'utilisateur dispose d'un ou de plusieurs fichiers de données en format délimité (type csv), la première ligne du fichier contient le nom des champs (variables) <br>
@@ -56,8 +57,20 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 10- l'utilisateur valide l'image du fichier qui lui est présentée<br>
 11- le fichier est téléchargé dans sakura<br>
 12- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
+
+
 ***
-### Scenario 3 : demander l'accès à un projet  et donner l'accès à un projet 
+### Scenario 1.3 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
+*** 
+### Scenario 1.4 :  Ajouter des données à un jeu de données existants 
+***
+### Scenario 1.5 :  Supprimer des  données d’un jeu de données existants (suppression de tout le fichier) 
+***
+
+
+## GESTION DES DROITS D'ACCES
+
+### Scenario 2.1 : demander l'accès à un projet  et donner l'accès à un projet 
 Description** : l'utilisateur demande l'accès à un projet  existant  <br>
 **Acteurs** : tout utilisateur ayant un compte sur sakura<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
@@ -79,15 +92,59 @@ Description** : l'utilisateur demande l'accès à un projet  existant  <br>
 **Exceptions** :
 1_ si le propriétaire refuse les droits d'accès, l'utilisateur-demandeur reçoit un mail pour le notifier du refus du propriétaire ou de l'acceptation partielle (par exemple lecture mais pas modification)
 
-### Scenario 4 : gérer accès à un projet 
+### Scenario 2.2 : gérer accès à un projet 
+
+Description** : le propriétaire d'un projet gère les droits d'accès   <br>
+**Acteurs** : tout propriétaire de projet sur sakura <br>
+**Préalables** : le propriétaire s'est identifié sur la plateforme il a créé au moins un projet <br>
+**Résultats attendus**  :<br> 
+1- gérer les utilisateurs de ses projets   <br>
+2- modifier les droits d'accès des utilisateurs 
+
+**Séquence d'évènements** : <br>
+1- le propriétaire demande l'affichage de ces projets 
+2- pour un projet donné il demande la liste des utilisateurs avec les droits (genre tableau de bord : nom, mail, lecture (o/n), modification (o/n), ajout(o/n), téléchargement(o/n))
+3- il modifie les droits en cochant ou décochant les cases correspondantes
+4- il choisit d'envoyer un mail ou non à l'utilisateur auquel il a modifié les droits 
+
+**Exceptions** :
 
 
-***
-### Scenario 5 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
-*** 
-### Scenario 6 :  Ajouter des données à un jeu de données existants 
-***
-### Scenario 7 :  Supprimer des  données d’un jeu de données existants (suppression de tout le fichier) 
-***
-### Scenario 8 : Calculer les indicateurs de qualité du dépôt de données 
-***
+
+## QUALITE DES PROJETS et REUTILISATION 
+### Scenario 3.1  : Calculer les indicateurs de qualité sur le dépôt de projet 
+
+**Description** : avoir des indicateurs de la qualité de dépôt du projet  <br>
+**Acteurs** : tout utilisateur ayant un compte sur sakura<br>
+**Préalables** : un projet a été déposé sur Sakura <br>
+**Résultats attendus**  :<br> 
+1- avoir des indicateurs quantitatifs sur le dépôt   <br>
+2- afficher ces indicateurs sur la page du projet
+
+**Séquence d'évènements** : <br>
+1- A partir des metadata et des jeux de données déposés, les indicateurs de qualité sont calculés <br>
+2- calculer l'indicateur 'nombre de metadata' : nombre de champs optionnels ajoutés et renseignés<br>
+3- calculer l'indicateur 'nombre de fichier associés' : nombre pièces jointes ajoutées<br>
+4- calculer l'indicateur 'taille total du dépôt' : nombre de fichier des données<br>
+5- calculer l'indicateur 'taille par jeux de données' : nombre d'enregistrements pour cahcun des jeux de données 
+3- afficher ces indicateurs sur la page du projet 
+
+
+### Scenario 3.2  : Calculer les indicateurs de qualité pour la réutilisation des données 
+
+**Description** : avoir des indicateurs de la qualité de la réutilisation des données   <br>
+**Acteurs** : tout utilisateur ayant un compte sur sakura<br>
+**Préalables** : un projet a été déposé sur Sakura, le projet a été utilisé, téléchargé en partie ou globalement.  <br>
+**Résultats attendus**  :<br> 
+1- avoir des indicateurs sur la réutilisation  <br>
+2- afficher ces indicateurs sur la page du projet
+
+**Séquence d'évènements** : <br>
+1- Lors de la réutilisation ou du téléchargement on demande à utilisateur de noter le projet - échelle de 5 étoiles - <br>
+2_ l'utilisateur peut également commenter la qualité du projet
+3- Lors de la réutilisation ou du téléchargement on demande à utilisateur de noter les jeux de données   - échelle de 5 étoiles -  <br>
+4_ l'utilisateur peut également commenter la qualité du jeu de données <br>
+5- calculer l'indicateur 'qualité du projet' : moyenne du nombre d'étoiles  <br>
+6- calculer l'indicateur 'qualité du jeu de données ' : moyenne du nombre d'étoiles <br>
+7- afficher l'indicateur 'qualité du projet'  sur la page projet  <br>
+8- afficher l'indicateur 'qualité des données'  sur la page du jeu de données <br>
