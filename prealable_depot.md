@@ -14,9 +14,9 @@
 
 **une interface évolutive en fonction des datasets**
 1) première page d'accueil => liste des projets publics. Si l'utilisateur se connecte, il a accès à l’ensemble des projets auxquels il a accès (publics et privés) 
-2) Sélection d'un projet => affichage de la page main => qui contient les metadata du projet 
+2) Sélection d'un projet => affichage de la page "principale du projet" => qui contient les metadata du projet 
 3) l'onglet 'work' contient les api pour downloader des datasets, les modifier, les supprimer , => le modifier avec une icone +
-4) Quand un dataset  est créé, un nouvel onglet est apparait de main, il porte le nom du dataset
-5) l'onglet 'work+' est décalé vers la droite 
+4) Quand un dataset est créé, un nouvel onglet apparait, il porte le nom du dataset
+5) l'onglet 'work' est décalé vers la droite 
 
 Vers [**les scénarios d'usage**](Sc%C3%A9nario-d'usage-(IHM)).
