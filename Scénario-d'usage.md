@@ -141,10 +141,12 @@ Description** : le propriétaire d'un projet gère les droits d'accès   <br>
 
 **Séquence d'évènements** : <br>
 1- Lors de la réutilisation ou du téléchargement on demande à utilisateur de noter le projet - échelle de 5 étoiles - <br>
-2_ l'utilisateur peut également commenter la qualité du projet
+2- l'utilisateur peut également commenter la qualité du projet<br>
 3- Lors de la réutilisation ou du téléchargement on demande à utilisateur de noter les jeux de données   - échelle de 5 étoiles -  <br>
-4_ l'utilisateur peut également commenter la qualité du jeu de données <br>
+4- l'utilisateur peut également commenter la qualité du jeu de données <br>
 5- calculer l'indicateur 'qualité du projet' : moyenne du nombre d'étoiles  <br>
 6- calculer l'indicateur 'qualité du jeu de données ' : moyenne du nombre d'étoiles <br>
 7- afficher l'indicateur 'qualité du projet'  sur la page projet  <br>
-8- afficher l'indicateur 'qualité des données'  sur la page du jeu de données <br>
+8- afficher les commentaires éventuels sur le projet <br>
+9- afficher l'indicateur 'qualité des données'  sur la page du jeu de données <br>
+10- afficher les commentaires éventuels sur le jeu de données<br>
