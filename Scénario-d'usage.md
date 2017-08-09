@@ -58,6 +58,19 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 11- le fichier est téléchargé dans sakura<br>
 12- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
 
+### Scenario 1.3  : extraction vers la plateforme perscido  DOI (reprendre ici) 
+*Description** : avoir un indicateur de dépot DOI   <br>
+**Acteurs** : tout utilisateur ayant un compte sur sakura<br>
+**Préalables** : un projet a été déposé sur Sakura, le projet a été déposé sur la plateforme Perscido et a obtenu un DOI <br>
+**Résultats attendus**  :<br> 
+1- avoir un indicateur DOI  <br>
+2- afficher ces indicateurs sur la page du projet<br>
+
+**Séquence d'évènements** : <br>
+1- le propriétaire des données se connecte sur son projet <br>
+2_ il sélectionne et ouvre  le jeu de données déposé sur perscido 
+3- il saisit dans le jeu de données le 'le numéro perscido" et le lien perscido 
+4- le lien perscido est affiché sur la page du projet et du jeu de données 
 
 ***
 ### Scenario 1.3 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
