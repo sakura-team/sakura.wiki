@@ -8,5 +8,5 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 
 **[Scénarios : Gestion des droits d'accès](https://github.com/sakura-team/sakura/wiki/Gestion-des-acc%C3%A8s)**
 
-**[Scénarios : Qualité des projets et réutilisation](https://github.com/sakura-team/sakura/wiki/qualite-et-reutilisation)**
+**[Scénarios : Qualité des projets et réutilisation](https://github.com/sakura-team/sakura/wiki/Qualit%C3%A9-et-r%C3%A9utilisation)**
 
