@@ -4,7 +4,7 @@ Ces scénarios se réalisent sous l'onglet datasets de Sakura. Ils partent du pr
 Il sont représentés de manière globale avec un [diagramme de séquence](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf). Le détail des scénarios est présenté ci-dessous. 
 
 
-**[Scénarios : Gestion des projets](https://github.com/sakura-team/sakura/wiki/Gestion-des-donn%C3%A9es)**
+**[Scénarios : Gestion des projets](https://github.com/sakura-team/sakura/wiki/Gestion-des-projets)**
 
 **[Scénarios : Gestion des droits d'accès](https://github.com/sakura-team/sakura/wiki/Gestion-des-acc%C3%A8s)**
 
