@@ -5,7 +5,7 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 
 ## GESTION DES DONNEES
 
-[Gestion des projets] (https://github.com/sakura-team/sakura/wiki/Gestion-des-donn%C3%A9es)
+[Gestion des projets](https://github.com/sakura-team/sakura/wiki/Gestion-des-donn%C3%A9es)
 
 ## GESTION DES DROITS D'ACCES
 
