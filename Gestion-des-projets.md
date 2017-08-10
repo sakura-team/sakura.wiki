@@ -21,7 +21,7 @@
 **Exceptions** :
 
 ***
-### Scenario 1.2 : Importer un fichier de données 
+### Scenario 1.2 : Importer un fichier de données <br>
 **Description** : l'utilisateur va importer un fichier de données en format de type csv (variables délimitées par un séparateur)   <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
 **Préalables** : l'utilisateur a créé et saisi des metadata sur le projet dans lequel ces données seront déposées - l'utilisateur dispose d'un ou de plusieurs fichiers de données en format délimité (type csv), la première ligne du fichier contient le nom des champs (variables) <br>
@@ -65,15 +65,15 @@
 
 **Séquence d'évènements** : <br>
 1- le propriétaire des données se connecte sur son projet <br>
-2_ il sélectionne et ouvre le jeu de données déposé sur perscido 
-3- il demande l'extraction des metadata du projet et de ce jeu de données (format perscido à voir sur la plateforme persido)
-4- l'utilisateur dépose ces données sur perscido
-5- il obtient un DOI pour le jeu de données déposé 
-6- Sur sakura, il saisit dans le jeu de données le 'le numéro perscido" et le lien perscido 
-7- le lien perscido est affiché sur la page du projet et du jeu de données 
-8-calculer les indicateurs de qualité du projet en terme de DOI  (voir scénario 1.3 et sur la qualité) et afficher ces indicateurs 
+2_ il sélectionne et ouvre le jeu de données déposé sur perscido <br>
+3- il demande l'extraction des metadata du projet et de ce jeu de données (format perscido à voir sur la plateforme persido)<br>
+4- l'utilisateur dépose ces données sur perscido<br>
+5- il obtient un DOI pour le jeu de données déposé <br>
+6- Sur sakura, il saisit dans le jeu de données le 'le numéro perscido" et le lien perscido <br>
+7- le lien perscido est affiché sur la page du projet et du jeu de données <br>
+8-calculer les indicateurs de qualité du projet en terme de DOI  (voir scénario 1.3 et sur la qualité) et afficher ces indicateurs <br>
 ***
-### Scenario 1.4 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
+### Scenario 1.4 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).<br>
 **Description** : l'utilisateur va modifier la structure des metadata et le contenu <br>
 **Acteurs** : tout utilisateur ayant le droit de modifier un fichier de données<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de modification sur le projet<br>
@@ -82,61 +82,62 @@
 2- modification du contenu des metadata  <br>
 3- sauvegarde de l'ancienne structure  <br>
 **Séquence d'évènements** : <br>
-1- l'utilisateur accède au projet auquel il veut apporter des modifications sur le contenu des metadata ou  sur la structure
-2- l'utilisateur accès directement à la modification de contenu des metadata
-3- l'utilisateur demande (mettre une icône) a pouvoir modifier la structure
-4.1 : il modifie le nom des champs concernés; la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu des champs des métadata
-4.2 : il supprime des champs, le système lui demande confirmation, la nouvelle structure est affichée 
-4.3 : il ajoute des champs, il indique un nom et un type (système identique à celui de l'importation), la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu des champs des métadata 
-5-calculer les indicateurs de qualité du projet   (voir scénario sur la qualité) et afficher ces indicateurs 
+1- l'utilisateur accède au projet auquel il veut apporter des modifications sur le contenu des metadata ou  sur la structure<br>
+2- l'utilisateur accès directement à la modification de contenu des metadata<br>
+3- l'utilisateur demande (mettre une icône) a pouvoir modifier la structure<br>
+4.1 : il modifie le nom des champs concernés; la nouvelle structure est sauvegardée, le système affiche la nouvelle <br>structure et permet à l'utilisateur de faire des modifications de contenu des champs des metadata<br>
+4.2 : il supprime des champs, le système lui demande confirmation, la nouvelle structure est affichée <br>
+4.3 : il ajoute des champs, il indique un nom et un type (système identique à celui de l'importation), la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu des champs des metadata <br>
+5-calculer les indicateurs de qualité du projet   (voir scénario sur la qualité) et afficher ces indicateurs <br>
 
 ***
 ### Scenario 1.5 :  modifier la structure (liste des champs) d'un jeu de données existant  <br>
-**Description** : l'utilisateur va modifier la structure des données pour par exemple déposé un nouveau fichier qui aurait d'autres varaibles <br>
+**Description** : l'utilisateur va modifier la structure des données pour par exemple déposé un nouveau fichier qui aurait d'autres variables <br>
 **Acteurs** : tout utilisateur ayant le droit de modifier un fichier de données<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de modification sur le projet<br>
 **Résultats attendus**  :<br> 
 1- modification de la structure d'un jeu de données  : modification du nom des champs, ajouts de champs suppression de champs <br>
 2- sauvegarde de l'ancienne structure  <br>
 **Séquence d'évènements** : <br>
-1- l'utilisateur accède au projet et au jeu de données auquel il veut apporter des modifications sur la structure 
-2- l'utilisateur demande (mettre une icône) à pouvoir modifier la structure
-3.1- : il modifie le nom des champs concernés; la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu des champs 
-3.2 : il supprime des champs, le système lui demande confirmation, la nouvelle structure est affichée 
-3.3 : il ajoute des champs, il indique un nom et un type (système identique à celui de l'importation), la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu -
-5- recalculer les indicateurs de qualité des données (voir scénario sur la qualité) et afficher ces indicateurs 
+1- l'utilisateur accède au projet et au jeu de données auquel il veut apporter des modifications sur la structure <br>
+2- l'utilisateur demande (mettre une icône) à pouvoir modifier la structure<br>
+3.1- : il modifie le nom des champs concernés; la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu des champs <br>
+3.2 : il supprime des champs, le système lui demande confirmation, la nouvelle structure est affichée <br>
+3.3 : il ajoute des champs, il indique un nom et un type (système identique à celui de l'importation), la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu -<br>
+5- recalculer les indicateurs de qualité des données (voir scénario sur la qualité) et afficher ces indicateurs <br>
 ***
-### Scenario 1.6 :  Ajouter des données à un jeu de données existants 
+### Scenario 1.6 :  Ajouter des données à un jeu de données existants <br>
 
 **Description** : l'utilisateur va ajouter des données à un jeu de données existant<br>
 **Acteurs** : tout utilisateur ayant le droit d'ajouter des données dans un jeu existant<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits d'ajout sur des données. le fichier à importer a le même format que le jeu déjà déposé sauf pour l'ajout de variables <br>
 **Résultats attendus**  :<br> 
 1- avoir plus de données sur le jeu de données <br>
-2- modifier le calcul des indicateurs de qualité des données 
+2- modifier le calcul des indicateurs de qualité des données <br>
 
 **Séquence d'évènements** : <br>
-1- l'utilisateur accède au projet et au jeu de données auquel il ajouter des données 
-2_ reprise du scénario 1.2 pour importer des données
-3- vérifier la conformité entre le fichier a téléchargé et le jeu de données existant sur sakura`4- demander confirmation à l'utilisateur 
-5- recalculer les indicateurs de qualité des données (voir scénario sur la qualité) et afficher ces indicateurs 
+1- l'utilisateur accède au projet et au jeu de données auquel il ajouter des données <br>
+2_ reprise du scénario 1.2 pour importer des données<br>
+3- vérifier la conformité entre le fichier a téléchargé et le jeu de données existant sur sakura<br>
+4- demander confirmation à l'utilisateur <br>
+5- recalculer les indicateurs de qualité des données (voir scénario sur la qualité) et afficher ces indicateurs <br>
 
 **exceptions** : <br>
-1- si le fichier a importé n'est pas conforme au jeu de données existant : rejeter l'import et notifier l'utilisateur 
+1- si le fichier a importé n'est pas conforme au jeu de données existant : rejeter l'import et notifier l'utilisateur <br>
 ***
-### Scenario 1.7 :  Supprimer des  données d’un jeu de données existants (suppression de tout le fichier) 
+### Scenario 1.7 :  Supprimer des  données d’un jeu de données existants (suppression de tout le fichier) <br>
 
 **Description** : l'utilisateur va supprimer un jeu de données existant<br>
 **Acteurs** : tout utilisateur ayant le droit de modifier  un jeu de donées  existant<br>
 **Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de modificationsur des données.  <br>
 **Résultats attendus**  :<br> 
 1- enlever un jeu de données devenu inutile ou obsolète <br>
-2- modifier le calcul des indicateurs de qualité des données 
+2- modifier le calcul des indicateurs de qualité des données <br>
 **Séquence d'évènements** : <br>
-1- l'utilisateur accède au projet et au jeu de données auquel qu'il veut supprimer
-2- l'utilisateur demande (mettre une icône) à pouvoir supprimer le jeu de données
-3- le système demande confirmation de la suppression à l’utilisateur
-4.1 si ok pour la suppression alors suppression sur  sakura de la structure de ce jeu de données et des données et  recalculer les indicateurs de qualité des données (voir scénario sur la qualité) et afficher ces indicateurs 
-4.2 sinon retour à la page du projet 
+1- l'utilisateur accède au projet et au jeu de données auquel qu'il veut supprimer<br>
+2- l'utilisateur demande (mettre une icône) à pouvoir supprimer le jeu de données<br>
+3- le système demande confirmation de la suppression à l’utilisateur<br>
+4.1 si ok pour la suppression alors suppression sur  sakura de la structure de ce jeu de données et des données et  recalculer les indicateurs de qualité des données (voir scénario sur la qualité) et afficher ces indicateurs <br>
+4.2 sinon retour à la page du projet <br>
 
 
