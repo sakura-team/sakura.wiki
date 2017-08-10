@@ -1,4 +1,4 @@
-### Scenario 1.1 : Créer les metadata sur les données à déposer et renseigner ces metadata<br>
+### Scenario 1.1 : Créer les metadata sur le projet à déposer et renseigner ces metadata<br>
 
 **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur son projet qu'il va déposer. il va ensuite renseigner ces metadata.  <br>
 **Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
@@ -70,9 +70,27 @@
 6- Sur sakura, il saisit dans le jeu de données le 'le numéro perscido" et le lien perscido 
 7- le lien perscido est affiché sur la page du projet et du jeu de données 
 
-***
-### Scenario 1.3 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
+
+### Scenario 1.4 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
 *** 
+**Description** : l'utilisateur va modifier la structure des metadata et le contenu <br>
+**Acteurs** : tout utilisateur ayant le droit de modifier un fichier de données<br>
+**Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de modification sur le projet<br>
+**Résultats attendus**  :<br> 
+1- modification de la structure des metadata pour ce projet  : modification du nom des champs, ajouts de champs suppression de champs <br>
+2- modification du contenu des metadata  <br>
+3- sauvegarde de l'ancienne structure  <br>
+**Séquence d'évènements** : <br>
+1- l'utilisateur accède au projet auquel il veut apporter des modifications sur le contenu des metadata ou  sur la structure
+2- l'utilisateur accès directement à la modification de contenu des metadata
+3- l'utilisateur demande (mettre une icône) a pouvoir modifier la structure
+4.1 : il modifie le nom des champs concernés; la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu des champs des métadata
+4.2 : il supprime des champs, le système lui demande confirmation, la nouvelle structure est affichée 
+4.3 : il ajoute des champs, il indique un nom et un type (système identique à celui de l'importation), la nouvelle structure est sauvegardée, le système affiche la nouvelle structure et permet à l'utilisateur de faire des modifications de contenu des champs des métadata 
+
+
+
+
 ### Scenario 1.4 :  Ajouter des données à un jeu de données existants 
 ***
 ### Scenario 1.5 :  Supprimer des  données d’un jeu de données existants (suppression de tout le fichier) 
