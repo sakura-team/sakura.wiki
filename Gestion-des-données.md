@@ -1,5 +1,3 @@
-## GESTION DES DONNEES
-
 ### Scenario 1.1 : Créer les metadata sur les données à déposer et renseigner ces metadata<br>
 
 **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur son projet qu'il va déposer. il va ensuite renseigner ces metadata.  <br>
