@@ -58,19 +58,24 @@ Il sont représentés de manière globale avec un [diagramme de séquence](https
 11- le fichier est téléchargé dans sakura<br>
 12- l'utilisateur peut ajouter des fichiers pour décrire le fichier  <br>
 
-### Scenario 1.3  : extraction vers la plateforme perscido  DOI (reprendre ici) 
-*Description** : avoir un indicateur de dépot DOI   <br>
+### Scenario 1.3  : Obtenir un DOI (digital object identifier https://fr.wikipedia.org/wiki/Digital_Object_Identifier) obteneu avec le dépot sur la plateforme perscido (https://persyval-platform.imag.fr/perscido/web/0/searchbyrecently)
+ 
+**Description** : extraire des metadata de sakura les déposer sur perscido et avoir un indicateur de dépot DOI   <br>
 **Acteurs** : tout utilisateur ayant un compte sur sakura<br>
-**Préalables** : un projet a été déposé sur Sakura, le projet a été déposé sur la plateforme Perscido et a obtenu un DOI <br>
+**Préalables** : un projet a été déposé sur Sakura, les metadata sont renseignées  <br>
 **Résultats attendus**  :<br> 
-1- avoir un indicateur DOI  <br>
-2- afficher ces indicateurs sur la page du projet<br>
+1- déposer les metadata sur perscido 
+2- avoir un indicateur DOI  <br>
+2- afficher l'indicateur DOI sur la page du projet<br>
 
 **Séquence d'évènements** : <br>
 1- le propriétaire des données se connecte sur son projet <br>
-2_ il sélectionne et ouvre  le jeu de données déposé sur perscido 
-3- il saisit dans le jeu de données le 'le numéro perscido" et le lien perscido 
-4- le lien perscido est affiché sur la page du projet et du jeu de données 
+2_ il sélectionne et ouvre le jeu de données déposé sur perscido 
+3- il demande l'extraction des metadata du projet et de ce jeu de données (format perscido à voir sur la plateforme persido)
+4- l'utilisateur dépose ces données sur perscido
+5- il obtient un DOI pour le jeu de données déposé 
+6- Sur sakura, il saisit dans le jeu de données le 'le numéro perscido" et le lien perscido 
+7- le lien perscido est affiché sur la page du projet et du jeu de données 
 
 ***
 ### Scenario 1.3 : Modifier la structure des  des metadata et du contenu des metadata (idem pour les data).
