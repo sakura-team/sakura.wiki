@@ -5,18 +5,18 @@
 **Préalables** : un projet a été déposé sur Sakura <br>
 **Résultats attendus**  :<br> 
 1- avoir des indicateurs quantitatifs sur le dépôt   <br>
-2- afficher ces indicateurs sur la page du projet
+2- afficher ces indicateurs sur la page du projet<br>
 
 **Séquence d'évènements** : <br>
 1- A partir des metadata et des jeux de données déposés, les indicateurs de qualité sont calculés <br>
 2- calculer l'indicateur 'nombre de metadata' : nombre de champs optionnels ajoutés et renseignés<br>
 3- calculer l'indicateur 'nombre de fichier associés' : nombre pièces jointes ajoutées<br>
 4- calculer l'indicateur 'taille total du dépôt' : nombre de fichier des données<br>
-5- calculer l'indicateur 'taille par jeux de données' : nombre d'enregistrements pour cahcun des jeux de données 
-3- afficher ces indicateurs sur la page du projet 
+5- calculer l'indicateur 'taille par jeux de données' : nombre d'enregistrements pour chacun des jeux de données <br>
+6- afficher ces indicateurs sur la page du projet <br>
 
 
-### Scenario 3.2  : Calculer les indicateurs de qualité pour la réutilisation des données 
+### Scenario 3.2  : Calculer les indicateurs de qualité pour la réutilisation des données <br>
 
 **Description** : avoir des indicateurs de la qualité de la réutilisation des données   <br>
 **Acteurs** : tout utilisateur ayant un compte sur sakura<br>
