@@ -18,9 +18,13 @@ Configuration options are:
 
 Each data store is configured with the following attributes:
 * `host`: Hostname or IP address of the machine running the Database management system. If not found, a connection on the local machine will be set up. This kind of local setup is **recommended** for performance reasons (having the daemon run the operators on the machine where the data is stored).
-* `admin-user`: Database user Sakura may use to manage user rights, explore the list of databases, etc.
+* `admin-user`: Database user Sakura may use to manage uHub configurationser rights, explore the list of databases, etc.
 * `admin-password`: Database user Sakura may use to manage user rights, explore the list of databases, etc.
 * `driver`: sakura driver needed to communicate with this Database management system. See below.
 
 For now, Sakura only provides one database driver:
 * `postgresql`: PostgreSQL database management system, optionally with the postgis extension.
+
+## Debugging information
+
+Tests scripts `test/run-daemon.sh` and `test/run-hub.sh` automatically create an appropriate configuration file when started. (And `test/run-backend.sh` just calls those 2 scripts.)
