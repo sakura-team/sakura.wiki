@@ -14,7 +14,7 @@ Configuration options are:
 * `hub-port`: TCP port to connect to the Hub (e.g. `10432`)
 * `daemon-desc`: Short string to identify this daemon on the web interface
 * `operators-dir`: Parent directory where code of operators should be found
-* `data-stores`: List of Database management systems that can be accessed from Sakura. This list may be empty. See below.
+* `data-stores`: List of Database management systems that can be accessed from this Sakura daemon. This list may be empty. See below.
 
 Each data store is configured with the following attributes:
 * `host`: Hostname or IP address of the machine running the Database management system. If not found, a connection on the local machine will be set up. This kind of local setup is **recommended** for performance reasons (having the daemon run the operators on the machine where the data is stored is the most efficient).
