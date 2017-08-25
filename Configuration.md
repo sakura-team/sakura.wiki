@@ -18,8 +18,8 @@ Configuration options are:
 
 Each data store is configured with the following attributes:
 * `host`: Hostname or IP address of the machine running the Database management system. If not found, a connection on the local machine will be set up. This kind of local setup is **recommended** for performance reasons (having the daemon run the operators on the machine where the data is stored is the most efficient).
-* `admin-user`: Database user Sakura may use to manage uHub configurationser rights, explore the list of databases, etc.
-* `admin-password`: Database user Sakura may use to manage user rights, explore the list of databases, etc.
+* `admin-user`: Database user Sakura may use to manage user rights, explore the list of databases, etc.
+* `admin-password`: Password of `admin-user`.
 * `driver`: sakura driver needed to communicate with this Database management system. See below.
 
 For now, Sakura only provides one database driver:
