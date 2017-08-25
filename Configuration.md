@@ -16,17 +16,11 @@ Configuration options are:
 * `operators-dir`: Parent directory where code of operators should be found
 * `data-stores`: List of Database management systems that can be accessed from Sakura. This list may be empty. See below.
 
-Each data store is defined with the following attributes:
+Each data store is configured with the following attributes:
 * `host`: Hostname or IP address of the machine running the Database management system. If not found, a connection on the local machine will be set up. This kind of local setup is **recommended** for performance reasons (having the daemon run the operators on the machine where the data is stored).
 * `admin-user`: Database user Sakura may use to manage user rights, explore the list of databases, etc.
 * `admin-password`: Database user Sakura may use to manage user rights, explore the list of databases, etc.
-* `daemon-desc`: Short string to identify this daemon on the web interface
-* `operators-dir`: Parent directory where code of operators should be found
-* `data-stores`: List of Database management systems that can be accessed from Sakura (may be empty). See below.
+* `driver`: sakura driver needed to communicate with this Database management system. See below.
 
-        "host":              "129.88.47.2",
-        "dbname":            "twitterdb",
-        "user":              "twitter_ro",
-        "password":          "twitter_ro"
-
-
+For now, Sakura only provides one database driver:
+* `postgresql`: PostgreSQL database management system, optionally with the postgis extension.
