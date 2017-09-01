@@ -11,6 +11,9 @@ les datasets sakura peuvent être 1) publiques : tout est visible 2) privés : r
 - qd un dataset est créé par un utilisateur il devient propriétaire du dataset. Il peut donner des droits aux autres utilisateurs
 - les droits : lecture et téléchargement => permet de voir toutes les informations // modifier et ajouter des données // 
 
+Pour les données publiques pour les modifier et ajouter => demande d'accès au propriétaire ou à l'administrateur de sakura 
+
+
 ### Scenario 2.1 : demander l'accès à un projet  et donner l'accès à un projet 
 Description** : l'utilisateur demande l'accès à un projet  existant  <br>
 **Acteurs** : tout utilisateur ayant un compte sur sakura<br>
