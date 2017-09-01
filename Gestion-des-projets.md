@@ -1,3 +1,13 @@
+
+### Scenario 1.0 : Demander d'accès à un serveur de données 
+
+**Description** : l'utilisateur demande une accès pour stocker un jeu de données <br>
+**Acteurs** : tout utilisateur ayant le droit de créer un fichier de données<br>
+**Préalables** : l'utilisateur s'est identifié sur la plateforme, il a les droits de création<br>
+** Résultats attendus **<br>
+1) une 
+
+
 ### Scenario 1.1 : Créer les metadata sur le projet à déposer et renseigner ces metadata<br>
 
 **Description** : l'utilisateur va créer sa structure pour déposer les metadata sur son projet qu'il va déposer. il va ensuite renseigner ces metadata.  <br>
