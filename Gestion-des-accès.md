@@ -1,3 +1,7 @@
+Accès global sur Sakura => vision de ce qui est public 
+
+
+
 ### Scenario 2.1 : demander l'accès à un projet  et donner l'accès à un projet 
 Description** : l'utilisateur demande l'accès à un projet  existant  <br>
 **Acteurs** : tout utilisateur ayant un compte sur sakura<br>
