@@ -1,6 +1,15 @@
-Accès global sur Sakura => vision de ce qui est public 
+**FOCUS SUR LES DATASETS **
+- Les serveurs sakura sont des serveurs connectés à l'interface sakura<br>
 
+contenu de la liste des datasets quand on est sur l'interface : <br>
+les datasets sakura peuvent être 1) publiques : tout est visible 2) privés : rien n'est visible sauf aux personnes autorisées 3)retreints => le nom est visible avec demande d'accès au propriétaire <br>
+ 
 
+- sans droit à Sakura => vision de la liste de ce qui est dispo en public 
+- Avec un compte sakura => accès aux données publiques et à la liste  des restreintes <br>
+- Avec un compte sakura =>  1) créer des données pour les personnes du LIG sur un serveur ouvert (pb de taille de données trop importante), pour d'autres serveur demande d'accès au propriétaire du serveur <br> 2) hors LIG  demande d'accès au propriétaire du serveur
+- qd un dataset est créé par un utilisateur il devient propriétaire du dataset. Il peut donner des droits aux autres utilisateurs
+- les droits : lecture et téléchargement => permet de voir toutes les informations // modifier et ajouter des données // 
 
 ### Scenario 2.1 : demander l'accès à un projet  et donner l'accès à un projet 
 Description** : l'utilisateur demande l'accès à un projet  existant  <br>
