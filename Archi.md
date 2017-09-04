@@ -1,6 +1,6 @@
 ## Vue générale
 
-![Archi Sakura](https://github.com/eduble/sakura/wiki/images/archi-sakura.png)
+![Archi Sakura](https://github.com/sakura-team/sakura/wiki/images/archi-sakura.png)
 
 ## Dataflow and UI events
 
