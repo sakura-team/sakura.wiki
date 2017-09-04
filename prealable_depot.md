@@ -3,7 +3,7 @@
 un** projet ** : contient des metadata qui décrivent le projet et un ou plusieurs **datasets** associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves)/ les metadata décriront le projet <br>
 
 **Droits d'accès aux projets et datasets**<br>
-1) les projets sont **publics,  privés ou restreints **<br> => une icône doit faire la différence entre le type de projets
+1) les projets sont **publics,  privés ou restreints**  => une icône doit faire la différence entre le type de projets
 2) l'affichage de l'ensemble des metadata public et restreinsts est affiché dès l'accès à sakura : sans connexion à sakura. <br>
 3) les datasets des projets publics sont accessibles avec une connexion à un compte sakura ... (accès en lecture) <br>
 ) l'accès public  donne accès en lecture à l’ensemble des  metadata du projet et aux datasets de type public. <br>
