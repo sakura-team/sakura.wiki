@@ -1,15 +1,21 @@
 ## Dépot de données 
 **Organisation en projet et datasets associés**
-1) un projet datasets : contient des metadata qui décrivent le projet et un ou plusieurs jeux de données associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves) <br>
+un** projet ** : contient des metadata qui décrivent le projet et un ou plusieurs **datasets** associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves)/ les metadata décriront le projet <br>
 
-**Droits d'accès aux projets et datasets**
-1) les projets sont publics ou privés
-2) l'accès public donne accès en lecture à l’ensemble des datasets associés. 
-3) les projet de datasets en accès privé sont accessibles par le propriétaire des données en lecture et modification et suppression (droit par défaut à la création du projet) 
-4) le propriétaire des projets en accès privé, donne accès à d'autres utilisateurs sur le projet et par conséquent à  l'ensemble des jeux de données associés au projet. 
-8) l'accès est demandé par un utilisateur au propriétaire. Un mail est adressé au propriétaire pour le notifier de la demande.  Après acceptation ou non, l’utilisateur reçoit un mail l'informant des droits qu'il a reçu sur le projet. 
-5) les droits possibles sont en 1)lecture ou 2) lecture et modification ou 3) lecture, modification et suppression 
-6) l'affichage de l'ensemble des datasets public est affiché dès l'accès à sakura
+**Droits d'accès aux projets et datasets**<br>
+1) les projets sont **publics,  privés ou restreints **<br>
+2) l'affichage de l'ensemble des metadata public et restreinsts est affiché dès l'accès à sakura : sans connexion à sakura. <br>
+3) les datasets des projets publics sont accessibles avec une connexion à un compte sakura ... (accès en lecture) <br>
+) l'accès public  donne accès en lecture à l’ensemble des  metadata du projet et aux datasets de type public. <br>
+3) les projets en **accès privé** sont accessibles par le propriétaire des données en lecture et modification et suppression (droit par défaut à la création du projet) <br>
+6) Pour les projets de type **restreint**, les metadata des projets restreints sont visibles lors de la connection à sakura
+7)  Pour les projets de type **restreint**l'accès est demandé par un utilisateur au propriétaire. Un mail est adressé au propriétaire pour le notifier de la demande.  Après acceptation ou non, l’utilisateur reçoit un mail l'informant des droits qu'il a reçu sur le projet. 
+5) les droits possibles sont en 1)lecture ou 2) lecture et modification des données,  3) lecture, modification des données et suppression , 4) lecture, modification des données, suppression,  ajout de données (j'insiste c'est important de pourvoir donner un droit d'ajout)
+
+
+4) les projets privés ne sont pas affichés sur la page d'accueil de sakura<br>
+5) le propriétaire des projets en accès privé, donne accès à d'autres utilisateurs sur le projet et par conséquent à  l'ensemble des jeux de données associés au projet. <br>
+
 7) les projets prives sont affichés uniquement pour le propriétaire et les autres utilisateurs ayant obtenu un accès 
 
 **une interface évolutive en fonction des datasets**
