@@ -1,6 +1,6 @@
 ## Dépot de données 
 **Organisation en projet et datasets associés**
-un **projet** : contient des metadata qui décrivent le projet et un ou plusieurs **datasets** associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves)/ les metadata décriront le projet <br>
+un **projet** : contient des metadata qui décrivent le projet et un ou plusieurs **datasets** associés (par exemple : les traces d'élèves utilisant un logiciel => auront deux jeux de données : 1) le fichier des traces et 2) le fichier qui décrit les élèves)/ les metadata décriront le **projet** <br>
 
 **Droits d'accès aux projets et datasets**<br>
 1) les projets sont **publics,  privés ou restreints**  => une icône doit faire la différence entre le type de projets
