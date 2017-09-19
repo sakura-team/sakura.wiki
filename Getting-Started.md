@@ -8,7 +8,7 @@ The following image presents a sample deployment of Sakura, at the LIG laborator
 
 The Hub software must be deployed, configured and run on a Linux server running systemd, by typing:
 ```
-$ pip install sakura-hub
+$ pip3 install sakura-hub
 $ mkdir /etc/sakura && vi /etc/sakura/hub.conf  # see below (1) 
 $ sakura-hub --setup-systemd
 $ systemctl start sakura-hub
@@ -17,7 +17,7 @@ $ systemctl start sakura-hub
 
 Similarly, the Daemon software can be deployed, configured and run on a Linux server running systemd, by typing:
 ```
-$ pip install sakura-daemon
+$ pip3 install sakura-daemon
 $ mkdir /etc/sakura && vi /etc/sakura/daemon.conf  # (1) see above
 $ sakura-daemon --setup-systemd
 $ systemctl start sakura-daemon
