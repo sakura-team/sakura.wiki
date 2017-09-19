@@ -10,6 +10,8 @@ Modules design:
   * TO DO
 * Workflow editor
   * TO DO
+* User management
+  * TO DO
 * Back-end
   * TO DO
 
