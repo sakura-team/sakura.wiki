@@ -1,4 +1,4 @@
-## Vue générale
+## General view
 
 ![Archi Sakura](https://github.com/sakura-team/sakura/wiki/images/archi-sakura.png)
 
