@@ -1,0 +1,13 @@
+## Sakura system design
+Global features: See [this page (french)](Fonctionnalités).
+
+Modules design:
+* Data management tab 
+  * [Read this first (french)](prealable_depot)
+  * [Use cases (french)](Sc%C3%A9nario-d'usage)
+  * [Sequence diagrams (french)](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf)
+* Back-end
+  * [GUI to Hub API](APIs_GUI-to-Hub)
+  * [Daemons to Hub API](APIs_Daemon-to-Hub)
+
+
