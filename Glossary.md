@@ -5,8 +5,8 @@
 
 1. The projects **projet/project** described with metadata. They contain one or more **jeux de données/dataset** presented under different tabs on the sakura interface (a tab for each dataset) stored on the sakura database. There are two ways to specify metadata and import data from these datasets:
 
-* * Using the web interface (metadata + importing CSV file)
-* * By using the API (metadata + sending data in real time or not)
+   * Using the web interface (metadata + importing CSV file)
+   * By using the API (metadata + sending data in real time or not)
 
 2. Existing datasets, which were created independently of the Sakura system (eg. geotweets, OSM). The Sakura system allows access to these datasets, without knowing their structure. The metadata associated with these datasets are indicated in the config of the _daemon_.
 
