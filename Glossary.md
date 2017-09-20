@@ -1,0 +1,1 @@
+Protocol: A series of precise and detailed instructions specifying all the operations to be carried out during an experiment. In Sakura, the protocols concern the operations to be carried out for the implementation of experiments in order to construct and evaluate the tools produced by computer research.
