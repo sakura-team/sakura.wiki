@@ -7,3 +7,4 @@
 * [Design notes](Design-Notes)
 * [Internal docs](Internal-Docs)
 * [Glossary (french)](Lexique)
+* [Glossary (english)](Glossary)
