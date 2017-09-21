@@ -13,7 +13,7 @@ Modules design:
 * User management
   * TO DO
 * Back-end
-  * [postgresql connection](postgresql connection)
+  * [postgresql connection](postgresql_connection)
 
 ## Application Programming Interfaces (APIs)
 
