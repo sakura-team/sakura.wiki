@@ -14,4 +14,15 @@ User rights are implemented as follows:
 | database read access   | `sakura_<user>` has `CONNECT` privilege on this database |
 | database write access  | `sakura_<user>` has `CREATE` grant on this database |
 
+## Metadata management
+
+| metadata type | Implementation | Default value |
+| ------------- | -------------- | ------------- |
+| database name | centraldb.Database.name field | real db name in postgresql service |
+| database short description |  centraldb.Database.short_desc field | none |
+| database creation date |  centraldb.Database.created field | none |
+| database tags |  centraldb.DatabaseTags table | none |
+
+
+
 
