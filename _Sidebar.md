@@ -6,5 +6,4 @@
 * [Writing operators](Operators-writing-guide)
 * [Design notes](Design-Notes)
 * [Internal docs](Internal-Docs)
-* [Glossary (french)](Lexique)
-* [Glossary (english)](Glossary)
+* [Glossary](Glossary) ([english](Glossary) | [french](Lexique))
