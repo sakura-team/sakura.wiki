@@ -13,15 +13,20 @@ User rights are implemented as follows:
 | datastore write access (i.e. create databases there)  | `sakura_<user>` has `CREATEDB` grant |
 | database read access   | `sakura_<user>` has `CONNECT` privilege on this database |
 | database write access  | `sakura_<user>` has `CREATE` grant on this database |
+| database ownership  | `sakura_<user>` is `OWNER` of this database |
 
 ## Metadata management
 
 | metadata type | Implementation | Default value |
 | ------------- | -------------- | ------------- |
-| database name | centraldb.Database.name field | real db name in postgresql service |
+| database name | centraldb.Database.name field | postgresql db name |
 | database short description |  centraldb.Database.short_desc field | none |
 | database creation date |  centraldb.Database.created field | none |
 | database tags |  centraldb.DatabaseTags table | none |
+| table name | centraldb.DBTable.name field | postgresql table name |
+| table short description | centraldb.DBTable.short_desc field | none |
+| table creation date | centraldb.DBTable.created field | none |
+| table contacts | centraldb.DBTable.contacts field | none |
 
 
 
