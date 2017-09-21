@@ -1,0 +1,2 @@
+This page describes how and where sakura datastore and dataset metadata is stored, when a postgresql datastore is configured in the daemon's configuration.
+The code of the postgresql db driver follows these principles.
