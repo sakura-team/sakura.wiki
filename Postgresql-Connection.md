@@ -23,10 +23,10 @@ User rights are implemented as follows:
 | database short description |  centraldb.Database.short_desc field | none |
 | database creation date |  centraldb.Database.created field | none |
 | database tags |  centraldb.DatabaseTags table | none |
+| database contacts |  centraldb.DatabaseContacts table | The database owner |
 | table name | centraldb.DBTable.name field | postgresql table name |
 | table short description | centraldb.DBTable.short_desc field | none |
 | table creation date | centraldb.DBTable.created field | none |
-| table contacts | centraldb.DBTable.contacts field | none |
 
 
 
