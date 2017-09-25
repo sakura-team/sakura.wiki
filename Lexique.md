@@ -3,7 +3,7 @@
 
 **Datasets** :  Ces jeux de données sont de deux types :
 
-1. les projets  **projet/project** décrits avec des métadonnées. Il contient un ou plusieurs **jeux de données/dataset** présentés sous différents onglets sur l’interface sakura (un onglet pour un jeu de données) stockés sur la database sakura. Deux moyens sont fournis pour spécifier les métadonnées et importer les données de ces datasets :
+1. les projets  **projet/project** décrits avec des métadonnées. Ils contiennent un ou plusieurs **jeux de données/dataset** présentés sous différents onglets sur l’interface sakura (un onglet pour un jeu de données) stockés sur la database sakura. Deux moyens sont fournis pour spécifier les métadonnées et importer les données de ces datasets :
    * En utilisant l'interface web (métadonnées + import de fichier CSV)
    * En utilisant l'API (métadonnées + envoi de données en temps réel ou non)
 
