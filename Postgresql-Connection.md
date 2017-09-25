@@ -1,4 +1,5 @@
-This page describes how and where sakura datastore, database and table (dataset) metadata is stored, when a postgresql datastore is configured in the daemon's configuration.
+This page describes how a postgresql datastore attached to a daemon (i.e. referenced in the daemon's configuration file) is managed in Sakura.
+
 The code of the postgresql db driver follows these principles.
 
 ## User and rights management
