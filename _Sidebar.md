@@ -1,6 +1,6 @@
 [**Sakura Project (french)**](Sakura-Project)
 
-[**Documentation**](Documentation)
+**Documentation**
 * [Getting Started](Getting-Started)
 * [Configuration](Configuration)
 * [Writing operators](Operators-writing-guide)
