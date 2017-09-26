@@ -18,6 +18,10 @@ User rights are implemented as follows:
 
 ## Metadata management
 
+Metadata not involved in data processing is stored in the Hub's central database.
+
+### Database-related Metadata
+
 | metadata type | Implementation | Default value |
 | ------------- | -------------- | ------------- |
 | database name | centraldb.Database.name field | postgresql db name |
@@ -25,10 +29,20 @@ User rights are implemented as follows:
 | database creation date |  centraldb.Database.created field | none |
 | database tags |  centraldb.DatabaseTags table | none |
 | database contacts |  centraldb.DatabaseContacts table | The database owner |
+
+### Table-related Metadata
+
+| metadata type | Implementation | Default value |
+| ------------- | -------------- | ------------- |
 | table name | centraldb.DBTable.name field | postgresql table name |
 | table short description | centraldb.DBTable.short_desc field | none |
 | table creation date | centraldb.DBTable.created field | none |
 
+### Column-related Metadata
+
+| metadata type | Implementation | Default value |
+| ------------- | -------------- | ------------- |
+| column tags | centraldb.DBColumnTags table | none |
 
 
 
