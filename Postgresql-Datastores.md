@@ -1,6 +1,6 @@
 This page describes how a postgresql datastore attached to a daemon (i.e. referenced in the daemon's configuration file) is managed in Sakura.
 
-The code of the postgresql db driver follows these principles.
+The code of the postgresql db driver and the hub code saving metadata in the central db follow these principles.
 
 ## User and rights management
 For security reasons, users and rights are configured right into the postgresql service.
