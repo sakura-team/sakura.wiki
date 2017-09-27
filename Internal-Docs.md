@@ -13,6 +13,7 @@ Modules design:
 * User management
   * TO DO
 * Back-end
+  * [Central DB](Central-DB)
   * [Postgresql Datastores](Postgresql-Datastores)
 
 ## Application Programming Interfaces (APIs)
