@@ -18,8 +18,8 @@ Configuration options are:
 
 Each data store is configured with the following attributes:
 * `host`: Hostname or IP address of the machine running the Database management system. If not found, a connection on the local machine will be set up. This kind of local setup is **recommended** for performance reasons (having the daemon run the operators on the machine where the data is stored is the most efficient).
-* `admin-user`: Database user Sakura may use to manage user rights, explore the list of databases, etc.
-* `admin-password`: Password of `admin-user`.
+* `datastore-admin`: parameters for admin connection to the data store (except the `host` parameter already given above, of course). This depends on the driver of the data store. For example, in the case of a `postgresql` datastore, it would be a set of parameters appropriate as arguments to [psycopg2.connect()](http://initd.org/psycopg/docs/module.html) function, such as `{ "dbname": "postgres", "user": "postgres", "password": "secret" }`.
+* `sakura-admin`: `username` of the Sakura user responsible for this data store.
 * `driver`: sakura driver needed to communicate with this Database management system. See below.
 
 For now, Sakura only provides one database driver:
