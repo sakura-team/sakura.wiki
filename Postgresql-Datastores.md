@@ -1,4 +1,4 @@
-This page describes how a postgresql datastore attached to a daemon (i.e. referenced in the daemon's configuration file) is managed in Sakura.
+This page describes how a postgresql datastore attached to a daemon (i.e. referenced in [the daemon's configuration file](https://github.com/sakura-team/sakura/wiki/Configuration)) is managed in Sakura.
 
 The code of the postgresql db driver and the hub code saving metadata in the central db follow these principles.
 
