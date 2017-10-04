@@ -5,5 +5,6 @@
 * [Configuration](Configuration)
 * [Writing operators](Operators-writing-guide)
 * [Design notes](Design-Notes)
+* [Sakura operators](Sakura-Operators)
 * [Internal docs](Internal-Docs)
 * [Glossary](Glossary) ([english](Glossary) | [french](Lexique))
