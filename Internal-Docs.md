@@ -19,6 +19,6 @@ Modules design:
 ## Application Programming Interfaces (APIs)
 
   * [GUI to Hub API](API-provided-to-the-GUI-by-the-Hub)
-  * [Daemons to Hub API](APIs_Daemon-to-Hub)
+  * [APIs between hub and daemons](APIs-between-Hub-and-Daemons)
 
 
