@@ -1,7 +1,7 @@
-This module allows to see, create and edit new datasets for a specific database. At its current state, it doesn't integrate the user's rights.
+This module allows to see, create and edit new datasets for a specific database. At its current state (implementation of scenario 1.2), it doesn't integrate the user's rights.
 
-In terms of functionalities, at its current state it allows to:
-* list the datasets of a specific database (which id is defined in the url) (process complet)
+In terms of functionalities, at the current GUI state it allows to:
+* list the datasets of a specific database (which id is defined in the url)
 * create a new dataset from scratch or from a file, and send the creation request to the hub
 
 In terms of libraries, it uses:
