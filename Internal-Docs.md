@@ -8,7 +8,7 @@ Modules design:
   * [Sequence diagrams (french)](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf)
 * General interface (GUI)
   * [Web interface](web_interface)
-  * [Modules](modules)
+  * [Modules](GUI_modules)
 * User management
   * TO DO
 * Back-end
