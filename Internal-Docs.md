@@ -6,10 +6,9 @@ Modules design:
   * [Read this first (french)](prealable_depot)
   * [Use cases (french)](Sc%C3%A9nario-d'usage)
   * [Sequence diagrams (french)](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf)
-* General interface
-  * TO DO
-* Workflow editor
-  * TO DO
+* General interface (GUI)
+  * [Web interface]
+  * [Modules]
 * User management
   * TO DO
 * Back-end
