@@ -2,7 +2,9 @@ This module allows to see, create and edit new datasets for a specific database.
 
 In terms of functionalities, at the current GUI state it allows to:
 * list the datasets of a specific database (which id is defined in the url)
-* create a new dataset from scratch or from a file, and send the creation request to the hub
+* visualize rows of a dataset, using pagination (**the architecture works, but this should be checked when the api will give real data**)
+* create a new dataset from scratch or from a file, and send the creation request to the hub (**works too, but should also be checked when the api will really create a dataset**)
+* add rows into a dataset (**this is scenario 1.7, it's in progress**)
 
 In terms of libraries, it uses:
 * papaparse.js: a library for parsing data from a csv file. As this library is quite powerful, for now we let it find the csv separator, skip the empty lines and the comments, and read the file by chunks.
