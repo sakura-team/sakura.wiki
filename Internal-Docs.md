@@ -10,7 +10,7 @@ Modules design:
   * [Web interface](web_interface)
   * [Modules](GUI-modules)
 * User management
-  * [Registration and Login](regn-login)
+  * [Registration and Login](regn_login)
 * Back-end
   * [Central DB](Central-DB)
   * [Postgresql Datastores](Postgresql-Datastores)
