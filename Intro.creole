@@ -5,7 +5,7 @@ SAKURA doit permettre de
 * Capitaliser des données expérimentales (expés du laboratoire, plateforme A4H,etc.)
 * Intégrer des bases existantes au laboratoire (Geotweets, OSM) 
 * Capitaliser des opérateurs de traitements de données produits par les équipes pour les diffuser (IIHM, AMA, CONVECS,etc.)
-* Disposer d'une plateforme de construction de scénarios d'analyse
+* Disposer d'une plateforme de construction de processus d'analyse (workflow d'opérateurs)
 * Capitaliser les scénarios d'analyse (projet Hubble ANR)
 * Assister les doctorants dans la création des protocoles expérimentaux dans la recherche en informatique centrée humain
 * Exporter les données en format RDF (perscydo)
