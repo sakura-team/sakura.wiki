@@ -11,13 +11,11 @@ SAKURA doit permettre de
 * Capitaliser les scénarios d'analyse (projet Hubble ANR)
 
 * Capitaliser des données expérimentales (expés du laboratoire, plateforme A4H,etc.)
-* Intégrer des bases existantes au laboratoire (Geotweets, OSM) 
+* Se connecter à des bases existantes au laboratoire (Geotweets, OSM) 
+* Référencer les jeux de données Sakura via la plateforme Perscido
 
 * Capitaliser des opérateurs de traitements de données produits par les équipes pour les diffuser (IIHM, AMA, CONVECS,etc.)
 * Disposer d'une plateforme de construction de processus d'analyse (workflow d'opérateurs)
-
-* Exporter les métadonnées en format RDF (perscydo)
-
 
 
 **Organisation du projet **
