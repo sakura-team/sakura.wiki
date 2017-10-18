@@ -1,6 +1,6 @@
 Sakura a pour objectif d'être:
-- une vitrine de démonstration pour le laboratoire sur les travaux autour des données 
-- un outil collaboratif de capitalisation et d'analyse de données pour les équipes du LIG
+* une vitrine de démonstration pour le laboratoire sur les travaux autour des données 
+* un outil collaboratif de capitalisation et d'analyse de données pour les équipes du LIG
 
 **Spécifications**
 
