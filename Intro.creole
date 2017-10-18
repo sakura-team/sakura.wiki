@@ -1,15 +1,24 @@
+Sakura a pour objectif d'être:
+- une vitrine de démonstration pour le laboratoire sur les travaux autour des données 
+- un outil collaboratif de capitalisation et d'analyse de données pour les équipes du LIG
+
 **Spécifications**
 
 SAKURA doit permettre de
+
 * Accompagner le chercheur dans la production des données expérimentales
+* Assister les doctorants dans la création des protocoles expérimentaux dans la recherche en informatique centrée humain
+* Capitaliser les scénarios d'analyse (projet Hubble ANR)
+
 * Capitaliser des données expérimentales (expés du laboratoire, plateforme A4H,etc.)
 * Intégrer des bases existantes au laboratoire (Geotweets, OSM) 
+
 * Capitaliser des opérateurs de traitements de données produits par les équipes pour les diffuser (IIHM, AMA, CONVECS,etc.)
 * Disposer d'une plateforme de construction de processus d'analyse (workflow d'opérateurs)
-* Capitaliser les scénarios d'analyse (projet Hubble ANR)
-* Assister les doctorants dans la création des protocoles expérimentaux dans la recherche en informatique centrée humain
-* Exporter les données en format RDF (perscydo)
-* Etre une vitrine de démonstration pour le laboratoire sur les travaux autour des données 
+
+* Exporter les métadonnées en format RDF (perscydo)
+
+
 
 **Organisation du projet **
 
