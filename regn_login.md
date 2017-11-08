@@ -41,4 +41,5 @@ The _Sign In_ form as shown below validates the field entries and allows user lo
 
 (to be updated)
 ### Server side operations
-(to be updated)
+The _User_ table schema related to user information is as follows.
+[[images/user-table-schema.png]]
