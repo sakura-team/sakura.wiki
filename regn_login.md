@@ -8,7 +8,7 @@ The two forms are used for **User account registration** and **User login authen
 [[images/sakura-top-horizontal.png]]
 
 #### User account registration
-The _New Account_ form is depicted here. 
+The _New Account_ form is shown here. 
 
 [[images/user-registration-section.png]]
 
