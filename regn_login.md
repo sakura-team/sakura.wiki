@@ -32,7 +32,7 @@ All the fields have been validated and ready for submission. However, please not
 
 [[images/user-regn-valid-form.png]]
 
-We make use of parsley.js library (MIT License) and use its functionalities to validate the form data.
+We make use of parsley.js library (MIT License) to validate the form data.
 
 #### User login authetication
 The _Sign In_ form as shown below validates the field entries and allows user login only after successful authentication of the user credentials from the server-side.
