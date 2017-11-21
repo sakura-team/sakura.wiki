@@ -20,4 +20,6 @@ Modules design:
   * [GUI to Hub API](API-provided-to-the-GUI-by-the-Hub)
   * [APIs between hub and daemons](APIs-between-Hub-and-Daemons)
 
+## Meetings
+[17/Nov/2017](17_nov_17)
 
