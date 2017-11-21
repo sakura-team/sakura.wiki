@@ -7,7 +7,7 @@ Modules design:
   * [Use cases (french)](Sc%C3%A9nario-d'usage)
   * [Sequence diagrams (french)](https://github.com/sakura-team/sakura/files/1196547/diag_sequence_sakura_data.pdf)
 * General interface (GUI)
-  * [Web interface](web_interface)
+  * [Web interface](Web-Interface)
   * [Modules](GUI-modules)
 * User management
   * [Registration and Login](regn_login)
