@@ -65,7 +65,7 @@ The Map operator knows _which filter_ should be applied, based on the interactio
 
 This is why the filter is passed to the source operator. The source operator knows _how to apply filters_ and can perform it efficiently based on the structure of data storage. 
 
-A second example is shown below. If the data source is a spatial database (postgres + postgis), the filter will be even more efficient, if a spatial index is setup.
+A second example is shown below. If the data source is a spatial database (postgres + postgis) and a spatial index is properly set up, the filter will be even more efficient.
 
 [![Upstreaming filters, example 2](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-2.svg)](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-2.svg)
 
