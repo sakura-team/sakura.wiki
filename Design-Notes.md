@@ -55,3 +55,17 @@ After this, the Map operator is able to output only the markers contained in thi
 In this case, the following data flow is setup:
 
 `OpSrc --A--> Map --B2--> OpDst --C--> GUI (OpDst output view)`
+
+## _Upstreaming_ filters
+In order to avoid huge data flows up to the operator that performs filtering, Sakura applies filters on the data source. The figure below shows how this is handled in Sakura.
+
+[![Upstreaming filters, example 1](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-1.svg)](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-1.svg)
+
+The Map operator knows _which filter_ should be applied, based on the interaction with the User. However, applying the filter at this step would be very inefficient, and cause a huge flow of mostly unused data up to this operator.
+
+This is why the filter is passed to the source operator. The source operator knows _how to apply filters_ and can perform it efficiently based on the structure of data storage. 
+
+A second example is shown below. If the data source is a spatial database (postgres + postgis), it can apply the filter even more efficiently, if a spatial index is setup.
+
+[![Upstreaming filters, example 2](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-2.svg)](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-2.svg)
+
