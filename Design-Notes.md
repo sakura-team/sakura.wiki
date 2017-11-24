@@ -1,6 +1,7 @@
 ## General view
 
-![Archi Sakura](https://github.com/sakura-team/sakura/wiki/images/archi-sakura.png)
+![Archi Sakura](./images/archi-sakura.svg)
+<img src="./images/archi-sakura.svg">
 
 ## Dataflow and UI events
 
