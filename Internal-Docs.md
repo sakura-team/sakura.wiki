@@ -21,6 +21,6 @@ Modules design:
   * [APIs between hub and daemons](APIs-between-Hub-and-Daemons)
 
 ## Meetings
-[17/Nov/2017](17_nov_17)
-[24/Nov/2017](24_nov_17)
+* [17/Nov/2017](17_nov_17)
+* [24/Nov/2017](24_nov_17)
 
