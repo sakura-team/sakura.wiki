@@ -56,7 +56,7 @@ In this case, the following data flow is setup:
 
 `OpSrc --A--> Map --B2--> OpDst --C--> GUI (OpDst output view)`
 
-## _Upstreaming_ filters
+## Upstreaming filters
 In order to avoid huge data flows up to the operator that performs filtering, Sakura applies filters on the data source. The figure below shows how this is handled in Sakura.
 
 [![Upstreaming filters, example 1](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-1.svg)](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/sakura-filter-upstreaming-1.svg)
