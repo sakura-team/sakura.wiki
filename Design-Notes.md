@@ -1,7 +1,7 @@
 ## General view
 
-![Archi Sakura](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/archi-sakura.svg)
-
+_(click on image for fullscreen)_
+[![Archi Sakura](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/archi-sakura.svg)](https://cdn.rawgit.com/wiki/sakura-team/sakura/images/archi-sakura.svg)
 ## Dataflow and UI events
 
 We minimize computation and memory usage by computing and transmitting only the data displayed on the user interface.
