@@ -34,13 +34,27 @@ All the fields have been validated and ready for submission. However, please not
 
 We make use of parsley.js library (MIT License) to validate the form data.
 
-#### User login authetication
+A new user will be registered with all the credentials entered.
+
+#### User login/password authentication
+The new user upon registration has to login with his email and password in the _Sign In_ form.
+
 The _Sign In_ form as shown below validates the field entries and allows user login only after successful authentication of the user credentials from the server-side.
 
 [[images/user-login-section.png]]
 
-(to be updated)
 ### Server side operations
 The _User_ table schema related to user information is as follows.
 
 [[images/user-table-schema.png]]
+
+### Security related
+#### For password authentication we use best practices on the client and server side.
+##### Client-side
+On the client side we make use of the _crypto-js_ library 
+from https://cdnjs.com/libraries/crypto-js
+with an MIT license from https://spdx.org/licenses/MIT.html 
+
+##### Server-side
+On the server side we primarily make use of the _hashlib_ library in python(v3.4 onwards) and use the password-based key derivation function to ensure secure password hashing and to provide safety against brute-force attacks.
+
