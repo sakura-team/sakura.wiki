@@ -56,5 +56,5 @@ from https://cdnjs.com/libraries/crypto-js
 with an MIT license from https://spdx.org/licenses/MIT.html 
 
 ##### Server-side
-On the server side we primarily make use of the _hashlib_ library in python(v3.4 onwards) and use the password-based key derivation function to ensure secure password hashing and to provide safety against brute-force attacks.
+On the server side we primarily make use of the _hashlib_ library in python(v3.4 onwards) and use the password-based key derivation function together with robust hashing functions to ensure secure password authentication.
 
