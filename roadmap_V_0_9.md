@@ -10,6 +10,7 @@
 * Ajout d'un opérateur simple: "Plot"
 * Ajout d'un opérateur  "Filtre" (de type seuil)
 * Tester l'ajout de fichiers de données, gros volumes
+* Peupler de données et dataflows
 * Ouverture de ports réseaux
 * Mise en production
 * Teste général, eg. l'ajout de gros fichiers de données
