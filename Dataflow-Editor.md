@@ -1,4 +1,5 @@
-The Dataflow editor allows to analyse data by building a workflow of Sakura operators.
+The Dataflow editor allows to analyse data by building a workflow of Sakura operators. It is made of two parts: (1) the **Panels list**, a left vertical part that contains lists of operators, grouped by user's choosen theme, and (2) the **main workspace**, where the dataflow is created by placing and linking operators.
+
 
 The [initial design](Workflow-Editor-Internship) was done as part of an internship.
 
