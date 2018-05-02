@@ -1,6 +1,6 @@
 # Road map for version 0.9
 
-* Maj du dataflow editor (DFE) avec dernier gestion de différents dataflows
+* Maj du dataflow editor (DFE) avec dernier gestion de différents dataflows X
 * Fournir le code des opérateurs en lecture seule (modifs dans l'éditeur de code, dans le DFE)
 * Corriger la gestion de flows (gestion des colonnes)X
 * Gestion des opérateurs déplacables
@@ -14,10 +14,10 @@
 * Ouverture de ports réseaux
 * Mise en production
 * Teste général, eg. l'ajout de gros fichiers de données
+* Utilisation d'un wysiwyg ou un markdown pour la description libre avec les métadata
 
 
 A discuter:
-- Utilisation d'un wysiwyg ou un markdown pour la description libre avec les métadata
 - Valider les CGU
 - Data(s)
 
