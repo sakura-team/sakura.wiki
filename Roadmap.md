@@ -1,8 +1,8 @@
 # Road map for version 0.9
 
-* Maj du dataflow editor (DFE) avec dernière gestion de différents dataflows X
+* X Maj du dataflow editor (DFE) avec dernière gestion de différents dataflows
 * Fournir le code des opérateurs en lecture seule (modifs dans l'éditeur de code, dans le DFE)
-* Corriger la gestion de flows (gestion des colonnes) X
+* Corriger la gestion de flows (gestion des colonnes)
 * Gestion des opérateurs déplacables
 * Opérateur datasource
 * Adapteur pour la base undertracks 
@@ -14,7 +14,7 @@
 * Ouverture de ports réseaux
 * Mise en production
 * Test général, eg. l'ajout de gros fichiers de données
-* Utilisation d'un wysiwyg ou d'un markdown pour la description libre avec les métadata X
+* X Utilisation d'un wysiwyg ou d'un markdown pour la description libre avec les métadata
 
 
 A discuter:
