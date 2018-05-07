@@ -6,7 +6,7 @@
 * Gestion des opérateurs déplacables
 * Opérateur datasource
 * Adapteur pour la base undertracks 
-* Zone de description libre avec les métadata X
+* X Zone de description libre avec les métadata
 * Mettre une icone de "en cours" pour les calculs (ex: Mean)
 * Ajout d'un opérateur simple: "Plot"
 * Ajout d'un opérateur  "Filtre" (de type seuil)
