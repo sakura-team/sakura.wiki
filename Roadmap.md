@@ -24,3 +24,5 @@ Future:
 * Récupérer les données avec un crédit de temps (get_operator_out/input_range). Données partielles ou imparfaites (temporaires)
 * Onglet opérators, avec (1) métadata et (2) l'éditeur dans work
 * envisager un "sondage" pour connaitre les besoins du LIG en terme d'opérateurs
+* Rendre la page d’accueil et les CGU modifiable pour chaque déploiement de la plateforme.
+* Ajouter la possibilité d’avoir un deuxième logo dans le fichier de conf du hub.
