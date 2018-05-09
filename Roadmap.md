@@ -1,13 +1,13 @@
 # Road map for version 0.9
 
 * X Maj du dataflow editor (DFE) avec dernière gestion de différents dataflows
-* Fournir le code des opérateurs en lecture seule (modifs dans l'éditeur de code, dans le DFE)
+* X Fournir le code des opérateurs en lecture seule (modifs dans l'éditeur de code, dans le DFE)
 * Corriger la gestion de flows (gestion des colonnes)
 * Gestion des opérateurs déplacables
 * Opérateur datasource
 * Adapteur pour la base undertracks 
 * X Zone de description libre avec les métadata
-* Mettre une icone de "en cours" pour les calculs (ex: Mean)
+* X Mettre une icone de "en cours" pour les calculs (ex: Mean)
 * Ajout d'un opérateur simple: "Plot"
 * Ajout d'un opérateur  "Filtre" (de type seuil)
 * Tester l'ajout de fichiers de données, gros volumes
