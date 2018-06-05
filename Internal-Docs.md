@@ -9,8 +9,9 @@ Modules design:
 * General interface (GUI)
   * [Web interface](Web-Interface)
   * [Modules](GUI-modules)
-* User management
+* User management and access rights
   * [Registration and Login](regn_login)
+  * [Access-rights system](Access-Rights)
 * Back-end
   * [Central DB](Central-DB)
   * [Postgresql Datastores](Postgresql-Datastores)
