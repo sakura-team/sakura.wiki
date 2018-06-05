@@ -18,6 +18,7 @@ These rules can be translated to the following table:
 | **anonymous** | list    | list   | list       | hide    |
 
 Notes:
+* **own** > **write** > **read** > **list** > **hide**: e.g. if you can write, you can also read and list the object.
 * a **list** grant allows access to object metadata too.
 * a **list** grant allows a logged in user to request the owner for a higher grant.
 * only the **owner** is allowed to give or remove specific grants.
