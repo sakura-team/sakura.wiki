@@ -23,3 +23,5 @@ Notes:
 * a **list** grant allows a logged in user to request the owner for a higher grant.
 * only the **owner** is allowed to give or remove specific grants.
 * cases marked with parenthesis should not be seen (some users got grants that the access-scope already allowed!)
+* when "anonymous", one is not allowed to create a new dataflow. (this case is specific to dataflows, because creating a database requires "write" access to the datastore, which is not possible when "anonymous" anyway.)
+ 
