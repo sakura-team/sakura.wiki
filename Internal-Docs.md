@@ -27,6 +27,7 @@ Modules design:
 * [15/Dec/2017](15_dec_17)
 * [22/Jan/2018](22_jan_18)
 * [09/Fev/2018](09_fev_18)
+* [28/Sep/2018](28_Sep_18)
 
 ## RoadMap
 [Roadmap page](Roadmap).
