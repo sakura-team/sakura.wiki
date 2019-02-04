@@ -37,25 +37,24 @@ Note that this reference may move over time (e.g. unless a project is dead, its 
 
 Note: the trick about button `others` allows to limit heavy processing: `list_code_revisions()` takes more than half a second to run, so we cannot afford to do it for all involved code repositories.
 
-### modification dans l'instanciation d'un operateur:
--------------------------------------------------
-Bien sûr, cette partie c'est le travail du backend, mais je le mets aussi pour y penser.
-Quand on instancie un operateur, voici comment on détermine sa révision :
-* si l'utilisateur a déjà instancié d'autres opérateurs de cette classe et qu'ils sont tous à la même révision, on reprend cette révision.
-* sinon on prend la révision par défaut de cette classe d'opérateurs (op_cls.default_commit_hash, sélectionné via la combo du paragraphe ci-dessus).
+### Update of operator instanciation
 
-### modification de la fenetre modale operateur:
---------------------------------------------
-Dans l'onglet code peut-être, au dessus de l'editeur, on pourrait avoir un label "revision: " avec une combo pour mettre à jour et recharger le code. De manière similaire au cas de la classe d'opérateur, on aurait les valeurs suivantes:
-  * la valeur en cours, préselectionnée dans la combo, donnée par op.code_ref et op.commit_hash, ex "branch:master @abcdefabcdef (current)"
-  * bouton "others...". Si on clique:
-    - appeler sakura.apis.hub.misc.list_code_revisions(code_url, { reference_op_id=<op_id> }). Meme principe que precedemment, mais en referencant cette instance de l'operateur et non sa classe.
-    - il va nous retourner les triplets annotés, comme précédemment. En particulier, si la révision par défaut pour cette classe d'opérateurs est différente de la révision en cours (le devéloppeur a poussé un fix par exemple), le hub renverra cette option avec l'annotation "recommended".
-    - si une de ces valeurs ("others...") est cliquée, alors:
-      * demander à l'utilisateur s'il veut aussi que les autres instances de cette classe passent à la révision sélectionnée, ou juste celle-ci (petite fenetre modale intermediaire).
-      * appeler sakura.apis.hub.operators[<op_id>].update_revision(code_ref, commit_hash, all_ops_of_cls=[true|false]), avec par exemple code_ref="branch:master" et commit_hash="cccccddddddd"
-      * quand l'appel revient, rappeler le code d'affichage de la modale operateur, et de preference revenir sur l'onglet Code.
+When backend has to instanciate an operator, here is how its revision is computed:
+* if the user has already instanciated other operators of this class, and all these operators run the same revision, this revision is selected.
+* otherwise we select the default revision for this operator class (`op_cls.default_commit_hash`, selected with the combobox of the section above).
 
-### code de rechargement d'un operateur:
-------------------------------------
-Quand l'utilisateur demande a changer de revision, il faut que le backend fasse cette operation, mais il faudra aussi qu'il recharge cette instance d'operateur (unload les modules python concernés, puis re-import), ce qui va me demander un peu de recherche sur internet
+### Update of the operator modal window
+
+In `Code` tab, above the source edit area, we add a label `revision:` with a combobox allowing to update and reload the source code. Similarly to the case of the operator class, we would have the following values:
+  * the current value, preselected in the combo, given by `op.code_ref` and `op.commit_hash`, for ex. `branch:master @abcdefabcdef (current)`
+  * button `others...`. If user clicks:
+    - call `sakura.apis.hub.misc.list_code_revisions(code_url, { reference_op_id=<op_id> })`. Same as above, but this time we specify the operator instance, not its class.
+    - the hub returns annotated triplets, again. In particular, if the default revision for this class of operators is different from the current revision (for example in the case where the developer pushed a fix), the hub will return this entry with annotation `"recommended"`.
+    - if one of these values (`others...`) is selected, then:
+      * ask the user (with a small modal window) whether he wants other instances of this class to be updated to the selected revision, or just this one.
+      * call `sakura.apis.hub.operators[<op_id>].update_revision(code_ref, commit_hash, all_ops_of_cls=[true|false])`, with for example `code_ref="branch:master"` and `commit_hash="cccccddddddd"`
+      * when the call returns, call the code to re-display the operator modal window, and preferably return to `Code` tab.
+
+### Code to reload an operator instance
+
+When the user request a revision change, the backend must do it, but it will also have to reload this operator instance (unload python modules involved, then re-import).
