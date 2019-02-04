@@ -8,7 +8,7 @@ Note that this reference may move over time (e.g. unless a project is dead, its 
 
 ### Registering a new operator class
 
-* The user clicks on `+` at the bottom of the list of operator classes
+* In sakura's "Operator" page (considering the "Operator" tab is no longer greyed out), the user clicks on `+` at the bottom of the list of operator classes (how to print this list is described in the next section).
 * The user fills in a form:
   - code URL (URL of the repository)
   - code sub-dir (default "/"), greyed out until code URL has been validated
