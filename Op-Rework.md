@@ -45,7 +45,7 @@ When backend has to instanciate an operator, here is how its revision is compute
 
 ### Update of the operator modal window
 
-In `Code` tab, above the source edit area, we add a label `revision:` with a combobox allowing to update and reload the source code. Similarly to the case of the operator class, we would have the following values:
+In `Code` tab, above the source edit area, we add a label `revision:` with a combobox allowing to update and reload the source code. Similarly to the case of the operator class, it contains the following values:
   * the current value, preselected in the combo, given by `op.code_ref` and `op.commit_hash`, for ex. `branch:master @abcdefabcdef (current)`
   * button `others...`. If user clicks:
     - call `sakura.apis.hub.misc.list_code_revisions(code_url, { reference_op_id=<op_id> })`. Same as above, but this time we specify the operator instance, not its class.
