@@ -21,7 +21,10 @@ Note that this reference may move over time (e.g. unless a project is dead, its 
   - a call to API: `sakura.apis.hub.op_classes.register(code_url, default_code_ref, default_commit_hash, code_subdir)`, with, for example, `default_code_ref="branch:master"` et `default_commit_hash = "abcdefabcdef"`.
   - When the call returns, we refresh the list of operator classes (or we just add the new list item).
 
-### affichage de la liste des classes d'operateurs
+### Printing the list of operator classes
+
+This defines the content of the "Operator" tab, in GUI top menu, that was greyed out up to now.
+
 * call `sakura.apis.hub.op_classes.list()` and print each operator class item, with:
   - some metadata (`op_cls.name`, `op_cls.short_desc`, `op_cls.code_url`, etc.)
   - `default revision`:
