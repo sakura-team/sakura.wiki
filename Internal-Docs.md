@@ -15,6 +15,7 @@ Modules design:
 * Back-end
   * [Central DB](Central-DB)
   * [Postgresql Datastores](Postgresql-Datastores)
+* [Management of remote code repositories for operators](Op-Rework)
 
 ## Application Programming Interfaces (APIs)
 
