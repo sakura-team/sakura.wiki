@@ -21,7 +21,7 @@ Operator class skeleton was generated in directory: ./my-operator
 $
 ```
 
-As this step, you get a fully functional operator skeleton, that you may
+At this step, you get a fully functional operator skeleton, that you may
 already expose with a sandbox:
 
 ```console
