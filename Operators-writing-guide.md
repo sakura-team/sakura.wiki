@@ -31,6 +31,6 @@ Remote sakura platform is: https://sakura-platform.liglab.fr
 Declaring operator "OpSkeleton123465" on remote sakura platform... done.
 You can now use Web GUI at https://sakura-platform.liglab.fr to test you operator(s).
 You can modify the source code in another terminal, and use the operator instance
-reload button to test your changes.
+reload button on the web GUI to test your changes.
 Hit ^C to stop this sandbox. 
 ```
