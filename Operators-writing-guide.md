@@ -1,7 +1,7 @@
 To ease development of a new operator class, use our tools `sakura-op-skeleton` and `sakura-sandbox`.
 Here is a sample run.
 
-```
+```console
 $ sakura-op-skeleton ./my-operator
 How many inputs should this operator class accept? 1
 How many outputs should this operator class have? 1
@@ -24,7 +24,7 @@ $
 As this step, you get a fully functional operator skeleton, that you may
 already expose with a sandbox:
 
-```
+```console
 $ sakura-sandbox ./my-operator
 Found operator.py in top-level directory.
 Declaring operator "OpSkeleton123465" on remote sakura platform https://sakura-platform.liglab.fr... done.
