@@ -27,8 +27,10 @@ already expose with a sandbox:
 ```console
 $ sakura-sandbox ./my-operator
 Found operator.py in top-level directory.
-Declaring operator "OpSkeleton123465" on remote sakura platform https://sakura-platform.liglab.fr... done.
+Remote sakura platform is: https://sakura-platform.liglab.fr
+Declaring operator "OpSkeleton123465" on remote sakura platform... done.
 You can now use Web GUI at https://sakura-platform.liglab.fr to test you operator(s).
-You can modify the source code in another terminal, and use the operator instance reload button to test your changes.
+You can modify the source code in another terminal, and use the operator instance
+reload button to test your changes.
 Hit ^C to stop this sandbox. 
 ```
