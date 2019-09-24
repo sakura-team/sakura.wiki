@@ -13,9 +13,9 @@ Note: for security reasons, it is important to carefully select user privileges.
 
 The web interface allows a user to ask for privileges. 
 The current values of the privileges are displayed in the profile modal, and can take one of the four following values: 
-* **granted** (the privilege is already attributed),
-* **not granted** (you can ask for this privilege),
-* **pending** (a demand as been sent, you should wait for approval). 
+* `granted` (the privilege is already attributed),
+* `not_granted` (you can ask for this privilege),
+* `pending` (a demand as been sent, you should wait for approval). 
 
 ## Object access
 
