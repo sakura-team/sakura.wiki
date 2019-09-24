@@ -11,7 +11,7 @@ Modules design:
   * [Modules](GUI-modules)
 * User management and access rights
   * [Registration and Login](regn_login)
-  * [Access-rights system](Access-Rights)
+  * [Users privileges and access Rights](Users-privileges-and-access-Rights)
 * Back-end
   * [Central DB](Central-DB)
   * [Postgresql Datastores](Postgresql-Datastores)
