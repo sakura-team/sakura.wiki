@@ -47,7 +47,7 @@ Notes:
 * **own** > **write** > **read** > **list** > **hide**: e.g. if you can write, you can also read and list the object.
 * a **list** grant allows access to object metadata too.
 * a **list** grant allows a logged in user to request the owner for a higher grant.
-* only the **owner** is allowed to give or remove specific grants.
+* only the **owner** is allowed to give or remove specific grants (**user_rw** or **user_ro**).
 * cases marked with parenthesis should not be seen (some users got grants that the access-scope already allowed!)
 * operator classes can only be **private** or **public**, and no specific user grants (user_rw or user_ro) are allowed.
 
@@ -62,4 +62,4 @@ Object creation is restricted by the following constraints:
 | **operator class registration** | have a **developer** privilege               |
 | **operator instanciation**      | have a **read** access to the operator class |
 
-Note: **datastores** are missing in this table because they are not created from the interface: they are just declared on a daemon's configuration file.
+Note: **datastores** are missing from this table because they are not created from the interface: they are just declared on a daemon's configuration file.
