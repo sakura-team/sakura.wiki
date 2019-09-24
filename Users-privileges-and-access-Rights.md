@@ -17,8 +17,6 @@ The current values of the privileges are displayed in the profile modal, and can
 * **not granted** (you can ask for this privilege),
 * **pending** (a demand as been sent, you should wait for approval). 
 
-Regarding the hub API, asking for user info also returns a specific attribute called **privileges**, which is a list of pairs [privilege name, value].
-
 ## Object access
 
 Access to the following objects is restricted:
