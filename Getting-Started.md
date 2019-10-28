@@ -1,18 +1,17 @@
 The Sakura project provides the software you need to deploy or use a _Sakura Platform_.
 
-# Installation
+# Setting up client tools
 
-We require python version >= 3.5.
-
+Let's consider you want to use a sakura platform which is already available on your network.
 Use the following:
 ```
 $ sudo pip3 install --upgrade pip wheel setuptools
 $ sudo pip3 install --upgrade sakura-py
 ``` 
 
-# Using client programs
+(we require python version >= 3.5)
 
-If a sakura platform is available on your network, you can use `sakura-shell`, `sakura-op-skeleton` and `sakura-sandbox` programs right away.
+You can now use `sakura-shell`, `sakura-op-skeleton` and `sakura-sandbox` programs right away.
 
 
 # Setting up a platform
@@ -27,7 +26,7 @@ The following image presents a sample deployment of Sakura, at the LIG laborator
 The Hub software must be deployed, configured and run on a Linux server running systemd, by typing (as root):
 ```
 $ pip3 install --upgrade pip wheel setuptools
-$ pip3 install --upgrade sakura-py
+$ pip3 install --upgrade sakura-py[hub]
 $ mkdir /etc/sakura && vi /etc/sakura/hub.conf  # see below (1) 
 $ sakura-hub --setup-systemd
 $ systemctl start sakura-hub
@@ -37,8 +36,13 @@ $ systemctl start sakura-hub
 Similarly, the Daemon software can be deployed, configured and run on a Linux server running systemd, by typing (as root):
 ```
 $ pip3 install --upgrade pip wheel setuptools
-$ pip3 install --upgrade sakura-py
+$ pip3 install --upgrade sakura-py[daemon]
 $ mkdir /etc/sakura && vi /etc/sakura/daemon.conf  # (1) see above
 $ sakura-daemon --setup-systemd
 $ systemctl start sakura-daemon
 ```
+
+Additional notes:
+* If you want to run the hub and a daemon on the same machine or virtual environment, use the following command when installing sakura python package:
+`pip3 install --upgrade sakura-py[hub,daemon]`
+
