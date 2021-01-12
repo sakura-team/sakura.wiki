@@ -24,6 +24,7 @@ Access to the following objects is restricted:
 * databases
 * dataflows
 * operator classes
+* projects
 
 Each of these objects has an access-scope tag, defining how its access is restricted:
 * **open** means any logged in user can access (read) this object and modify (write) it.
@@ -48,16 +49,19 @@ Notes:
 * only the **owner** is allowed to give or remove specific grants (**user_rw** or **user_ro**).
 * cases marked with parenthesis should not be seen (some users got grants that the access-scope already allowed!)
 * operator classes can only be **private** or **public**, and no specific user grants (user_rw or user_ro) are allowed.
+* projects can only be **private** or **public**, and no specific user grants (user_rw or user_ro) are allowed.
+* project pages and considered 'metadata' of the relevant project. Thus an **anonymous** user is allowed to read pages of a **public** project, even if his grant level should be **list** according to the above table. This is handled in the code by converting any **list** grant to **read** (for these specific objects only).  
 
 ## Object creation
 
 Object creation is restricted by the following constraints:
 
-|                                 | contraint                                    |
+|                                 | constraint                                    |
 |---------------------------------|----------------------------------------------|
 | **database creation**           | have a **write** access to the datastore     |
 | **dataflow creation**           | be logged in (denied to anonymous users)     |
+| **project creation**            | be logged in (denied to anonymous users)     |
 | **operator class registration** | have a **developer** privilege               |
-| **operator instanciation**      | have a **read** access to the operator class |
+| **operator instantiation**      | have a **read** access to the operator class |
 
 Note: **datastores** are missing from this table because they are not created from the interface: they are just declared on a daemon's configuration file.
